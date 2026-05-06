@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#1C1C1E">
+  <title>e-bilješke</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="navbar-brand">
+        <div class="brand-logo">
+          <img src="logo.png" alt="e-bilješke logo" width="32" height="32" style="border-radius:8px;display:block;">
+        </div>
+        <span class="navbar-title">e-bilješke</span>
+      </div>
+      <button type="button" class="icon-btn" id="infoBtn" aria-label="O aplikaciji">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 11v5M12 8v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <!-- Tema -->
+    <div class="section-label">Tema / Sadržaj</div>
+    <div class="card">
+      <input type="text" id="topic"
+        class="topic-input"
+        placeholder="npr. Trofazni sustav, Rekurzija, Električni krug…"
+        autocomplete="off" spellcheck="false">
+      <p id="topicError" class="topic-error">Molim unesite temu ili sadržaj provjere.</p>
+    </div>
+
+    <!-- Vrsta vrednovanja -->
+    <div class="section-label">Vrsta vrednovanja</div>
+    <div class="card type-card">
+      <div class="type-grid" id="typePills" role="group">
+        <button type="button" class="type-btn active" data-value="pisana">Pisana provjera</button>
+        <button type="button" class="type-btn" data-value="usmeno">Usmeno odgovaranje</button>
+        <button type="button" class="type-btn" data-value="lv">Laboratorijska vježba</button>
+        <button type="button" class="type-btn" data-value="prezentacija">Prezentacija</button>
+        <button type="button" class="type-btn" data-value="rad">Rad na satu</button>
+        <button type="button" class="type-btn" data-value="domaca">Domaća zadaća</button>
+        <button type="button" class="type-btn" data-value="projekt">Projekt / Seminar</button>
+      </div>
+    </div>
+
+    <!-- Ocjena & Spol -->
+    <div class="section-label">Ocjena i učenik/ca</div>
+    <div class="card">
+
+      <div class="cell cell-col">
+        <span class="cell-label">Ocjena</span>
+        <div class="grade-row" id="gradeControl" role="group">
+          <button type="button" class="grade-btn" data-value="1" data-color="#FF3B30">1</button>
+          <button type="button" class="grade-btn" data-value="2" data-color="#FF9500">2</button>
+          <button type="button" class="grade-btn" data-value="3" data-color="#5856D6">3</button>
+          <button type="button" class="grade-btn" data-value="4" data-color="#007AFF">4</button>
+          <button type="button" class="grade-btn" data-value="5" data-color="#34C759">5</button>
+          <button type="button" class="grade-btn grade-none" data-value="0" data-color="#8E8E93">Bez ocjene</button>
+        </div>
+      </div>
+
+      <div class="cell-sep"></div>
+
+      <div class="cell">
+        <span class="cell-label">Spol učenika/ce</span>
+        <div class="segmented" id="genderControl" role="group">
+          <button type="button" class="seg-btn active" data-value="M">Muški</button>
+          <button type="button" class="seg-btn" data-value="Z">Ženski</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Opcije za pisanu provjeru -->
+    <div id="pisanaSection">
+
+      <div class="section-label">Redni broj pisane provjere</div>
+      <div class="card type-card">
+        <div class="num-row" id="pisanaNumControl" role="group">
+          <button type="button" class="num-btn active" data-value="1">1.</button>
+          <button type="button" class="num-btn" data-value="2">2.</button>
+          <button type="button" class="num-btn" data-value="3">3.</button>
+          <button type="button" class="num-btn" data-value="4">4.</button>
+          <button type="button" class="num-btn" data-value="5">5.</button>
+        </div>
+      </div>
+
+      <div class="section-label">Bodovi <span class="label-opt">(neobavezno)</span></div>
+      <div class="card">
+        <div class="cell">
+          <span class="cell-label">Ostvareno / Ukupno</span>
+          <div class="score-row">
+            <input type="number" id="scoreGot" class="score-input" placeholder="0" min="0" max="999">
+            <span class="score-sep">/</span>
+            <input type="number" id="scoreMax" class="score-input" placeholder="0" min="0" max="999">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Gumb Generiraj -->
+    <button type="button" class="btn-generate" id="generateBtn">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Generiraj bilješke
+    </button>
+
+    <!-- Rezultati -->
+    <div id="resultsSection" style="display:none">
+      <div class="section-label">Prijedlozi bilješki</div>
+      <p class="results-hint">Odaberi i kopiraj u e-dnevnik</p>
+      <div id="noteCards"></div>
+    </div>
+
+    <div style="height:48px"></div>
+  </main>
+
+  <!-- Info Modal -->
+  <div id="modal" class="modal" style="display:none" role="dialog">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-sheet">
+      <div class="modal-handle"></div>
+      <div class="modal-icon">
+        <img src="logo.png" alt="e-bilješke logo" width="64" height="64" style="border-radius:18px;display:block;">
+      </div>
+      <h2 class="modal-title">e-bilješke</h2>
+      <p class="modal-desc">Generator afirmativnih bilješki za e-dnevnik</p>
+      <p class="modal-school">Tehnička škola Slavonski Brod</p>
+      <p class="modal-school">Izradio: Slaven Osmeričić</p>
+      <p class="modal-school">© 2025.</p>
+      <button type="button" class="btn-generate" id="closeModal">Zatvori</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="alert"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
