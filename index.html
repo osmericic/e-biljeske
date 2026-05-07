@@ -149,6 +149,25 @@
 
   <div id="toast" class="toast" role="alert"></div>
 
+  <!-- Activation Overlay -->
+  <div id="activationOverlay" style="display:none">
+    <div class="activation-sheet">
+      <div class="activation-logo">
+        <img src="logo.png" alt="e-bilješke" width="72" height="72" style="border-radius:18px;display:block;">
+      </div>
+      <h1 class="activation-title">e-bilješke</h1>
+      <p class="activation-sub">Unesite aktivacijski kod za pristup aplikaciji</p>
+      <input type="text" id="activateCode" class="activation-input"
+             placeholder="XXXXX-XXXXX"
+             autocomplete="off" spellcheck="false" autocapitalize="characters">
+      <p id="activateError" class="activation-error" style="display:none"></p>
+      <button type="button" class="btn-generate" id="activateBtn">Aktiviraj</button>
+      <p class="activation-help">Problem s aktivacijom?<br>
+        <a href="mailto:slaven.osmeričić@ss-tehnicka-sb.skole.hr">slaven.osmeričić@ss-tehnicka-sb.skole.hr</a>
+      </p>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>

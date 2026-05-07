@@ -1,6 +1,92 @@
 /* ============================================================
-   NoteForge – generator bilješki za e-dnevnik
+   e-bilješke – generator bilješki za e-dnevnik
    ============================================================ */
+
+/* ============================================================
+   Licenciranje
+   ============================================================ */
+var FUNCTION_URL = 'https://mlvyddoovkgnuophxhnc.supabase.co/functions/v1/validate-license';
+
+function getDeviceId() {
+  var id = localStorage.getItem('ebilje_device');
+  if (!id) {
+    id = 'D' + Date.now().toString(36).toUpperCase() +
+         Math.random().toString(36).substr(2, 8).toUpperCase();
+    localStorage.setItem('ebilje_device', id);
+  }
+  return id;
+}
+
+function getToken() {
+  try {
+    var raw = localStorage.getItem('ebilje_token');
+    if (!raw) return null;
+    var t = JSON.parse(raw);
+    if (!t.expires_at || new Date(t.expires_at) < new Date()) {
+      localStorage.removeItem('ebilje_token');
+      return null;
+    }
+    return t;
+  } catch(e) { return null; }
+}
+
+function saveToken(expires_at) {
+  localStorage.setItem('ebilje_token', JSON.stringify({ expires_at: expires_at }));
+}
+
+/* Provjeri licencu pri pokretanju */
+(function checkLicense() {
+  if (getToken()) return;
+  byId('activationOverlay').style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+})();
+
+/* Aktivacija */
+byId('activateBtn').addEventListener('click', function() {
+  var code   = byId('activateCode').value.trim().toUpperCase();
+  var errEl  = byId('activateError');
+  var btn    = byId('activateBtn');
+
+  errEl.style.display = 'none';
+  if (!code) {
+    errEl.textContent = 'Unesite aktivacijski kod.';
+    errEl.style.display = 'block';
+    return;
+  }
+
+  btn.disabled    = true;
+  btn.textContent = 'Provjera…';
+
+  fetch(FUNCTION_URL, {
+    method:  'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body:    JSON.stringify({ code: code, device_id: getDeviceId() })
+  })
+  .then(function(r) { return r.json(); })
+  .then(function(data) {
+    if (data.valid) {
+      saveToken(data.expires_at);
+      byId('activationOverlay').style.display = 'none';
+      document.body.style.overflow = '';
+      showToast('Licenca aktivirana ✓');
+    } else {
+      errEl.textContent    = data.message || 'Nevažeći aktivacijski kod.';
+      errEl.style.display  = 'block';
+      btn.disabled         = false;
+      btn.textContent      = 'Aktiviraj';
+    }
+  })
+  .catch(function() {
+    errEl.textContent   = 'Greška veze. Provjeri internet i pokušaj ponovno.';
+    errEl.style.display = 'block';
+    btn.disabled        = false;
+    btn.textContent     = 'Aktiviraj';
+  });
+});
+
+byId('activateCode').addEventListener('keydown', function(e) {
+  if (e.key === 'Enter') byId('activateBtn').click();
+});
 
 /* ------ Stanje aplikacije ------ */
 var selectedType      = 'pisana';

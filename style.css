@@ -538,6 +538,91 @@ input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; }
 }
 
 /* ============================================================
+   Activation overlay
+   ============================================================ */
+#activationOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+.activation-sheet {
+  width: 100%;
+  max-width: 360px;
+  background: var(--surface);
+  border-radius: var(--r-xl);
+  box-shadow: 0 8px 40px rgba(0,0,0,0.12);
+  padding: 36px 28px 32px;
+  text-align: center;
+  border: 0.5px solid rgba(0,0,0,0.06);
+}
+.activation-logo {
+  margin: 0 auto 16px;
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.activation-title {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+.activation-sub {
+  font-size: 14px;
+  color: var(--text3);
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+.activation-input {
+  width: 100%;
+  height: 48px;
+  border-radius: var(--r);
+  background: var(--gray6);
+  border: 1.5px solid var(--gray4);
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--text);
+  margin-bottom: 12px;
+  transition: border-color 0.15s, background 0.15s;
+}
+.activation-input:focus {
+  background: var(--surface);
+  border-color: var(--blue);
+}
+.activation-input::placeholder {
+  color: var(--text4);
+  letter-spacing: 1px;
+  font-weight: 400;
+  font-size: 15px;
+}
+.activation-error {
+  font-size: 13px;
+  color: var(--red);
+  font-weight: 500;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+.activation-help {
+  margin-top: 20px;
+  font-size: 12px;
+  color: var(--text4);
+  line-height: 1.6;
+}
+.activation-help a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+/* ============================================================
    Desktop
    ============================================================ */
 @media (min-width: 680px) {
