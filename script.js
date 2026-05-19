@@ -160,16 +160,16 @@ var TEMPLATES = {
   /* ---------- USMENO ODGOVARANJE ---------- */
   usmeno: {
     5: [
-      "Usmena provjera znanja.\n{TOPIC} - {Učenik|Učenica} sigurno, samostalno i točno odgovara na sva postavljena pitanja."
+      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica} sigurno, samostalno i točno odgovara na sva postavljena pitanja."
     ],
     4: [
-      "Usmena provjera znanja.\n{TOPIC} - {Učenik|Učenica}, uz manju nesigurnost, točno odgovara na većinu postavljenih pitanja."
+      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica}, uz manju nesigurnost, točno odgovara na većinu postavljenih pitanja."
     ],
     3: [
-      "Usmena provjera znanja.\n{TOPIC} - {Učenik|Učenica} {je djelomično točno odgovorio|je djelomično točno odgovorila} na veći dio postavljenih pitanja."
+      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica} {je djelomično točno odgovorio|je djelomično točno odgovorila} na veći dio postavljenih pitanja."
     ],
     2: [
-      "Usmena provjera znanja.\n{TOPIC} - {Učenik|Učenica} vlada osnovnim pojmovima. Za bolju ocjenu, potrebno je više rada."
+      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica} vlada osnovnim pojmovima. Za bolju ocjenu, potrebno je više rada."
     ],
     1: [
       "Usmena provjera znanja.\n{Učenik|Učenica} ne pokazuje razumijevanje osnovnih pojmova te nije u mogućnosti točno odgovoriti na većinu postavljenih pitanja ni uz pomoć. Potrebno je značajno više rada i ponavljanja temeljnih sadržaja."
