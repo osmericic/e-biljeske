@@ -437,6 +437,8 @@ byId('generateBtn').addEventListener('click', function() {
   }
   errEl.style.display = 'none';
 
+  if (workMode === 'razred') { generateRazred(topic); return; }
+
   /* Bodovi – samo za pisanu */
   var scoreText = '';
   if (selectedType === 'pisana') {
@@ -473,19 +475,24 @@ byId('generateBtn').addEventListener('click', function() {
 function renderNotes(notes) {
   var container = byId('noteCards');
   container.innerHTML = '';
-  var color = GRADE_COLORS[selectedGrade];
-  var label = GRADE_LABELS[selectedGrade];
 
   for (var i = 0; i < notes.length; i++) {
-    (function(text, idx) {
+    (function(item, idx) {
+      if (typeof item === 'string') item = { text: item, grade: selectedGrade };
+      var text  = item.text;
+      var color = GRADE_COLORS[item.grade];
+      var label = GRADE_LABELS[item.grade];
       var card = document.createElement('div');
       card.className = 'note-card';
 
       var hdr = document.createElement('div');
       hdr.className = 'note-header';
-      hdr.innerHTML =
-        '<span class="note-badge">Prijedlog ' + (idx + 1) + '</span>' +
-        '<span class="note-grade-chip" style="background:' + color + '">' + label + '</span>';
+      var badge = document.createElement('span');
+      badge.className = item.title ? 'note-student' : 'note-badge';
+      badge.textContent = item.title || ('Prijedlog ' + (idx + 1));
+      hdr.appendChild(badge);
+      hdr.insertAdjacentHTML('beforeend',
+        '<span class="note-grade-chip" style="background:' + color + '">' + label + '</span>');
 
       var body = document.createElement('div');
       body.className = 'note-text';
@@ -637,6 +644,7 @@ function kurSetMode(on) {
   byId('kurPanel').style.display = on ? '' : 'none';
   if (!on) {
     byId('ishodiSection').style.display = 'none';
+    if (workMode === 'razred') renderUcenici();
     if (kurAutoTopic && byId('topic').value.trim() === kurAutoTopic) byId('topic').value = '';
     kurAutoTopic = '';
     return;
@@ -768,7 +776,8 @@ function kurRenderSiu() {
     b.querySelector('.ishod-text').textContent = x.ishod;
     list.appendChild(b);
   });
-  byId('ishodiSection').style.display = '';
+  byId('ishodiSection').style.display = workMode === 'single' ? '' : 'none';
+  if (workMode === 'razred') { razredResetIshodi(); renderUcenici(); }
 }
 
 function ishodSetState(btn, st) {
@@ -800,12 +809,13 @@ byId('kurModul').addEventListener('change', kurRenderSiuSelect);
 byId('kurSiu').addEventListener('change', kurRenderSiu);
 
 /* -- Tekst ishoda za bilješku -- */
-function ishodiNoteText() {
+function ishodiNoteText(states) {
+  states = states || ishodiState;
   var s = kurCurrentSiu();
   if (!s) return '';
   var grp = { 1: [], 2: [], 3: [] };
   for (var i = 0; i < s.ishodi.length; i++) {
-    var st = ishodiState[i];
+    var st = states[i];
     if (!st) continue;
     var t = s.ishodi[i].ishod.replace(/[.;\s]+$/, '');
     if (!/^.[A-ZČĆŽŠĐ0-9]/.test(t)) t = t.charAt(0).toLowerCase() + t.slice(1);
@@ -824,3 +834,345 @@ if (kurLoad('on')) {
   for (var ki = 0; ki < kb.length; ki++) kb[ki].classList.toggle('active', kb[ki].getAttribute('data-value') === 'on');
   kurSetMode(true);
 }
+
+/* ============================================================
+   Cijeli razred – prijava nastavnika i bilješke za sve učenike
+   ============================================================ */
+var workMode       = 'single';
+var razredUcenici  = [];
+var razredState    = {};     /* id učenika -> { g: null|0..5, bod: '', ish: [] } */
+var currentRazredId = null;
+var currentProfile = null;
+
+function esc(t) {
+  return String(t == null ? '' : t).replace(/[&<>"']/g, function(c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+
+byId('workModeControl').addEventListener('click', function(e) {
+  var btn = e.target.closest('.seg-btn');
+  if (!btn) return;
+  var all = byId('workModeControl').querySelectorAll('.seg-btn');
+  for (var i = 0; i < all.length; i++) all[i].classList.remove('active');
+  btn.classList.add('active');
+  setWorkMode(btn.getAttribute('data-value'));
+});
+
+function setWorkMode(mode) {
+  workMode = mode;
+  try { localStorage.setItem('ebilje_mode', mode); } catch (e) {}
+  var raz = mode === 'razred';
+  byId('singleSection').style.display = raz ? 'none' : '';
+  byId('razredSection').style.display = raz ? '' : 'none';
+  byId('ishodiSection').style.display = (!raz && kurOn && kurCurrentSiu()) ? '' : 'none';
+  byId('scoreGot').style.display = raz ? 'none' : '';
+  byId('scoreSep').style.display = raz ? 'none' : '';
+  byId('scoreLabel').textContent = raz ? 'Ukupno bodova' : 'Ostvareno / Ukupno';
+  byId('resultsSection').style.display = 'none';
+  if (raz) razredInit();
+}
+
+function razredStatus(msg, isError) {
+  var el = byId('razredStatus');
+  el.textContent = msg || '';
+  el.className = 'kur-status' + (isError ? ' error' : '');
+}
+
+/* -- Prijava -- */
+function razredInit() {
+  if (!DB.ready()) {
+    byId('loginCard').style.display = 'none';
+    byId('razredCard').style.display = '';
+    byId('whoAmI').textContent = '';
+    byId('logoutBtn').style.display = 'none';
+    byId('razredSelect').disabled = true;
+    razredStatus('Unos za cijeli razred još nije podešen (config.js).', true);
+    return;
+  }
+  DB.session().then(function(sess) {
+    if (!sess) { showLogin(); return; }
+    return afterLogin(sess);
+  }).catch(function(err) { showLogin(); byId('loginError').textContent = err.message; });
+}
+
+function showLogin() {
+  byId('loginCard').style.display = '';
+  byId('razredCard').style.display = 'none';
+  byId('uceniciBlock').style.display = 'none';
+  byId('adminLink').style.display = 'none';
+}
+
+function afterLogin(sess) {
+  byId('loginCard').style.display = 'none';
+  byId('razredCard').style.display = '';
+  byId('logoutBtn').style.display = '';
+  byId('whoAmI').textContent = sess.user.email;
+  return DB.myProfile(sess.user.id).then(function(p) {
+    currentProfile = p;
+    if (p && p.ime) byId('whoAmI').textContent = p.ime;
+    byId('adminLink').style.display = (p && p.is_admin) ? '' : 'none';
+    if (p && p.aktivan === false) { razredStatus('Korisnički račun je isključen.', true); return; }
+    return loadRazredi();
+  });
+}
+
+byId('loginBtn').addEventListener('click', function() {
+  var email = byId('loginEmail').value.trim();
+  var pass  = byId('loginPass').value;
+  var err   = byId('loginError');
+  err.textContent = '';
+  if (!email || !pass) { err.textContent = 'Upiši e-mail i lozinku.'; return; }
+  var btn = byId('loginBtn');
+  btn.disabled = true; btn.textContent = 'Prijava…';
+  DB.signIn(email, pass)
+    .then(function(sess) { byId('loginPass').value = ''; return afterLogin(sess); })
+    .catch(function(e) { err.textContent = e.message; })
+    .then(function() { btn.disabled = false; btn.textContent = 'Prijava'; });
+});
+byId('loginPass').addEventListener('keydown', function(e) { if (e.key === 'Enter') byId('loginBtn').click(); });
+
+byId('logoutBtn').addEventListener('click', function() {
+  DB.signOut().then(function() {
+    currentProfile = null; razredUcenici = []; razredState = {}; currentRazredId = null;
+    byId('uceniciList').innerHTML = '';
+    showLogin();
+  });
+});
+
+/* -- Razredi i učenici -- */
+function loadRazredi() {
+  razredStatus('Učitavanje razreda…');
+  return DB.razredi().then(function(rows) {
+    var items = rows.map(function(r) {
+      return { value: r.id, label: r.naziv + (r.skolska_godina ? ' (' + r.skolska_godina + ')' : '') };
+    });
+    var last = null;
+    try { last = localStorage.getItem('ebilje_razred'); } catch (e) {}
+    fillSelect(byId('razredSelect'), items, last);
+    if (!rows.length) {
+      razredStatus('Nemaš dodijeljen nijedan razred. Javi se administratoru.');
+      byId('uceniciBlock').style.display = 'none';
+      return;
+    }
+    razredStatus('');
+    return loadUcenici(byId('razredSelect').value);
+  }).catch(function(e) { razredStatus(e.message, true); });
+}
+
+byId('razredSelect').addEventListener('change', function() { loadUcenici(this.value); });
+
+function stateKey(rid) { return 'ebilje_rs_' + rid; }
+
+function loadUcenici(rid) {
+  currentRazredId = rid;
+  try { localStorage.setItem('ebilje_razred', rid); } catch (e) {}
+  razredStatus('Učitavanje učenika…');
+  return DB.ucenici(rid).then(function(rows) {
+    razredUcenici = rows;
+    razredState = {};
+    try { razredState = JSON.parse(localStorage.getItem(stateKey(rid)) || '{}'); } catch (e) {}
+    razredStatus('');
+    renderUcenici();
+  }).catch(function(e) { razredStatus(e.message, true); });
+}
+
+function saveRazredState() {
+  if (!currentRazredId) return;
+  try { localStorage.setItem(stateKey(currentRazredId), JSON.stringify(razredState)); } catch (e) {}
+}
+
+function stOf(id) {
+  if (!razredState[id]) razredState[id] = { g: null, bod: '', ish: [] };
+  return razredState[id];
+}
+
+function razredResetIshodi() {
+  Object.keys(razredState).forEach(function(k) { razredState[k].ish = []; });
+  saveRazredState();
+}
+
+function ishodiCount(st) {
+  return (st.ish || []).filter(function(x) { return x; }).length;
+}
+
+function renderUcenici() {
+  var list = byId('uceniciList');
+  list.innerHTML = '';
+  byId('uceniciBlock').style.display = razredUcenici.length ? '' : 'none';
+  byId('uceniciCount').textContent = razredUcenici.length ? '(' + razredUcenici.length + ')' : '';
+  if (currentRazredId && !razredUcenici.length) razredStatus('U ovom razredu još nema upisanih učenika.');
+  var siu = kurOn ? kurCurrentSiu() : null;
+  var pisana = selectedType === 'pisana';
+
+  razredUcenici.forEach(function(u, i) {
+    var st = stOf(u.id);
+    var row = document.createElement('div');
+    row.className = 'ucenik' + ((st.g !== null || ishodiCount(st)) ? ' odabran' : '');
+    row.setAttribute('data-id', u.id);
+
+    var grades = '';
+    [['–', 0], ['1', 1], ['2', 2], ['3', 3], ['4', 4], ['5', 5]].forEach(function(g) {
+      var on = st.g === g[1];
+      grades += '<button type="button" class="g-btn' + (on ? ' active' : '') + '" data-g="' + g[1] + '"' +
+        (on ? ' style="background:' + GRADE_COLORS[g[1]] + ';border-color:' + GRADE_COLORS[g[1]] + '"' : '') +
+        '>' + g[0] + '</button>';
+    });
+    var bod = pisana ? '<input type="number" class="bod-input" placeholder="bod." min="0" max="999" value="' + esc(st.bod) + '">' : '';
+    var ish = '';
+    if (siu && siu.ishodi.length) {
+      ish = '<button type="button" class="ucenik-ishodi-btn">Ishodi (' + ishodiCount(st) + '/' + siu.ishodi.length + ') ▾</button>' +
+            '<div class="ucenik-ishodi" style="display:none"></div>';
+    }
+    row.innerHTML =
+      '<div class="ucenik-top"><span class="ucenik-ime"><span class="ucenik-rb">' + (i + 1) + '.</span>' +
+      esc(u.prezime) + ' ' + esc(u.ime) + '</span></div>' +
+      '<div class="ucenik-row">' + grades + bod + '</div>' + ish;
+    list.appendChild(row);
+  });
+}
+
+function renderUcenikIshodi(row, u) {
+  var siu = kurCurrentSiu();
+  var st = stOf(u.id);
+  var box = row.querySelector('.ucenik-ishodi');
+  box.innerHTML = '';
+  siu.ishodi.forEach(function(x, i) {
+    var s = st.ish[i] || 0;
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'ishod-item';
+    b.setAttribute('data-state', String(s));
+    b.setAttribute('data-idx', i);
+    b.innerHTML = '<span class="ishod-mark"></span><span class="ishod-text"></span>';
+    b.querySelector('.ishod-mark').textContent = ISHOD_LABELS[s];
+    b.querySelector('.ishod-text').textContent = x.ishod;
+    box.appendChild(b);
+  });
+  var act = document.createElement('div');
+  act.className = 'kur-actions';
+  act.innerHTML = '<button type="button" class="type-btn" data-act="all">Sve ostvareno</button>' +
+                  '<button type="button" class="type-btn" data-act="clear">Očisti</button>';
+  box.appendChild(act);
+}
+
+function refreshIshodiBtn(row, st) {
+  var siu = kurCurrentSiu();
+  var btn = row.querySelector('.ucenik-ishodi-btn');
+  var open = row.querySelector('.ucenik-ishodi').style.display !== 'none';
+  if (btn && siu) btn.textContent = 'Ishodi (' + ishodiCount(st) + '/' + siu.ishodi.length + ') ' + (open ? '▴' : '▾');
+  row.classList.toggle('odabran', st.g !== null || ishodiCount(st) > 0);
+}
+
+byId('uceniciList').addEventListener('click', function(e) {
+  var row = e.target.closest('.ucenik');
+  if (!row) return;
+  var id = row.getAttribute('data-id');
+  var u = razredUcenici.filter(function(x) { return x.id === id; })[0];
+  var st = stOf(id);
+
+  var g = e.target.closest('.g-btn');
+  if (g) {
+    var val = parseInt(g.getAttribute('data-g'), 10);
+    st.g = (st.g === val) ? null : val;
+    var all = row.querySelectorAll('.g-btn');
+    for (var i = 0; i < all.length; i++) {
+      var on = parseInt(all[i].getAttribute('data-g'), 10) === st.g;
+      all[i].classList.toggle('active', on);
+      all[i].style.background = on ? GRADE_COLORS[st.g] : '';
+      all[i].style.borderColor = on ? GRADE_COLORS[st.g] : '';
+    }
+    row.classList.toggle('odabran', st.g !== null || ishodiCount(st) > 0);
+    saveRazredState();
+    return;
+  }
+
+  if (e.target.closest('.ucenik-ishodi-btn')) {
+    var box = row.querySelector('.ucenik-ishodi');
+    var open = box.style.display === 'none';
+    if (open) renderUcenikIshodi(row, u);
+    box.style.display = open ? '' : 'none';
+    refreshIshodiBtn(row, st);
+    return;
+  }
+
+  var item = e.target.closest('.ishod-item');
+  var act = e.target.closest('[data-act]');
+  if (item || act) {
+    var n = kurCurrentSiu().ishodi.length;
+    while (st.ish.length < n) st.ish.push(0);
+    if (item) {
+      var k = parseInt(item.getAttribute('data-idx'), 10);
+      st.ish[k] = (st.ish[k] + 1) % 4;
+      item.setAttribute('data-state', String(st.ish[k]));
+      item.querySelector('.ishod-mark').textContent = ISHOD_LABELS[st.ish[k]];
+    } else {
+      var v = act.getAttribute('data-act') === 'all' ? 1 : 0;
+      for (var j = 0; j < n; j++) st.ish[j] = v;
+      renderUcenikIshodi(row, u);
+    }
+    refreshIshodiBtn(row, st);
+    saveRazredState();
+  }
+});
+
+byId('uceniciList').addEventListener('input', function(e) {
+  if (!e.target.classList.contains('bod-input')) return;
+  var row = e.target.closest('.ucenik');
+  stOf(row.getAttribute('data-id')).bod = e.target.value.trim();
+  saveRazredState();
+});
+
+byId('razredClearBtn').addEventListener('click', function() {
+  razredState = {};
+  saveRazredState();
+  renderUcenici();
+});
+
+/* Vrsta vrednovanja mijenja prikaz bodova po učeniku */
+byId('typePills').addEventListener('click', function() {
+  if (workMode === 'razred') renderUcenici();
+});
+
+/* -- Generiranje za razred -- */
+function generateRazred(topic) {
+  var max = byId('scoreMax').value.trim();
+  var items = [];
+  razredUcenici.forEach(function(u, idx) {
+    var st = stOf(u.id);
+    var hasIsh = kurOn && ishodiCount(st) > 0;
+    if (st.g === null && !hasIsh) return;
+    var g = st.g === null ? 0 : st.g;
+    var templates = TEMPLATES[selectedType][g] || TEMPLATES[selectedType][0];
+    var tpl = templates[idx % templates.length];          /* susjedni učenici dobivaju različite formulacije */
+    var scoreText = '';
+    if (selectedType === 'pisana' && st.bod) scoreText = '\nBodovi: ' + st.bod + (max ? '/' + max : '');
+    var text = buildNote(tpl, u.spol || 'M', topic, scoreText, selectedPisanaNum) +
+               (hasIsh ? ishodiNoteText(st.ish) : '');
+    items.push({ text: text, grade: g, title: u.prezime + ' ' + u.ime });
+  });
+  if (!items.length) { showToast('Nijednom učeniku nije odabrana ocjena ni ishod.'); return; }
+  renderNotes(items);
+  byId('resultsSection').style.display = '';
+  setTimeout(function() {
+    byId('resultsSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, 80);
+}
+
+/* -- Admin poveznica i zadnji način rada -- */
+if (DB.ready()) {
+  DB.session().then(function(sess) {
+    if (!sess) return;
+    return DB.myProfile(sess.user.id).then(function(p) {
+      currentProfile = p;
+      byId('adminLink').style.display = (p && p.is_admin) ? '' : 'none';
+    });
+  }).catch(function() {});
+}
+try {
+  if (localStorage.getItem('ebilje_mode') === 'razred') {
+    var wb = byId('workModeControl').querySelectorAll('.seg-btn');
+    for (var wi = 0; wi < wb.length; wi++) wb[wi].classList.toggle('active', wb[wi].getAttribute('data-value') === 'razred');
+    setWorkMode('razred');
+  }
+} catch (e) {}

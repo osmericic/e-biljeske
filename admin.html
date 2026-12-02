@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1C1C1E">
+  <meta name="robots" content="noindex">
+  <title>e-bilješke – postavke razreda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-inner">
+      <div class="navbar-brand">
+        <div class="brand-logo">
+          <img src="logo.png" alt="e-bilješke logo" width="32" height="32" style="border-radius:8px;display:block;">
+        </div>
+        <span class="navbar-title">Postavke razreda</span>
+      </div>
+      <a href="index.html" class="icon-btn" aria-label="Natrag na bilješke">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="content">
+
+    <!-- Prijava -->
+    <div id="admLogin" style="display:none">
+      <div class="section-label">Prijava administratora</div>
+      <div class="card">
+        <div class="cell cell-col">
+          <input type="email" id="admEmail" class="kur-select login-input" placeholder="e-mail" autocomplete="username">
+          <input type="password" id="admPass" class="kur-select login-input" placeholder="lozinka" autocomplete="current-password">
+          <button type="button" class="type-btn active" id="admLoginBtn">Prijava</button>
+          <p id="admLoginError" class="kur-status error"></p>
+        </div>
+      </div>
+    </div>
+
+    <p id="admMsg" class="kur-status" style="padding:0 4px 16px"></p>
+
+    <div id="admMain" style="display:none">
+
+      <div class="card">
+        <div class="cell">
+          <span class="cell-label" id="admWho"></span>
+          <button type="button" class="link-btn" id="admLogout">Odjava</button>
+        </div>
+      </div>
+
+      <div class="card type-card">
+        <div class="segmented" id="admTabs" role="group">
+          <button type="button" class="seg-btn active" data-tab="razredi">Razredi</button>
+          <button type="button" class="seg-btn" data-tab="ucenici">Učenici</button>
+          <button type="button" class="seg-btn" data-tab="nastavnici">Nastavnici</button>
+        </div>
+      </div>
+
+      <!-- RAZREDI -->
+      <section id="tab-razredi">
+        <div class="section-label">Novi razred</div>
+        <div class="card">
+          <div class="cell cell-col">
+            <span class="cell-label">Oznaka razreda</span>
+            <input type="text" id="rNaziv" class="kur-select login-input" placeholder="npr. 2.E">
+          </div>
+          <div class="cell-sep"></div>
+          <div class="cell cell-col">
+            <span class="cell-label">Zanimanje</span>
+            <select id="rZanimanje" class="kur-select"></select>
+          </div>
+          <div class="cell-sep"></div>
+          <div class="cell cell-col">
+            <span class="cell-label">Školska godina</span>
+            <input type="text" id="rGodina" class="kur-select login-input" value="2026./2027.">
+          </div>
+          <div class="kur-actions">
+            <button type="button" class="type-btn active" id="rDodaj">Dodaj razred</button>
+          </div>
+        </div>
+
+        <div class="section-label">Razredi <span class="label-opt" id="rCount"></span></div>
+        <div class="card" id="rList"></div>
+      </section>
+
+      <!-- UČENICI -->
+      <section id="tab-ucenici" style="display:none">
+        <div class="section-label">Razred</div>
+        <div class="card">
+          <div class="cell cell-col">
+            <select id="uRazred" class="kur-select"></select>
+          </div>
+        </div>
+
+        <div class="section-label">Dodaj učenike</div>
+        <div class="card">
+          <textarea id="uPaste" class="topic-input" rows="6"
+            placeholder="Zalijepi popis iz e-Dnevnika, jedan učenik po retku, npr.&#10;Horvat Luka&#10;Kovač Ana"></textarea>
+          <div class="cell-sep"></div>
+          <div class="cell">
+            <span class="cell-label">Redoslijed u retku</span>
+            <div class="segmented" id="uFormat" role="group">
+              <button type="button" class="seg-btn active" data-value="pi">Prezime Ime</button>
+              <button type="button" class="seg-btn" data-value="ip">Ime Prezime</button>
+            </div>
+          </div>
+          <div class="kur-actions">
+            <button type="button" class="type-btn" id="uPregled">Pregledaj</button>
+            <button type="button" class="type-btn active" id="uSpremi" disabled>Spremi učenike</button>
+          </div>
+          <div id="uPreview"></div>
+        </div>
+
+        <div class="section-label">Učenici u razredu <span class="label-opt" id="uCount"></span></div>
+        <p class="results-hint">Dodir na M/Ž mijenja spol (važno za rod u bilješkama).</p>
+        <div class="card" id="uList"></div>
+      </section>
+
+      <!-- NASTAVNICI -->
+      <section id="tab-nastavnici" style="display:none">
+        <p class="results-hint">Nove nastavnike dodaješ u Supabaseu: Authentication → Users → Add user (e-mail i lozinka).
+          Ovdje im upisuješ ime i dodjeljuješ razrede.</p>
+        <div id="nList"></div>
+      </section>
+
+    </div>
+    <div style="height:48px"></div>
+  </main>
+
+  <div id="toast" class="toast" role="alert"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="db.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>

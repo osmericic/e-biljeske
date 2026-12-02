@@ -20,16 +20,32 @@
         </div>
         <span class="navbar-title">e-bilješke</span>
       </div>
+      <div class="navbar-actions">
+      <a href="admin.html" class="icon-btn" id="adminLink" aria-label="Postavke razreda" style="display:none">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z" stroke="currentColor" stroke-width="1.6"/>
+        </svg>
+      </a>
       <button type="button" class="icon-btn" id="infoBtn" aria-label="O aplikaciji">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
           <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
           <path d="M12 11v5M12 8v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
         </svg>
       </button>
+      </div>
     </div>
   </header>
 
   <main class="content">
+
+    <!-- Način rada -->
+    <div class="card type-card">
+      <div class="segmented" id="workModeControl" role="group">
+        <button type="button" class="seg-btn active" data-value="single">Jedan učenik</button>
+        <button type="button" class="seg-btn" data-value="razred">Cijeli razred</button>
+      </div>
+    </div>
 
     <!-- Kurikul -->
     <div class="section-label">Kurikul <span class="label-opt">(neobavezno)</span></div>
@@ -103,6 +119,7 @@
       </div>
     </div>
 
+    <div id="singleSection">
     <!-- Ocjena & Spol -->
     <div class="section-label">Ocjena i učenik/ca</div>
     <div class="card">
@@ -130,6 +147,41 @@
       </div>
 
     </div>
+    </div>
+
+    <!-- Cijeli razred -->
+    <div id="razredSection" style="display:none">
+      <div class="section-label">Razred</div>
+      <div class="card" id="loginCard" style="display:none">
+        <div class="cell cell-col">
+          <span class="cell-label">Prijava nastavnika</span>
+          <input type="email" id="loginEmail" class="kur-select login-input" placeholder="e-mail" autocomplete="username">
+          <input type="password" id="loginPass" class="kur-select login-input" placeholder="lozinka" autocomplete="current-password">
+          <button type="button" class="type-btn active" id="loginBtn">Prijava</button>
+          <p id="loginError" class="kur-status error"></p>
+        </div>
+      </div>
+      <div class="card" id="razredCard" style="display:none">
+        <div class="cell">
+          <span class="cell-label" id="whoAmI"></span>
+          <button type="button" class="link-btn" id="logoutBtn">Odjava</button>
+        </div>
+        <div class="cell-sep"></div>
+        <div class="cell cell-col">
+          <span class="cell-label">Moj razred</span>
+          <select id="razredSelect" class="kur-select"></select>
+        </div>
+        <p id="razredStatus" class="kur-status"></p>
+      </div>
+      <div id="uceniciBlock" style="display:none">
+        <div class="section-label">Učenici <span class="label-opt" id="uceniciCount"></span></div>
+        <p class="results-hint">Odaberi ocjenu (ili „–” za bez ocjene). Bilješka se radi samo za učenike kojima je nešto odabrano.</p>
+        <div class="card" id="uceniciList"></div>
+        <div class="kur-actions" style="padding:0 0 16px">
+          <button type="button" class="type-btn" id="razredClearBtn">Očisti sve odabire</button>
+        </div>
+      </div>
+    </div>
 
     <!-- Opcije za pisanu provjeru -->
     <div id="pisanaSection">
@@ -148,10 +200,10 @@
       <div class="section-label">Bodovi <span class="label-opt">(neobavezno)</span></div>
       <div class="card">
         <div class="cell">
-          <span class="cell-label">Ostvareno / Ukupno</span>
+          <span class="cell-label" id="scoreLabel">Ostvareno / Ukupno</span>
           <div class="score-row">
             <input type="number" id="scoreGot" class="score-input" placeholder="0" min="0" max="999">
-            <span class="score-sep">/</span>
+            <span class="score-sep" id="scoreSep">/</span>
             <input type="number" id="scoreMax" class="score-input" placeholder="0" min="0" max="999">
           </div>
         </div>
@@ -216,6 +268,9 @@
     </div>
   </div>
 
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="db.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
