@@ -938,15 +938,18 @@ byId('loginBtn').addEventListener('click', function() {
   if (!email || !pass) { err.textContent = 'Upiši e-mail i lozinku.'; return; }
   var btn = byId('loginBtn');
   btn.disabled = true; btn.textContent = 'Prijava…';
+  authBusy = true;
   DB.signIn(email, pass)
     .then(function(sess) { byId('loginPass').value = ''; return afterLogin(sess); })
     .catch(function(e) { err.textContent = e.message; })
-    .then(function() { btn.disabled = false; btn.textContent = 'Prijava'; });
+    .then(function() { btn.disabled = false; btn.textContent = 'Prijava'; authBusy = false; });
 });
 byId('loginPass').addEventListener('keydown', function(e) { if (e.key === 'Enter') byId('loginBtn').click(); });
 
 byId('logoutBtn').addEventListener('click', function() {
+  authBusy = true;
   DB.signOut().then(function() {
+    authBusy = false;
     currentProfile = null; razredUcenici = []; razredState = {}; currentRazredId = null;
     byId('uceniciList').innerHTML = '';
     showLogin();
@@ -1171,6 +1174,22 @@ function generateRazred(topic) {
     byId('resultsSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }, 80);
 }
+
+/* -- Promjena prijave u drugoj kartici: osvježi prikaz razreda -- */
+var authBusy = false;
+DB.onAuthChange(function(uid) {
+  if (authBusy) return;
+  var cur = currentProfile ? currentProfile.id : null;
+  if (uid === cur) return;
+  currentProfile = null; razredUcenici = []; razredState = {}; currentRazredId = null;
+  byId('uceniciList').innerHTML = '';
+  byId('adminLink').style.display = 'none';
+  if (workMode === 'razred') razredInit();
+  else if (uid) DB.myProfile(uid).then(function(p) {
+    currentProfile = p;
+    byId('adminLink').style.display = (p && p.is_admin) ? '' : 'none';
+  }).catch(function() {});
+});
 
 /* -- Admin poveznica i zadnji način rada -- */
 if (DB.ready()) {

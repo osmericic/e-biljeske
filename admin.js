@@ -20,7 +20,7 @@ function msg(text, isError) {
 }
 function fail(e) { msg(e.message || String(e), true); }
 
-var A = { razredi: [], profiles: [], dodjele: [], zanimanja: [], preview: [] };
+var A = { me: null, razredi: [], profiles: [], dodjele: [], zanimanja: [], preview: [] };
 
 /* ---------- Prijava ---------- */
 function start() {
@@ -51,12 +51,15 @@ function enter(sess) {
 byId('admLoginBtn').addEventListener('click', function() {
   var err = byId('admLoginError');
   err.textContent = '';
+  A.loggingIn = true;
   DB.signIn(byId('admEmail').value.trim(), byId('admPass').value)
     .then(function(sess) { byId('admPass').value = ''; return enter(sess); })
-    .catch(function(e) { err.textContent = e.message; });
+    .catch(function(e) { err.textContent = e.message; })
+    .then(function() { A.loggingIn = false; });
 });
 byId('admPass').addEventListener('keydown', function(e) { if (e.key === 'Enter') byId('admLoginBtn').click(); });
 byId('admLogout').addEventListener('click', function() {
+  A.loggingOut = true;
   DB.signOut().then(function() { location.reload(); });
 });
 
@@ -297,6 +300,12 @@ byId('nList').addEventListener('change', function(e) {
   var nid = e.target.closest('.card').getAttribute('data-id');
   DB.updateProfile(nid, { ime: e.target.value.trim() || null })
     .then(function() { showToast('Ime spremljeno.'); }).catch(fail);
+});
+
+/* Ako se u drugoj kartici netko drugi prijavi ili odjavi, ova stranica se osvježi */
+DB.onAuthChange(function(uid) {
+  if (A.loggingIn || A.loggingOut) return;
+  if (uid !== (A.me || null)) location.reload();
 });
 
 start();

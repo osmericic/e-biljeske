@@ -14,7 +14,14 @@ var DB = (function() {
     return sb;
   }
   function unwrap(res) {
-    if (res.error) throw new Error(res.error.message || 'Greška baze.');
+    if (res.error) {
+      var m = res.error.message || 'Greška baze.';
+      if (/row-level security|permission denied/i.test(m)) {
+        m = 'Nemaš ovlasti za ovu radnju. Provjeri jesi li prijavljen kao administrator ' +
+            '(prijava vrijedi za cijeli preglednik – i za aplikaciju i za postavke).';
+      }
+      throw new Error(m);
+    }
     return res.data;
   }
 
@@ -34,6 +41,13 @@ var DB = (function() {
       });
     },
     signOut: function() { return sb ? sb.auth.signOut() : Promise.resolve(); },
+    /* Poziva cb(korisnikId ili null) kad se prijava promijeni – i u drugoj kartici istog preglednika */
+    onAuthChange: function(cb) {
+      if (!sb || !sb.auth.onAuthStateChange) return;
+      sb.auth.onAuthStateChange(function(ev, sess) {
+        if (ev === 'SIGNED_IN' || ev === 'SIGNED_OUT' || ev === 'USER_UPDATED') cb(sess ? sess.user.id : null);
+      });
+    },
     changePassword: function(pw) {
       return need().auth.updateUser({ password: pw }).then(unwrap);
     },
