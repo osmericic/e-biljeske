@@ -1313,8 +1313,8 @@
      ],
      "ishodi": [
       {
-       "ishod": "Objasniti funkciju osnovnih protokola tijekom enksapsulacije podataka koji prolaze kroz aktivno mrežno sučelje",
-       "dobar": "Objasniti funkciju protokola tijekom enksapsulacije podataka koji prolaze kroz aktivno mrežno sučelje"
+       "ishod": "Objasniti funkciju osnovnih protokola tijekom enkapsulacije podataka koji prolaze kroz aktivno mrežno sučelje",
+       "dobar": "Objasniti funkciju protokola tijekom enkapsulacije podataka koji prolaze kroz aktivno mrežno sučelje"
       },
       {
        "ishod": "Razlikovati slojne modele računalne mreže",
