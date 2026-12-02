@@ -148,69 +148,79 @@ var TEMPLATES = {
     1: [
       "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalnu razinu usvojenosti gradiva. Potreban je intenzivniji rad i redovitije učenje.{SCORE}",
       "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} ne vlada dostatnim znanjem. Preporučuje se konzultacija s nastavnikom i redovitije ponavljanje gradiva.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\nRezultati upućuju na neostvarenost temeljnih ishoda učenja. Neophodna su pojačana ponavljanja gradiva.{SCORE}"
+      "{NUM} pisana provjera znanja – {TOPIC}.\nRezultati upućuju na neostvarenost temeljnih ishoda učenja. Potrebno je pojačano ponavljanje gradiva.{SCORE}"
     ],
     0: [
       "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} razumijevanje obrađenog gradiva.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} i {je pokazao|je pokazala} usvojenost sadržaja.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} redovito prati gradivo i {je izvršio|je izvršila} provjeru savjesno.{SCORE}"
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} i {pokazao|pokazala} usvojenost sadržaja.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} redovito prati gradivo; provjeri je {pristupio|pristupila} savjesno.{SCORE}"
     ]
   },
 
   /* ---------- USMENO ODGOVARANJE ---------- */
   usmeno: {
     5: [
-      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica} sigurno, samostalno i točno odgovara na sva postavljena pitanja."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} sigurno, samostalno i točno odgovara na sva postavljena pitanja.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} izvrsno vlada gradivom te jasno i argumentirano obrazlaže odgovore.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je točno i potpuno odgovorio|je točno i potpuno odgovorila} na sva pitanja, povezujući sadržaje s primjerima iz prakse."
     ],
     4: [
-      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica}, uz manju nesigurnost, točno odgovara na većinu postavljenih pitanja."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica}, uz manju nesigurnost, točno odgovara na većinu postavljenih pitanja.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} dobro vlada gradivom; odgovori su uglavnom točni, uz manje nepreciznosti.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je samostalno odgovorio|je samostalno odgovorila} na većinu pitanja, a uz manju pomoć i na složenija."
     ],
     3: [
-      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica} {je djelomično točno odgovorio|je djelomično točno odgovorila} na veći dio postavljenih pitanja."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je djelomično točno odgovorio|je djelomično točno odgovorila} na veći dio postavljenih pitanja.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} poznaje osnovne pojmove, no odgovori na složenija pitanja nisu potpuni.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} odgovara uz povremenu pomoć nastavnika; preporučuje se ponavljanje složenijih sadržaja."
     ],
     2: [
-      "Usmena provjera znanja.\n{TOPIC}\n{Učenik|Učenica} vlada osnovnim pojmovima. Za bolju ocjenu, potrebno je više rada."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} vlada osnovnim pojmovima. Za bolju ocjenu potrebno je više rada.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} uz pomoć nastavnika odgovara na osnovna pitanja; potrebno je redovitije ponavljanje gradiva.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} minimalnu razinu usvojenosti gradiva; uz redovit rad moguć je napredak."
     ],
     1: [
-      "Usmena provjera znanja.\n{Učenik|Učenica} ne pokazuje razumijevanje osnovnih pojmova te nije u mogućnosti točno odgovoriti na većinu postavljenih pitanja ni uz pomoć. Potrebno je značajno više rada i ponavljanja temeljnih sadržaja."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} ne pokazuje razumijevanje osnovnih pojmova te ni uz pomoć ne odgovara točno na većinu postavljenih pitanja. Potrebno je značajno više rada i ponavljanja temeljnih sadržaja.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalnu razinu usvojenosti gradiva. Potrebno je redovito učenje i ponavljanje.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} ne vlada temeljnim pojmovima. Preporučuje se konzultacija s nastavnikom i redovitije ponavljanje gradiva."
     ],
     0: [
-      "Usmena provjera znanja.\n{TOPIC}: {Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u usmenim aktivnostima i {je pokazao|je pokazala} razumijevanje gradiva.",
-      "Usmena provjera znanja.\n{TOPIC}: {Učenik|Učenica} {je pokazao|je pokazala} dobre komunikacijske vještine i znanje u diskusiji.",
-      "Usmena provjera znanja.\n{TOPIC} – praćenje: {Učenik|Učenica} redovito odgovara na pitanja i pokazuje interes za gradivo."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u usmenim aktivnostima i {pokazao|pokazala} razumijevanje gradiva.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobre komunikacijske vještine i znanje u raspravi.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} redovito odgovara na pitanja i pokazuje interes za gradivo."
     ]
   },
 
   /* ---------- LABORATORIJSKA VJEŽBA ---------- */
   lv: {
     5: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je samostalno i precizno izveo|je samostalno i precizno izvela} vježbu te {je jasno komentirao|je jasno komentirala} i {je obrazložio|je obrazložila} rezultate.",
-      "LV – {TOPIC}.\n{Učenik|Učenica} {je s visokom preciznošću izveo|je s visokom preciznošću izvela} vježbu i {je napisao|je napisala} potpuno i točno izvješće.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je samostalno i precizno izveo|je samostalno i precizno izvela} vježbu te {jasno komentirao|jasno komentirala} i {obrazložio|obrazložila} rezultate.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je s visokom preciznošću izveo|je s visokom preciznošću izvela} vježbu i {napisao|napisala} potpuno i točno izvješće.",
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} pokazuje izvrsnu kompetentnost u izvođenju vježbe i jasnom tumačenju rezultata."
     ],
     4: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je samostalno izveo|je samostalno izvela} vježbu uz manje poteškoće i {je napisao|je napisala} dobro izvješće.",
-      "LV – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobru vještinu rada uz manje nesigurnosti u pojedinim koracima.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je samostalno izveo|je samostalno izvela} vježbu uz manje poteškoće i {napisao|napisala} dobro izvješće.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobru vještinu rada uz manje nesigurnosti u pojedinim koracima.",
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} uglavnom ispravno provodi zadatke; izvješće je dobro, s manjim propustima."
     ],
     3: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je uz povremenu pomoć izveo|je uz povremenu pomoć izvela} vježbu i {je napisao|je napisala} djelomično potpuno izvješće.",
-      "LV – {TOPIC}.\n{Učenik|Učenica} vlada temeljnim postupcima, no za potpunu samostalnost potrebno je više vježbe.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je uz povremenu pomoć izveo|je uz povremenu pomoć izvela} vježbu; izvješće nije u potpunosti dovršeno.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} vlada temeljnim postupcima, no za potpunu samostalnost potrebno je više vježbe.",
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je savladao|je savladala} osnove postupka; preporučuje se ponavljanje radi veće sigurnosti."
     ],
     2: [
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je izveo|je izvela} vježbu uz stalnu pomoć nastavnika. Potrebno je više samostalnog vježbanja.",
-      "LV – {TOPIC}.\n{Učenik|Učenica} teže prati postupak; preporučuje se ponavljanje teorijskog dijela gradiva.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} teže prati postupak; preporučuje se ponavljanje teorijskog dijela gradiva.",
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je ostvario|je ostvarila} minimalnu razinu vještina; uz redovit rad može postići napredak."
     ],
     1: [
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalnu razinu praktičnih vještina ni uz stalnu pomoć nastavnika.",
-      "LV – {TOPIC}.\n{Učenik|Učenica} ne vlada postupcima laboratorijske vježbe. Neophodna je konzultacija s nastavnikom.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} ne vlada postupcima laboratorijske vježbe. Neophodna je konzultacija s nastavnikom.",
       "Laboratorijska vježba – {TOPIC}.\nRezultati upućuju na nedovoljnu razinu praktičnih vještina. Potrebno je intenzivnije vježbanje."
     ],
     0: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je redovito i savjesno izveo|je redovito i savjesno izvela} vježbu te {je predao|je predala} uredno izvješće.",
-      "LV – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u izvođenju vježbe i pokazuje napredak.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je redovito i savjesno izveo|je redovito i savjesno izvela} vježbu te {predao|predala} uredno izvješće.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u izvođenju vježbe i pokazuje napredak.",
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} savjesno radi i predaje izvješća na vrijeme."
     ]
   },
@@ -244,8 +254,8 @@ var TEMPLATES = {
     ],
     0: [
       "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u pripremi i izlaganju, pokazujući trud i inicijativu.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} prezentaciju na vrijeme i {je pokazao|je pokazala} angažiranost.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} savjesno pristupa zadacima i redovito izvršava obaveze."
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} prezentaciju na vrijeme i {pokazao|pokazala} angažiranost.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} savjesno pristupa zadacima i redovito izvršava obveze."
     ]
   },
 
@@ -263,7 +273,7 @@ var TEMPLATES = {
     ],
     3: [
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} sudjeluje kada je {pozvan|pozvana}, ponekad s nepotpunim odgovorima.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} zadovoljavajuću angažiranost, ali treba biti {aktivniji|aktivnija} na nastavi.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} zadovoljavajuću angažiranost, ali treba biti {aktivniji|aktivnija} u nastavi.",
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} se trudi, no angažiranost je promjenjiva; preporučuje se redovitije sudjelovanje."
     ],
     2: [
@@ -272,12 +282,12 @@ var TEMPLATES = {
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} prati nastavu, ali rijetko sudjeluje; za napredak je potrebna aktivnija uključenost."
     ],
     1: [
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne sudjeluje aktivno na nastavi. Neophodan je razgovor o pristupu učenju.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne pokazuje dostatnu angažiranost; neophodno je poboljšati pristup nastavnom procesu.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne sudjeluje aktivno u nastavi. Neophodan je razgovor o pristupu učenju.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne pokazuje dostatnu angažiranost; potrebno je poboljšati pristup nastavi.",
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne sudjeluje u nastavnim aktivnostima. Preporučuje se razgovor s razrednikom/razrednicom."
     ],
     0: [
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} i {je pokazao|je pokazala} pozitivan odnos prema gradivu.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} i {pokazao|pokazala} pozitivan odnos prema gradivu.",
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je redovito izvršavao|je redovito izvršavala} zadatke na satu i pokazuje napredak.",
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} savjesno radi i angažirano prati nastavu."
     ]
@@ -306,9 +316,9 @@ var TEMPLATES = {
       "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} zadatak, ali rješenje ne zadovoljava; preporučuje se više truda."
     ],
     1: [
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} nije {predao|predala} domaću zadaću. Preporučuje se redovitije izvršavanje obaveza.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} nije {predao|predala} domaću zadaću. Preporučuje se redovitije izvršavanje obveza.",
       "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} ne predaje domaće zadaće; preporučuje se konzultacija s nastavnikom.",
-      "Domaća zadaća – {TOPIC}.\nZadatak nije predan. Neophodno je poboljšati redovitost izvršavanja obaveza."
+      "Domaća zadaća – {TOPIC}.\nZadatak nije predan. Neophodno je poboljšati redovitost izvršavanja obveza."
     ],
     0: [
       "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je savjesno i redovito predao|je savjesno i redovito predala} domaće zadaće.",
@@ -337,15 +347,15 @@ var TEMPLATES = {
     2: [
       "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} minimalan rad. Uz pažljiviju pripremu može postići bolji rezultat.",
       "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je obradio|je obradila} samo najosnovnije aspekte teme. Preporučuje se konzultacija s nastavnikom.",
-      "Projektni/seminarski rad – {TOPIC}.\nRad zadovoljava minimalne zahtjeve; uz više truda {Učenik|Učenica} može postići bolji rezultat."
+      "Projektni/seminarski rad – {TOPIC}.\nRad zadovoljava minimalne zahtjeve; uz više truda {učenik|učenica} može postići bolji rezultat."
     ],
     1: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} nije {predao|predala} rad ili isti ne zadovoljava minimalne zahtjeve.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} nije {predao|predala} rad ili rad ne zadovoljava minimalne zahtjeve.",
       "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalne ishode učenja. Neophodna je konzultacija s nastavnikom.",
-      "Projektni/seminarski rad – {TOPIC}.\nRad nije predan ili ne zadovoljava zahtjeve. Potrebno je intenzivnije angažiranje."
+      "Projektni/seminarski rad – {TOPIC}.\nRad nije predan ili ne zadovoljava zahtjeve. Potreban je veći angažman."
     ],
     0: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je aktivno radio|je aktivno radila} na projektu i {je pokazao|je pokazala} napredak u istraživanju teme.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je aktivno radio|je aktivno radila} na projektu i {pokazao|pokazala} napredak u istraživanju teme.",
       "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} redovito izvršava zadatke vezane uz projekt.",
       "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} savjesno pristupa projektnom radu i redovito predaje materijale."
     ]
@@ -809,15 +819,18 @@ byId('kurModul').addEventListener('change', kurRenderSiuSelect);
 byId('kurSiu').addEventListener('change', kurRenderSiu);
 
 /* -- Tekst ishoda za bilješku -- */
-function ishodiNoteText(states) {
+function ishodiNoteText(states, grade) {
   states = states || ishodiState;
+  if (grade == null) grade = selectedGrade;
   var s = kurCurrentSiu();
   if (!s) return '';
   var grp = { 1: [], 2: [], 3: [] };
   for (var i = 0; i < s.ishodi.length; i++) {
     var st = states[i];
     if (!st) continue;
-    var t = s.ishodi[i].ishod.replace(/[.;\s]+$/, '');
+    /* Za ocjene 4 i 5 ostvareni ishod opisuje se razinom »dobar« iz kurikula (bogatiji opis) */
+    var src = (st === 1 && grade >= 4 && s.ishodi[i].dobar) ? s.ishodi[i].dobar : s.ishodi[i].ishod;
+    var t = src.replace(/[.;\s]+$/, '');
     if (!/^.[A-ZČĆŽŠĐ0-9]/.test(t)) t = t.charAt(0).toLowerCase() + t.slice(1);
     grp[st].push(t);
   }
@@ -1148,7 +1161,7 @@ function generateRazred(topic) {
     var scoreText = '';
     if (selectedType === 'pisana' && st.bod) scoreText = '\nBodovi: ' + st.bod + (max ? '/' + max : '');
     var text = buildNote(tpl, u.spol || 'M', topic, scoreText, selectedPisanaNum) +
-               (hasIsh ? ishodiNoteText(st.ish) : '');
+               (hasIsh ? ishodiNoteText(st.ish, g) : '');
     items.push({ text: text, grade: g, title: u.prezime + ' ' + u.ime });
   });
   if (!items.length) { showToast('Nijednom učeniku nije odabrana ocjena ni ishod.'); return; }
