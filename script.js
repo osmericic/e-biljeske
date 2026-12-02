@@ -68,7 +68,7 @@ byId('activateBtn').addEventListener('click', function() {
       saveToken(data.expires_at);
       byId('activationOverlay').style.display = 'none';
       document.body.style.overflow = '';
-      showToast('Licenca aktivirana ✓');
+      showToast('Licenca je aktivirana.');
     } else {
       errEl.textContent    = data.message || 'Nevažeći aktivacijski kod.';
       errEl.style.display  = 'block';
@@ -485,11 +485,15 @@ byId('generateBtn').addEventListener('click', function() {
 function renderNotes(notes) {
   var container = byId('noteCards');
   container.innerHTML = '';
+  byId('emptyState').style.display = 'none';
+  var tracked = notes.length > 0 && typeof notes[0] === 'object' && notes[0].title;
+  byId('noteCards').classList.toggle('razred-notes', !!tracked);
+  byId('copyProgress').textContent = '';
+  byId('copyProgress').style.display = tracked ? '' : 'none';
 
   for (var i = 0; i < notes.length; i++) {
     (function(item, idx) {
       if (typeof item === 'string') item = { text: item, grade: selectedGrade };
-      var text  = item.text;
       var color = GRADE_COLORS[item.grade];
       var label = GRADE_LABELS[item.grade];
       var card = document.createElement('div');
@@ -506,22 +510,27 @@ function renderNotes(notes) {
 
       var body = document.createElement('div');
       body.className = 'note-text';
-      body.textContent = text;          /* čuva \n kao whitespace:pre-line */
+      body.setAttribute('contenteditable', 'true');
+      body.setAttribute('spellcheck', 'false');
+      body.textContent = item.text;          /* čuva \n kao whitespace:pre-line */
 
       var footer = document.createElement('div');
       footer.className = 'note-footer';
+      var count = document.createElement('span');
+      count.className = 'note-count';
+      function upd() { count.textContent = body.innerText.trim().length + ' znakova'; }
+      upd();
+      body.addEventListener('input', upd);
 
       var copyBtn = document.createElement('button');
       copyBtn.type = 'button';
       copyBtn.className = 'btn-copy';
-      copyBtn.innerHTML =
-        '<svg width="14" height="14" viewBox="0 0 24 24" fill="none">' +
-        '<rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2"/>' +
-        '<path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="2"/>' +
-        '</svg> Kopiraj';
+      copyBtn.innerHTML = COPY_ICON + (tracked ? ' Kopiraj i dalje' : ' Kopiraj');
+      copyBtn.addEventListener('click', function() {
+        doCopy(body.innerText.trim(), copyBtn, tracked ? function() { markCopied(card); } : null);
+      });
 
-      copyBtn.addEventListener('click', function() { doCopy(text, copyBtn); });
-
+      footer.appendChild(count);
       footer.appendChild(copyBtn);
       card.appendChild(hdr);
       card.appendChild(body);
@@ -529,26 +538,57 @@ function renderNotes(notes) {
       container.appendChild(card);
     })(notes[i], i);
   }
+  if (tracked) updateCopyProgress();
+}
+
+var COPY_ICON =
+  '<svg width="14" height="14" viewBox="0 0 24 24" fill="none">' +
+  '<rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2"/>' +
+  '<path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="2"/>' +
+  '</svg>';
+var CHECK_ICON =
+  '<svg width="14" height="14" viewBox="0 0 24 24" fill="none">' +
+  '<polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>';
+
+function updateCopyProgress() {
+  var all = byId('noteCards').querySelectorAll('.note-card');
+  var done = byId('noteCards').querySelectorAll('.note-card.copied');
+  byId('copyProgress').textContent = 'Kopirano ' + done.length + ' / ' + all.length;
+  byId('copyProgress').classList.toggle('done', all.length > 0 && done.length === all.length);
+}
+
+/* „Kopiraj i dalje”: označi karticu i prijeđi na sljedeću nekopiranu */
+function markCopied(card) {
+  card.classList.add('copied');
+  updateCopyProgress();
+  var next = card.nextElementSibling;
+  while (next && next.classList.contains('copied')) next = next.nextElementSibling;
+  if (!next) {
+    var first = byId('noteCards').querySelector('.note-card:not(.copied)');
+    next = first;
+  }
+  if (next) {
+    next.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    var b = next.querySelector('.btn-copy');
+    if (b) setTimeout(function() { b.focus({ preventScroll: true }); }, 300);
+  } else {
+    showToast('Sve bilješke su kopirane.');
+  }
 }
 
 /* ============================================================
    Kopiranje u clipboard
    ============================================================ */
-function doCopy(text, btn) {
+function doCopy(text, btn, after) {
+  var label = btn.innerHTML;
   function onOk() {
     btn.classList.add('copied');
-    btn.innerHTML =
-      '<svg width="14" height="14" viewBox="0 0 24 24" fill="none">' +
-      '<polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>' +
-      '</svg> Kopirano!';
-    showToast('Kopirano u clipboard!');
+    btn.innerHTML = CHECK_ICON + ' Kopirano';
+    showToast('Kopirano u međuspremnik.');
+    if (after) after();
     setTimeout(function() {
       btn.classList.remove('copied');
-      btn.innerHTML =
-        '<svg width="14" height="14" viewBox="0 0 24 24" fill="none">' +
-        '<rect x="9" y="9" width="13" height="13" rx="2" stroke="currentColor" stroke-width="2"/>' +
-        '<path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke="currentColor" stroke-width="2"/>' +
-        '</svg> Kopiraj';
+      btn.innerHTML = label;
     }, 2500);
   }
 
@@ -784,6 +824,7 @@ function kurRenderSiu() {
     b.innerHTML = '<span class="ishod-mark"></span><span class="ishod-text"></span>';
     b.querySelector('.ishod-mark').textContent = ISHOD_LABELS[0];
     b.querySelector('.ishod-text').textContent = x.ishod;
+    if (x.dobar) b.title = 'Uz ocjenu 4 ili 5 u bilješku ide razina „dobar”:\n' + x.dobar;
     list.appendChild(b);
   });
   byId('ishodiSection').style.display = workMode === 'single' ? '' : 'none';
@@ -883,6 +924,9 @@ function setWorkMode(mode) {
   byId('scoreSep').style.display = raz ? 'none' : '';
   byId('scoreLabel').textContent = raz ? 'Ukupno bodova' : 'Ostvareno / Ukupno';
   byId('resultsSection').style.display = 'none';
+  byId('emptyState').style.display = '';
+  if (!raz) byId('uceniciBlock').style.display = 'none';
+  else if (razredUcenici.length) byId('uceniciBlock').style.display = '';
   if (raz) razredInit();
 }
 
@@ -1012,41 +1056,110 @@ function ishodiCount(st) {
   return (st.ish || []).filter(function(x) { return x; }).length;
 }
 
+var focusedUcenik = null;
+
 function renderUcenici() {
   var list = byId('uceniciList');
   list.innerHTML = '';
-  byId('uceniciBlock').style.display = razredUcenici.length ? '' : 'none';
+  byId('uceniciBlock').style.display = (razredUcenici.length && workMode === 'razred') ? '' : 'none';
   byId('uceniciCount').textContent = razredUcenici.length ? '(' + razredUcenici.length + ')' : '';
   if (currentRazredId && !razredUcenici.length) razredStatus('U ovom razredu još nema upisanih učenika.');
   var siu = kurOn ? kurCurrentSiu() : null;
   var pisana = selectedType === 'pisana';
+  list.classList.toggle('s-bodovima', pisana);
+  list.classList.toggle('s-ishodima', !!(siu && siu.ishodi.length));
+
+  var head = document.createElement('div');
+  head.className = 'u-grid u-head';
+  head.innerHTML = '<span>R. br.</span><span>Učenik</span><span>Ocjena</span>' +
+    '<span class="u-bod">Bodovi</span><span class="u-ish">Ishodi</span>';
+  list.appendChild(head);
 
   razredUcenici.forEach(function(u, i) {
     var st = stOf(u.id);
     var row = document.createElement('div');
-    row.className = 'ucenik' + ((st.g !== null || ishodiCount(st)) ? ' odabran' : '');
+    row.className = 'ucenik' + ((st.g !== null || ishodiCount(st)) ? ' odabran' : '') +
+                    (focusedUcenik === u.id ? ' focus' : '');
     row.setAttribute('data-id', u.id);
 
     var grades = '';
     [['–', 0], ['1', 1], ['2', 2], ['3', 3], ['4', 4], ['5', 5]].forEach(function(g) {
       var on = st.g === g[1];
-      grades += '<button type="button" class="g-btn' + (on ? ' active' : '') + '" data-g="' + g[1] + '"' +
+      grades += '<button type="button" tabindex="-1" class="g-btn' + (on ? ' active' : '') + '" data-g="' + g[1] + '"' +
         (on ? ' style="background:' + GRADE_COLORS[g[1]] + ';border-color:' + GRADE_COLORS[g[1]] + '"' : '') +
-        '>' + g[0] + '</button>';
+        ' title="' + (g[1] ? 'Ocjena ' + g[1] : 'Bez ocjene') + '">' + g[0] + '</button>';
     });
-    var bod = pisana ? '<input type="number" class="bod-input" placeholder="bod." min="0" max="999" value="' + esc(st.bod) + '">' : '';
-    var ish = '';
+    var bod = pisana ? '<input type="number" class="bod-input" placeholder="–" min="0" max="999" value="' + esc(st.bod) + '">' : '';
+    var ishBtn = '', ishBox = '';
     if (siu && siu.ishodi.length) {
-      ish = '<button type="button" class="ucenik-ishodi-btn">Ishodi (' + ishodiCount(st) + '/' + siu.ishodi.length + ') ▾</button>' +
-            '<div class="ucenik-ishodi" style="display:none"></div>';
+      ishBtn = '<button type="button" tabindex="-1" class="ucenik-ishodi-btn">' + ishodiCount(st) + '/' + siu.ishodi.length + ' ▾</button>';
+      ishBox = '<div class="ucenik-ishodi" style="display:none"></div>';
     }
     row.innerHTML =
-      '<div class="ucenik-top"><span class="ucenik-ime"><span class="ucenik-rb">' + (i + 1) + '.</span>' +
-      esc(u.prezime) + ' ' + esc(u.ime) + '</span></div>' +
-      '<div class="ucenik-row">' + grades + bod + '</div>' + ish;
+      '<div class="u-grid">' +
+        '<span class="ucenik-rb">' + (u.redni_broj || i + 1) + '.</span>' +
+        '<span class="ucenik-ime">' + esc(u.prezime) + ' ' + esc(u.ime) + '</span>' +
+        '<span class="ucenik-row">' + grades + '</span>' +
+        '<span class="u-bod">' + bod + '</span>' +
+        '<span class="u-ish">' + ishBtn + '</span>' +
+      '</div>' + ishBox;
     list.appendChild(row);
   });
 }
+
+function setFocusUcenik(id, scroll) {
+  focusedUcenik = id;
+  var rows = byId('uceniciList').querySelectorAll('.ucenik');
+  for (var i = 0; i < rows.length; i++) {
+    var on = rows[i].getAttribute('data-id') === id;
+    rows[i].classList.toggle('focus', on);
+    if (on && scroll) rows[i].scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+}
+
+function applyGrade(row, val) {
+  var st = stOf(row.getAttribute('data-id'));
+  st.g = val;
+  var all = row.querySelectorAll('.g-btn');
+  for (var i = 0; i < all.length; i++) {
+    var on = parseInt(all[i].getAttribute('data-g'), 10) === st.g;
+    all[i].classList.toggle('active', on);
+    all[i].style.background = on ? GRADE_COLORS[st.g] : '';
+    all[i].style.borderColor = on ? GRADE_COLORS[st.g] : '';
+  }
+  row.classList.toggle('odabran', st.g !== null || ishodiCount(st) > 0);
+  saveRazredState();
+}
+
+/* Tipkovnica: 1–5 ocjena, 0 bez ocjene, Del briše, ↑/↓ pomiče, I otvara ishode */
+document.addEventListener('keydown', function(e) {
+  if (workMode !== 'razred' || !razredUcenici.length) return;
+  var t = e.target;
+  if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+  if (e.ctrlKey || e.altKey || e.metaKey) return;
+  var ids = razredUcenici.map(function(u) { return u.id; });
+  var idx = ids.indexOf(focusedUcenik);
+  var row = idx >= 0 ? byId('uceniciList').querySelector('.ucenik[data-id="' + focusedUcenik + '"]') : null;
+  var k = e.key;
+  if (k === 'ArrowDown' || k === 'ArrowUp') {
+    e.preventDefault();
+    var n = idx < 0 ? 0 : Math.max(0, Math.min(ids.length - 1, idx + (k === 'ArrowDown' ? 1 : -1)));
+    setFocusUcenik(ids[n], true);
+    return;
+  }
+  if (!row) return;
+  if (/^[0-5]$/.test(k)) {
+    e.preventDefault();
+    applyGrade(row, parseInt(k, 10));
+    if (idx < ids.length - 1) setFocusUcenik(ids[idx + 1], true);
+  } else if (k === 'Delete' || k === 'Backspace') {
+    e.preventDefault();
+    applyGrade(row, null);
+  } else if (k === 'i' || k === 'I') {
+    var b = row.querySelector('.ucenik-ishodi-btn');
+    if (b) { e.preventDefault(); b.click(); }
+  }
+});
 
 function renderUcenikIshodi(row, u) {
   var siu = kurCurrentSiu();
@@ -1063,6 +1176,7 @@ function renderUcenikIshodi(row, u) {
     b.innerHTML = '<span class="ishod-mark"></span><span class="ishod-text"></span>';
     b.querySelector('.ishod-mark').textContent = ISHOD_LABELS[s];
     b.querySelector('.ishod-text').textContent = x.ishod;
+    if (x.dobar) b.title = 'Uz ocjenu 4 ili 5 u bilješku ide razina „dobar”:\n' + x.dobar;
     box.appendChild(b);
   });
   var act = document.createElement('div');
@@ -1076,7 +1190,7 @@ function refreshIshodiBtn(row, st) {
   var siu = kurCurrentSiu();
   var btn = row.querySelector('.ucenik-ishodi-btn');
   var open = row.querySelector('.ucenik-ishodi').style.display !== 'none';
-  if (btn && siu) btn.textContent = 'Ishodi (' + ishodiCount(st) + '/' + siu.ishodi.length + ') ' + (open ? '▴' : '▾');
+  if (btn && siu) btn.textContent = ishodiCount(st) + '/' + siu.ishodi.length + ' ' + (open ? '▴' : '▾');
   row.classList.toggle('odabran', st.g !== null || ishodiCount(st) > 0);
 }
 
@@ -1087,19 +1201,11 @@ byId('uceniciList').addEventListener('click', function(e) {
   var u = razredUcenici.filter(function(x) { return x.id === id; })[0];
   var st = stOf(id);
 
+  if (!e.target.closest('.ucenik-ishodi')) setFocusUcenik(id, false);
   var g = e.target.closest('.g-btn');
   if (g) {
     var val = parseInt(g.getAttribute('data-g'), 10);
-    st.g = (st.g === val) ? null : val;
-    var all = row.querySelectorAll('.g-btn');
-    for (var i = 0; i < all.length; i++) {
-      var on = parseInt(all[i].getAttribute('data-g'), 10) === st.g;
-      all[i].classList.toggle('active', on);
-      all[i].style.background = on ? GRADE_COLORS[st.g] : '';
-      all[i].style.borderColor = on ? GRADE_COLORS[st.g] : '';
-    }
-    row.classList.toggle('odabran', st.g !== null || ishodiCount(st) > 0);
-    saveRazredState();
+    applyGrade(row, st.g === val ? null : val);
     return;
   }
 

@@ -15,10 +15,11 @@
   <header class="navbar">
     <div class="navbar-inner">
       <div class="navbar-brand">
-        <div class="brand-logo">
-          <img src="logo.png" alt="e-bilješke logo" width="32" height="32" style="border-radius:8px;display:block;">
+        <img src="skola-logo.png" alt="Tehnička škola Slavonski Brod" class="school-logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <span class="navbar-title">e-bilješke</span>
+          <span class="navbar-school">Tehnička škola Slavonski Brod</span>
         </div>
-        <span class="navbar-title">e-bilješke</span>
       </div>
       <div class="navbar-actions">
       <a href="admin.html" class="icon-btn" id="adminLink" aria-label="Postavke razreda" style="display:none">
@@ -38,6 +39,8 @@
   </header>
 
   <main class="content">
+  <div class="layout">
+  <div class="col-left">
 
     <!-- Način rada -->
     <div class="card type-card">
@@ -173,14 +176,6 @@
         </div>
         <p id="razredStatus" class="kur-status"></p>
       </div>
-      <div id="uceniciBlock" style="display:none">
-        <div class="section-label">Učenici <span class="label-opt" id="uceniciCount"></span></div>
-        <p class="results-hint">Odaberi ocjenu (ili „–” za bez ocjene). Bilješka se radi samo za učenike kojima je nešto odabrano.</p>
-        <div class="card" id="uceniciList"></div>
-        <div class="kur-actions" style="padding:0 0 16px">
-          <button type="button" class="type-btn" id="razredClearBtn">Očisti sve odabire</button>
-        </div>
-      </div>
     </div>
 
     <!-- Opcije za pisanu provjeru -->
@@ -212,6 +207,7 @@
     </div>
 
     <!-- Gumb Generiraj -->
+    <div class="gen-wrap">
     <button type="button" class="btn-generate" id="generateBtn">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
         <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
@@ -219,15 +215,36 @@
       </svg>
       Generiraj bilješke
     </button>
+    </div>
+  </div><!-- /col-left -->
+
+  <div class="col-right">
+      <div id="uceniciBlock" style="display:none">
+      <div class="section-label">Učenici <span class="label-opt" id="uceniciCount"></span></div>
+      <p class="results-hint">Klikni učenika i upiši ocjenu tipkama <kbd>1</kbd>–<kbd>5</kbd> (<kbd>0</kbd> = bez ocjene, <kbd>Del</kbd> = briši) – kursor sam prelazi na sljedećeg. <kbd>↑</kbd> <kbd>↓</kbd> pomiču odabir, <kbd>I</kbd> otvara ishode. Bilješka se radi samo za učenike kojima je nešto odabrano.</p>
+      <div class="card" id="uceniciList"></div>
+      <div class="kur-actions" style="padding:0 0 16px">
+        <button type="button" class="type-btn" id="razredClearBtn">Očisti sve odabire</button>
+      </div>
+    </div>
+
 
     <!-- Rezultati -->
     <div id="resultsSection" style="display:none">
-      <div class="section-label">Prijedlozi bilješki</div>
-      <p class="results-hint">Odaberi i kopiraj u e-dnevnik</p>
+      <div class="results-head">
+        <div class="section-label" style="margin:0">Prijedlozi bilješki</div>
+        <span id="copyProgress" class="copy-progress"></span>
+      </div>
+      <p class="results-hint" id="resultsHint">Tekst se može ispraviti izravno u kartici prije kopiranja u e-Dnevnik.</p>
       <div id="noteCards"></div>
     </div>
 
+    <div id="emptyState" class="empty-state">
+      <p>Odaberi postavke lijevo i klikni <b>Generiraj bilješke</b>.<br>Prijedlozi će se pojaviti ovdje.</p>
+    </div>
     <div style="height:48px"></div>
+  </div><!-- /col-right -->
+  </div><!-- /layout -->
   </main>
 
   <!-- Info Modal -->
@@ -242,7 +259,7 @@
       <p class="modal-desc">Generator afirmativnih bilješki za e-dnevnik</p>
       <p class="modal-school">Tehnička škola Slavonski Brod</p>
       <p class="modal-school">Izradio: Slaven Osmeričić</p>
-      <p class="modal-school">© 2025.</p>
+      <p class="modal-school">© 2025.–2026.</p>
       <button type="button" class="btn-generate" id="closeModal">Zatvori</button>
     </div>
   </div>
