@@ -247,6 +247,134 @@ byId('uSpremi').addEventListener('click', function() {
   }).catch(fail);
 });
 
+/* ---------- Uvoz Excel datoteke iz e-Dnevnika ---------- */
+var XLSX_URL = 'https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js';
+var xImport = [];   /* [{ razred: {...} | null, oznaka: '1.B', rows: [{prezime, ime, spol, rb, postoji}] }] */
+
+function loadXlsx() {
+  if (window.XLSX) return Promise.resolve(window.XLSX);
+  return new Promise(function(res, rej) {
+    var s = document.createElement('script');
+    s.src = XLSX_URL;
+    s.onload = function() { res(window.XLSX); };
+    s.onerror = function() { rej(new Error('Ne mogu učitati čitač Excel datoteka. Provjeri internetsku vezu.')); };
+    document.head.appendChild(s);
+  });
+}
+
+function normRazred(t) {
+  var m = String(t || '').match(/(\d)\s*\.?\s*([A-Za-zČĆŽŠĐčćžšđ])\b/);
+  return m ? (m[1] + '.' + m[2].toUpperCase()) : null;
+}
+function nRaz(naziv) { return String(naziv || '').replace(/[\s.]/g, '').toUpperCase(); }
+function kljuc(p, i) { return (p + '|' + i).toLowerCase().replace(/\s+/g, ' ').trim(); }
+
+byId('xFile').addEventListener('change', function() {
+  var f = this.files && this.files[0];
+  if (!f) return;
+  byId('xPreview').innerHTML = '<p class="kur-status" style="padding-top:8px">Čitam datoteku…</p>';
+  byId('xSpremi').disabled = true;
+  Promise.all([loadXlsx(), f.arrayBuffer()]).then(function(r) {
+    var wb = r[0].read(r[1], { type: 'array' });
+    var groups = [];
+    wb.SheetNames.forEach(function(name) {
+      var rows = r[0].utils.sheet_to_json(wb.Sheets[name], { header: 1, defval: '' });
+      var hi = -1, cP = -1, cI = -1, cR = -1, oznaka = normRazred(name);
+      for (var i = 0; i < Math.min(rows.length, 15); i++) {
+        var low = rows[i].map(function(c) { return String(c).trim().toLowerCase(); });
+        if (!oznaka) oznaka = normRazred(rows[i].join(' '));
+        if (low.indexOf('prezime') >= 0 && low.indexOf('ime') >= 0) {
+          hi = i; cP = low.indexOf('prezime'); cI = low.indexOf('ime');
+          cR = low.findIndex(function(c) { return /^r\.?\s*br/.test(c); });
+          break;
+        }
+      }
+      if (hi < 0) return;
+      var list = [];
+      for (var j = hi + 1; j < rows.length; j++) {
+        var p = String(rows[j][cP]).trim(), im = String(rows[j][cI]).trim();
+        if (!p || !im) continue;
+        if (/ispisan/i.test(p + ' ' + im)) continue;
+        im = im.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+        list.push({ prezime: p, ime: im, spol: pogodiSpol(im),
+                    rb: cR >= 0 ? parseInt(rows[j][cR], 10) || null : null });
+      }
+      if (!list.length) return;
+      var raz = A.razredi.filter(function(x) { return oznaka && nRaz(x.naziv) === nRaz(oznaka); })[0] || null;
+      if (!raz && wb.SheetNames.length === 1) {
+        raz = A.razredi.filter(function(x) { return x.id === byId('uRazred').value; })[0] || null;
+      }
+      groups.push({ razred: raz, oznaka: oznaka || name, rows: list });
+    });
+    if (!groups.length) throw new Error('U datoteci nisam našao stupce „Prezime” i „Ime”.');
+    /* označi učenike koji su već upisani */
+    return Promise.all(groups.map(function(g) {
+      if (!g.razred) return null;
+      return DB.ucenici(g.razred.id).then(function(ex) {
+        var keys = ex.map(function(u) { return kljuc(u.prezime, u.ime); });
+        g.rows.forEach(function(u) { u.postoji = keys.indexOf(kljuc(u.prezime, u.ime)) >= 0; });
+        g.ukupnoPrije = ex.length;
+      });
+    })).then(function() { xImport = groups; renderXPreview(); });
+  }).catch(function(e) {
+    byId('xPreview').innerHTML = '<p class="kur-status error" style="padding-top:8px">' + esc(e.message) + '</p>';
+  });
+});
+
+function renderXPreview() {
+  var html = '', novih = 0;
+  xImport.forEach(function(g, gi) {
+    var n = g.rows.filter(function(u) { return !u.postoji; }).length;
+    if (g.razred) novih += n;
+    html += '<div class="x-group">' + esc(g.oznaka) + ' → ' +
+      (g.razred ? esc(g.razred.naziv) + ' · novih ' + n + ', već upisano ' + (g.rows.length - n)
+                : '<span style="color:var(--red)">razred ne postoji – prvo ga dodaj na kartici Razredi</span>') + '</div>';
+    g.rows.forEach(function(u, i) {
+      html += '<div class="ucenik' + (u.postoji ? ' postoji' : '') + '" data-g="' + gi + '" data-i="' + i + '">' +
+        '<div class="ucenik-top" style="margin:0;align-items:center">' +
+        '<span class="ucenik-ime"><span class="ucenik-rb">' + (u.rb || i + 1) + '.</span>' +
+        esc(u.prezime) + ' ' + esc(u.ime) + (u.postoji ? ' <span class="kur-status" style="padding:0">(već upisan)</span>' : '') + '</span>' +
+        (u.postoji ? '' : '<button type="button" class="g-btn" data-act="spol">' + (u.spol === 'Z' ? 'Ž' : 'M') + '</button>') +
+        '</div></div>';
+    });
+  });
+  byId('xPreview').innerHTML = html + '<p class="kur-status" style="padding-top:8px">Provjeri spol prije spremanja (dodir na M/Ž).</p>';
+  byId('xSpremi').disabled = novih === 0;
+  byId('xSpremi').textContent = novih ? 'Spremi uvezene učenike (' + novih + ')' : 'Nema novih učenika';
+}
+
+byId('xPreview').addEventListener('click', function(e) {
+  var b = e.target.closest('[data-act="spol"]');
+  if (!b) return;
+  var row = b.closest('.ucenik');
+  var u = xImport[+row.getAttribute('data-g')].rows[+row.getAttribute('data-i')];
+  u.spol = u.spol === 'Z' ? 'M' : 'Z';
+  b.textContent = u.spol === 'Z' ? 'Ž' : 'M';
+});
+
+byId('xSpremi').addEventListener('click', function() {
+  var rows = [];
+  xImport.forEach(function(g) {
+    if (!g.razred) return;
+    var next = (g.ukupnoPrije || 0);
+    g.rows.forEach(function(u) {
+      if (u.postoji) return;
+      next++;
+      rows.push({ razred_id: g.razred.id, prezime: u.prezime, ime: u.ime, spol: u.spol, redni_broj: u.rb || next });
+    });
+  });
+  if (!rows.length) return;
+  byId('xSpremi').disabled = true;
+  DB.addUcenici(rows).then(function() {
+    showToast('Uvezeno učenika: ' + rows.length);
+    var first = xImport.filter(function(g) { return g.razred; })[0];
+    xImport = []; byId('xPreview').innerHTML = ''; byId('xFile').value = '';
+    byId('xSpremi').textContent = 'Spremi uvezene učenike';
+    if (first) byId('uRazred').value = first.razred.id;
+    loadUcenici();
+  }).catch(function(e) { byId('xSpremi').disabled = false; fail(e); });
+});
+
 /* ---------- Nastavnici ---------- */
 function renderNastavnici() {
   var box = byId('nList');

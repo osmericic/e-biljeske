@@ -96,7 +96,20 @@
           </div>
         </div>
 
-        <div class="section-label">Dodaj učenike</div>
+        <div class="section-label">Uvoz iz e-Dnevnika (Excel)</div>
+        <div class="card">
+          <div class="cell cell-col">
+            <span class="cell-label">Datoteka izvezena iz imenika (.xls ili .xlsx)</span>
+            <input type="file" id="xFile" accept=".xls,.xlsx" class="file-input">
+            <p class="kur-status" style="padding:0">Razred se prepoznaje iz datoteke (npr. „1.B – 2026./2027.”). Učenici koji su već upisani preskaču se.</p>
+          </div>
+          <div id="xPreview"></div>
+          <div class="kur-actions">
+            <button type="button" class="type-btn active" id="xSpremi" disabled>Spremi uvezene učenike</button>
+          </div>
+        </div>
+
+        <div class="section-label">Dodaj učenike ručno</div>
         <div class="card">
           <textarea id="uPaste" class="topic-input" rows="6"
             placeholder="Zalijepi popis iz e-Dnevnika, jedan učenik po retku, npr.&#10;Horvat Luka&#10;Kovač Ana"></textarea>

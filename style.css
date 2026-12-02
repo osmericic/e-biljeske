@@ -775,3 +775,15 @@ input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; }
 .ucenik-ishodi .ishod-item { font-size: 14px; background: var(--surface); }
 .ucenik-ishodi .kur-actions { background: var(--surface); }
 .note-student { font-size: 13px; font-weight: 700; color: var(--text); }
+
+/* Uvoz Excel datoteke (admin) */
+.file-input { font-size: 14px; color: var(--text2); }
+.file-input::file-selector-button {
+  font-family: inherit; font-size: 14px; font-weight: 500;
+  color: var(--blue); background: rgba(0,122,255,0.08);
+  border: 1px solid rgba(0,122,255,0.15); border-radius: 20px;
+  padding: 7px 14px; margin-right: 10px; cursor: pointer;
+}
+.x-group { padding: 10px 16px 4px; font-size: 13px; font-weight: 600; color: var(--text3);
+           text-transform: uppercase; letter-spacing: 0.5px; border-top: 0.5px solid var(--sep); }
+.ucenik.postoji { opacity: 0.45; }
