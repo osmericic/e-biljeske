@@ -1,0 +1,3305 @@
+{
+ "id": "tehnicar-prometne-logistike",
+ "naziv": "Tehničar prometne logistike / tehničarka prometne logistike",
+ "sifra_kvalifikacije": "160506",
+ "sektor": "Promet i logistika",
+ "izvor": "Strukovni kurikul za stjecanje kvalifikacije, NN 23/2025",
+ "napomena": "Podaci izvučeni OCR-om iz Narodnih novina; ishod = ishod učenja, dobar = ishod na razini usvojenosti »dobar«.",
+ "moduli": [
+  {
+   "id": "logisticki-objekti-i-oprema",
+   "naziv": "Logistički objekti i oprema",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "logisticki-objekti-i-oprema-siu1",
+     "naziv": "Robni terminali",
+     "csvet": 3,
+     "teme": [
+      "Logistički centri",
+      "Vrste robnih terminala",
+      "Funkcije robnih terminala",
+      "Lokacija robnih terminala",
+      "Objekti i oprema robnih terminala",
+      "Tehničko-eksploatacijske karakteristike robnih terminala",
+      "Tokovi kretanja robe u skladišnom prostoru",
+      "Prometni tokovi na robnim terminalima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Klasificirati robne terminale.",
+       "dobar": "Usporediti značajke različitih vrsta robnih terminala na stvarnom primjeru."
+      },
+      {
+       "ishod": "Protumačiti funkcije robnih terminala.",
+       "dobar": "Povezati kapacitete robnih terminala i funkcije za koje se koriste na stvarnom primjeru."
+      },
+      {
+       "ishod": "Objasniti izbor lokacije robnih terminala.",
+       "dobar": "Objasniti čimbenike koji utječu na lokaciju robnih terminala na stvarnom primjeru."
+      },
+      {
+       "ishod": "Opisati tehničko-eksploatacijske karakteristike robnih terminala.",
+       "dobar": "Protumačiti tehničko eksploatacijske- karakteristike robnih terminala i njihov utjecaj na funkcije terminala na stvarnom primjeru."
+      },
+      {
+       "ishod": "Prikazati tokove kretanja robe i prometa unutar robnih terminala.",
+       "dobar": "Shematski prikazati tokove kolanja robe i kretanja prijevoznih sredstava unutar robnih terminala na stvarnom primjeru."
+      },
+      {
+       "ishod": "Objasniti obilježja robnih terminala koja utječu na mogućnost čuvanja robe specifičnih svojstava.",
+       "dobar": "Povezati obilježja robnih terminala s mogućnosti čuvanja robe specifičnih svojstava na stvarnom primjeru."
+      }
+     ]
+    },
+    {
+     "id": "logisticki-objekti-i-oprema-siu2",
+     "naziv": "Prijevozna ambalaža",
+     "csvet": 2,
+     "teme": [
+      "Općenito o ambalaži",
+      "Podjela ambalaže",
+      "Funkcije ambalaže",
+      "Pakiranje i označavanje robe",
+      "Rukovanje prijevoznom ambalažom",
+      "Zahtjevi pakiranja i upravljanje ambalažom"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste ambalaže.",
+       "dobar": "Razlikovati vrste ambalaže prema zadanim kriterijima na stvarnom primjeru."
+      },
+      {
+       "ishod": "Objasniti funkcije ambalaže.",
+       "dobar": "Povezati značajke ambalaže s funkcijama kojima služe na stvarnom primjeru."
+      },
+      {
+       "ishod": "Usporediti obilježja transportne ambalaže.",
+       "dobar": "Izdvojiti obilježja transportne ambalaže za određenu namjenu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Objasniti proces pakiranja robe u prijevoznu ambalažu.",
+       "dobar": "Povezati pravila pakiranja robe sa zaštitom robe u prijevozu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Primijeniti pravila označavanja pakirane robe u skladu s njezinim karakteristikama.",
+       "dobar": "Izvršiti označavanje pakirane robe u skladu s njezinim karakteristikama na stvarnom primjeru."
+      },
+      {
+       "ishod": "Rukovati prijevoznom ambalažom u skladu s propisima i normama.",
+       "dobar": "Upravljati prijevoznom ambalažom u skladu s propisima i normama u procesu skladištenja i prijevoza."
+      },
+      {
+       "ishod": "Odabrati odgovarajuću prijevoznu ambalažu ovisno o vrsti i količini robe.",
+       "dobar": "Odabrati odgovarajuću prijevoznu ambalažu za određenu vrstu i količinu robe."
+      }
+     ]
+    },
+    {
+     "id": "logisticki-objekti-i-oprema-siu3",
+     "naziv": "Mehanizacija prekrcaja",
+     "csvet": 2,
+     "teme": [
+      "Uloga i značaj prekrcajne mehanizacije",
+      "Klasifikacija prekrcajne mehanizacije",
+      "Karakteristike prekrcajne mehanizacije s neprekidnim djelovanjem",
+      "Prijenosnici",
+      "Ovjesna vozila",
+      "Klizne staze",
+      "Karaki eristike prekrcajne mehanizacija s prekidnim djelovanjem",
+      "Kolica",
+      "Viličari",
+      "Vučni traktor",
+      "Manipulativna vozila za rukovanje kontejnerima",
+      "Automatski vođena vozila",
+      "Dizala i dizalice",
+      "Karakteristike ostale prekrcajne mehanizacija",
+      "Kriteriji za odabir prekrcajne mehanizacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste prekrcajne mehanizacije.",
+       "dobar": "Razlikovati vrste prekrcajne mehanizacije prema zadanim kriterijima na stvarnom primjeru."
+      },
+      {
+       "ishod": "Opisati karakteristike odabrane prekrcajne mehanizacije u skladu sa zadanim teretom.",
+       "dobar": "Povezati karakteristike prekrcajne mehanizacije sa zahtjevima tereta pri manipulaciji na stvarnom primjeru."
+      },
+      {
+       "ishod": "Odabrati prekrcajnu mehanizaciju za zadani teret.",
+       "dobar": "Odabrati odgovarajuću prekrcajnu mehanizaciju za manipulaciju u stvarnoj radnoj situaciji."
+      },
+      {
+       "ishod": "Predvidjeti potrebnu zaštitnu opremu pri radu s prekrcajnom mehanizacijom.",
+       "dobar": "Odrediti koju zaštitnu opremu treba osigurati pri rukovanju prekrcajnom mehanizacijom u stvarnoj radnoj situaciji."
+      },
+      {
+       "ishod": "Izračunati vrijeme izvođenja manipulativne radnje.",
+       "dobar": "Izračunati vrijeme izvođenja manipulativnih radnji na temelju tehničko-eksploatacijskih karakteristika mehanizacije u stvarnoj radnoj situaciji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prometna-infrastruktura-i-suprastruktura",
+   "naziv": "Prometna infrastruktura i suprastruktura",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "prometna-infrastruktura-i-suprastruktura-siu1",
+     "naziv": "Eksploatacijske karakteristike prometne infrastrukture",
+     "csvet": 3,
+     "teme": [
+      "Prometna mreža",
+      "Tematska (prometna) kartografija",
+      "_ Putne informacije",
+      "Karakteristike infrastrukture cestovnog prometa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti glavne prometne pravce u svim granama prometa.",
+       "dobar": "Identificirati prometne pravce u mreži prometnica različitih grana prometa pokazivanjem na stvarnoj i virtualnoj karti uz tumačenje prikazanih oznaka."
+      },
+      {
+       "ishod": "Objasniti tehničko-eksploatacijske karakteristike prometnih putova u svim granama prometa.",
+       "dobar": "Objasniti tehničko-eksploatacijske karakteristike prometnih putova u svim granama prometa i njihov utjecaj na izbor prijevoznog puta u prijevozu tereta različitim granama prometa."
+      },
+      {
+       "ishod": "Izračunati putnu i komercijalnu brzinu.",
+       "dobar": "Izračunati putnu i komercijalnu brzinu na prijevoznoj relaciji u zadanim uvjetima."
+      },
+      {
+       "ishod": "Provjeriti podobnost prijevoznog puta za izvršenje određenog prijevoza.",
+       "dobar": "Procijeniti podobnost prijevoznog puta za izvršenje određene vrste prijevoza na temelju njegovih tehničko-eksploatacijskih karakteristika."
+      },
+      {
+       "ishod": "Istražiti prometno opterećenje na prometnom putu.",
+       "dobar": "Istražiti podatke o prometnom opterećenju na zadanoj relaciji u svrhu izbora prijevoznog puta."
+      },
+      {
+       "ishod": "Analizirati tehničko-eksploatacijske karakteristike prometne infrastrukture.",
+       "dobar": "Analizirati tehničko-eksploatacijske karakteristike prometnih putova u funkciji omogućavanja prometovanja određenih teretnih prijevoznih sredstava."
+      },
+      {
+       "ishod": "Odabrati najpovoljniji prijevozni put za izvršenje određenog prijevoza.",
+       "dobar": "Odabrati najpovoljniji prijevozni put za određenu radnu situaciju."
+      }
+     ]
+    },
+    {
+     "id": "prometna-infrastruktura-i-suprastruktura-siu2",
+     "naziv": "Eksploatacijske karakteristike prijevoznih sredstava",
+     "csvet": 3,
+     "teme": [
+      "Prijevozna sredstva za prijevoz tereta",
+      "Karakteristike prijevoznih sredstava za prijevoz tereta u cestovnom prometu",
+      "Karakteristike prijevoznih sredstava za prijevoz tereta u željezničkom prometu",
+      "Karakteristike prijevoznih sredstava za prijevoz tereta u pomorskom prometu",
+      "Karakteristike prijevoznih sredstava za prijevoz tereta na unutarnjim plovnim putovima",
+      "Karakteristike prijevoznih sredstava za prijevoz tereta u zračnom prometu",
+      "Karakteristike sredstava prijenosa tereta cjevovodnim prometom",
+      "Usporedne karakteristike prijevoznih sredstava pojedinih grana prometa",
+      "Kriteriji za odabir prijevoznog sredstva",
+      "Postupci za odabir prijevoznog sredstva"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste prijevoznih sredstava u svim granama prometa.",
+       "dobar": "Usporediti eksploatacijske karakteristike teretnih prijevozna sredstva u različitim granama prometa."
+      },
+      {
+       "ishod": "Objasniti tehničko-eksploatacijske karakteristike prometnih sredstava u svim granama prometa.",
+       "dobar": "Objasniti tehničko-eksploatacijske karakteristike prometnih sredstava u svim granama prometa povezano s utjecajem na izbor prijevoznog sredstva za prijevoz određene vrste i količine tereta."
+      },
+      {
+       "ishod": "Prepoznati prijevozna obilježja određenog prijevoznog sredstva.",
+       "dobar": "Protumačiti prijevozna obilježja teretnih vozila povezano s kapacitetom prijevoza."
+      },
+      {
+       "ishod": "Provjeriti podobnost prijevoznog sredstva za prijevoz određene vrste i količine roba.",
+       "dobar": "Procijeniti podobnost prijevoznog sredstva za izvršenje prijevoza određene vrste i količine tereta na temelju njegovih tehničko-eksploatacijskih karakteristika."
+      },
+      {
+       "ishod": "Usporediti tehničko-eksploatacijske karakteristike prijevoznih sredstava različitih grana prometa.",
+       "dobar": "Provesti usporednu analizu tehničko-eksploatacijskih karakteristika prijevoznih sredstava različitih grana prometa."
+      },
+      {
+       "ishod": "Odabrati najpovoljnije prijevozno sredstvo za izvršenje prijevoza određene vrste i količine robe.",
+       "dobar": "Odabrati najpovoljnije prijevozno sredstvo za izvršenje određenog prijevoza."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inventura-zalihe-robe-i-skladisna-dokumentacija",
+   "naziv": "Inventura, zalihe robe i skladišna dokumentacija",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "inventura-zalihe-robe-i-skladisna-dokumentacija-siu1",
+     "naziv": "Skladišni dokumenti",
+     "csvet": 3,
+     "teme": [
+      "Sadržaj i vrste dokumenata koji prate prihvat robe u logističko skladište",
+      "Vježbe popunjavanja dokumentacije koja prati prihvat robe u logističko skladište",
+      "Sadržaji vrste dokumenata koji prate skladištenje robe u logističkom skladištu",
+      "Vježbe popunjavanja dokumentacije koja prati skladištenje robe u logističkom skladištu",
+      "Sadržaji vrste dokumenata koji prate otpremu robe iz logističkog skladišta",
+      "Popunjavanja dokumentacije koja prati otpremu robe iz logističkog skladišta (vježba)",
+      "Inventurna lista",
+      "Kolanje dokumentacije koja prati poslovanje i kretanje robe u logističko skladište i iz njega"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti sadržaj i značaj skladišnih dokumenata za prihvat, skladištenje i otpremu robe iz logističkog skladišta.",
+       "dobar": "Koristiti dokumentaciju koja prati prihvat, skladištenje i otpremu robe iz logističkog skladišta."
+      },
+      {
+       "ishod": "Provesti pripremu potrebnih dokumenta za prihvat, skladištenje i otpremu robe iz logističkog skladišta u skladu s internim procedurama.",
+       "dobar": "Izraditi potrebnu dokumentaciju za prihvat, skladištenje i otpremu robe iz logističkog skladišta za zadanu radnu situaciju u skladu s internim procedurama."
+      },
+      {
+       "ishod": "Ustanoviti potrebu za izradom dodatne ili dopunom postojeće skladišne dokumentacije.",
+       "dobar": "Procijeniti potrebu za izradom dodatne dokumentacije ili za dopunom postojeće prema zadanoj radnoj situaciji."
+      },
+      {
+       "ishod": "Opisati proceduru vođenja i kolanja skladišne dokumentacije.",
+       "dobar": "Primijeniti procedure vođenja i kolanja skladišne dokumentacije u logističkom skladištu."
+      }
+     ]
+    },
+    {
+     "id": "inventura-zalihe-robe-i-skladisna-dokumentacija-siu2",
+     "naziv": "Inventura i zalihe robe u logističkom skladištu",
+     "csvet": 2,
+     "teme": [
+      "Pojami vrste zaliha robe",
+      "Pojam, vrste, uzroci i posljedice robnih gubitaka te načini njihova sprječavanja",
+      "Priprema skladišta za inventuru",
+      "Tehnike rada pri kontroli kvalitativnog i kvantitativnog stanja zaliha robe",
+      "Provedba inventure ili popisa robe u logističkom skladištu",
+      "Postupak izračuna prosječne količine zaliha"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati proces pripreme skladišta za inventuru.",
+       "dobar": "Protumačiti proces pripreme skladišta za provedbu inventure u logističkom skladištu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Isplanirati provedbu inventure u skladu s internim procedurama.",
+       "dobar": "Primijeniti pravila, propise i interne procedure u izradi plana provedbe inventure na stvarnom primjeru."
+      },
+      {
+       "ishod": "Provesti inventuru u skladu s internim procedurama.",
+       "dobar": "Primijeniti interne procedure u provedbi inventure u radnoj situaciji na stvarnom primjeru."
+      },
+      {
+       "ishod": "Opisati postupke kontrole kvalitativnog i kvantitativnog stanja zaliha robe prema uspostavljenim procedurama.",
+       "dobar": "Provesti brojanje / vaganje / mjerenje / senzorski pregled zaliha robe u logističkom skladištu u radnoj situaciji."
+      },
+      {
+       "ishod": "Utvrditi količinu zaliha pohranjene robe.",
+       "dobar": "Ustanoviti količinu zaliha pojedinih vrsta pohranjene robe u skladištu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Izračunati prosječnu količinu zaliha pojedinih artikala robe.",
+       "dobar": "Primijeniti postupak izračuna prosječne količine zaliha pojedinih artikala robe na stvarnom primjeru."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aktivnosti-u-svakodnevnici-i-neposrednom-okruzenju-strani-je",
+   "naziv": "Aktivnosti u svakodnevnici i neposrednom okruženju (strani jezik struke)",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "aktivnosti-u-svakodnevnici-i-neposrednom-okruzenju-strani-je-siu1",
+     "naziv": "Engleski jezik struke, SIU 1: Neposredno okruženje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Osobni podatci",
+      "Obitelj, stanovanje",
+      "Davanje uputa",
+      "Popunjavanje obrazaca prilikom prijave prebivališta/boravišta, u knjižnici itd....",
+      "Vokabular proširiti jezikom određene struke po potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A1 ZEROJ-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti osnovnu poruku u vrlo kratkim i vrlo jednostavnim tekstovima te interakciji",
+       "dobar": "Samostalno odrediti osnovnu poruku u kratkim i jednostavnim tekstovima i prepoznati i opisati osnovne društveno-jezične funkcije."
+      },
+      {
+       "ishod": "Izdvojiti tražene informacije iz vrlo kratkih i vrlo jednostavnih slušanih i pisanih tekstova",
+       "dobar": "Izdvojiti većinu traženih informacija iz kratkih i jednostavnih tekstova poznate tematike."
+      },
+      {
+       "ishod": "Opisati usmeno svoje okruženje, radnje i događaje te pisano u vrlo kratkom tekstu (prema predlošku)",
+       "dobar": "Opisati usmeno svoje okruženje, radnje i događaje te pisano u vrlo kratkom tekstu"
+      },
+      {
+       "ishod": "Sudjelovati u vrlo kratkoj i vrlo jednostavnoj pisanoj i usmenoj interakciji poznate tematike",
+       "dobar": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Primijeniti intonacijska obilježja jednostavne rečenice",
+       "dobar": "Strukturirati kratke i jednostavne tekstove poznate tematike uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Popuniti kratke obrasce",
+       "dobar": "Popuniti srednje složene obrasce"
+      }
+     ]
+    },
+    {
+     "id": "aktivnosti-u-svakodnevnici-i-neposrednom-okruzenju-strani-je-siu2",
+     "naziv": "Engleski jezik struke, SIU 2: Aktivnosti u svakodnevnici",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Svakodnevne aktivnosti",
+      "Aktivnosti u virtualnom okruženju i u slobodnom vremenu",
+      "Usluge i hrana",
+      "Naprave i uređaji",
+      "Narudžbe putem interneta",
+      "Vokabular proširiti jezikom određene struke po potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A1 ZEROJ-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izdvojiti tražene informacije iz vrlo kratkih i vrlo jednostavnih tekstova poznate tematike",
+       "dobar": "Izdvojiti većinu traženih informacija iz kratkih i jednostavnih tekstova poznate tematike"
+      },
+      {
+       "ishod": "Razlikovati vrlo jednostavne i vrlo kratke tekstne vrste",
+       "dobar": "Razlikovati jednostavne tekstne vrste i njihovu osnovnu namjenu"
+      },
+      {
+       "ishod": "Prepričati vrlo kratke i vrlo jednostavne tekstove poznate tematike",
+       "dobar": "Prepričavati kratke i jednostavne tekstove poznate tematike uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Sudjelovati u vrlo kratkoj i vrlo jednostavnoj govornoj interakciji poznate tematike",
+       "dobar": "Sudjelovati u kratkoj i jednostavnoj govornoj interakciji poznate tematike uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Primijeniti pravila formalnog stila pisanja vrlo jednostavnih tekstnih vrsta",
+       "dobar": "Samostalno primijeniti pravila formalnog stila pisanja jednostavnih tekstnih vrsta uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Strukturirati vrlo kratke i vrlo jednostavne tekstove poznate tematike koristeći se preporučenim jezičnim strukturama",
+       "dobar": "Strukturirati kratke i jednostavne tekstove poznate tematike koristeći se preporučenim jezičnim strukturama uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      }
+     ]
+    },
+    {
+     "id": "aktivnosti-u-svakodnevnici-i-neposrednom-okruzenju-strani-je-siu3",
+     "naziv": "Njemački jezik struke, SIU 1: Neposredno okruženje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Osobni podatci",
+      "Obitelj, stanovanje",
+      "Popunjavanje punj J obrazaca p prilikom prijave prijave p prebivališta/boravišta, /, u knjižnici J itd....",
+      "Preporučene x jezične iaiš strukture: jednostavne: upitne Ma i iizi izjavne rečenice, ani prezent učestalih M: pravilnih Ini glagola, prezent glagola sein i haben, osobne i posvojne zamjenice, upitne i pokazne zamjenice, rodovi u nominativu i akuzativu, negacija nicht, nein, kein u nominativu i akuzativu.",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti osnovnu poruku u vrlo kratkim i vrlo jednostavnim tekstovima te interakciji",
+       "dobar": "Samostalno uočiti osnovnu poruku u vrlo kratkim i vrlo jednostavnim tekstovima i interakciji te prepoznati osnovne namjere sugovornika"
+      },
+      {
+       "ishod": "Izdvojiti tražene informacije iz vrlo kratkih i vrlo jednostavnih slušanih i pisanih tekstova",
+       "dobar": "Izdvojiti tražene informacije iz vrlo kratkih i vrlo jednostavnih slušanih i pisanih tekstova i analizirati ih"
+      },
+      {
+       "ishod": "Usmeno opisati svoje okruženje, radnje i događaje te pisano u vrlo kratkom tekstu.",
+       "dobar": "Usmeno opisati svoje okruženje, radnje i događaje te pisano u vrlo kratkom tekstu uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Popuniti kratke obrasce",
+       "dobar": "Popuniti kratke obrasce uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Sudjelovati u vrlo kratkoj i vrlo jednostavnoj pisanoj i usmenoj interakciji poznate tematike",
+       "dobar": "Sudjelovati u vrlo kratkoj i vrlo jednostavnoj pisanoj i usmenoj interakciji poznate tematike uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Primijeniti intonacijska obilježja jednostavne rečenice",
+       "dobar": "Primijeniti intonacijska obilježja jednostavne rečenice uz pogreške koje ne utječu na lako razumijevanje teksta"
+      }
+     ]
+    },
+    {
+     "id": "aktivnosti-u-svakodnevnici-i-neposrednom-okruzenju-strani-je-siu4",
+     "naziv": "Njemački jezik struke, SIU 2: Aktivnosti u svakodnevici",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Svakodnevne aktivnosti",
+      "Aktivnosti u virtualnom okruženju i u slobodnom vremenu",
+      "Usluge i hrana",
+      "Narudžbe putem interneta",
+      "Preporučene jezične strukture: pravilni i učestali nepravilni glagoli u prezentu, es gibt, učestali modalni glagoli, određeni i neodređeni član, brojevi, upitne i izjavne rečenice, Sie-Form, močchte + infinitiv",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti ključne informacije u tekstu",
+       "dobar": "Samostalno odrediti ključne informacije u tekstu"
+      },
+      {
+       "ishod": "Upotrijebiti preporučena jezična sredstva u usmenim i pisanim tekstovima",
+       "dobar": "Upotrijebiti preporučena jezična sredstva u usmenim i pisanim tekstovima uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Prepričati sadržaj kratkih i jednostavnih tekstova",
+       "dobar": "Prepričati sadržaj kratkih i jednostavnih tekstova uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Oblikovati kratke i jednostavne tekstove prema poznatom i uvježbanom predlošku",
+       "dobar": "Oblikovati kratke i jednostavne tekstove prema poznatom i uvježbanom predlošku uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Primijeniti konvencije za oblikovanje određenih tekstnih vrsta (npr. formalnih pisama)",
+       "dobar": "Primijeniti konvencije za oblikovanje određenih tekstnih vrsta (npr. formalnih pisama) uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Sudjelovati u kratkim dijalozima i igrama uloga s jednostavnim pitanjima i odgovorima",
+       "dobar": "Sudjelovati u kratkim dijalozima i igrama uloga s jednostavnim pitanjima i odgovorima uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poznavanje-robe-u-prijevozu-i-skladistenju",
+   "naziv": "Poznavanje robe u prijevozu i skladištenju",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "poznavanje-robe-u-prijevozu-i-skladistenju-siu1",
+     "naziv": "Poznavanje robe u prijevozu i skladištenju",
+     "csvet": 2,
+     "teme": [
+      "Opći pojmovio robi",
+      "Teret kao predmet prijevoza",
+      "Svojstva tereta",
+      "Robni gubici i mjere sprječavanja",
+      "Specifična svojstva lakopokvarljive robe",
+      "Specifična svojstva opasnih tvari",
+      "Uvjeti za smještaj i čuvanje određene vrste robe",
+      "Prijevozna podobnost tereta",
+      "Manipulativna podobnost tereta",
+      "Označavanje robe pri prijevozu i skladištenju"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati kvalitativna i kvantitativna svojstva robe.",
+       "dobar": "Usporediti kvalitativna i kvantitativna svojstva različitih vrsta roba."
+      },
+      {
+       "ishod": "Razlikovati vrste robnih gubitaka.",
+       "dobar": "Usporediti vrste robnih gubitaka te mjere sprječavanja robnih gubitaka."
+      },
+      {
+       "ishod": "Objasniti specifična svojstva lakopokvarljive robe i opasnih tvari.",
+       "dobar": "Analizirati specifična svojstva pojedinih vrsta lakopokvarljive robe i opasnih tvari."
+      },
+      {
+       "ishod": "Odabrati način skladištenja robe u skladu sa svojstvima robe.",
+       "dobar": "Odabrati uvjete za smještaj i čuvanje robe u skladu sa svojstvima robe u radnoj situaciji."
+      },
+      {
+       "ishod": "Procijeniti manipulativnu podobnost tereta.",
+       "dobar": "Procijeniti manipulativnu podobnost različitih vrsta tereta u radnoj situaciji."
+      },
+      {
+       "ishod": "Procijeniti prijevoznu podobnost tereta.",
+       "dobar": "Procijeniti prijevoznu podobnost različitih vrsta tereta u radnoj situaciji."
+      },
+      {
+       "ishod": "Prikazati način označavanja robe.",
+       "dobar": "Prikazati način označavanja robe pri prijevozu i skladištenju u radnoj situaciji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fizikalne-velicine-i-mjerenja",
+   "naziv": "Fizikalne veličine i mjerenja",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "fizikalne-velicine-i-mjerenja-siu1",
+     "naziv": "Fizikalne veličine i mjerenja u mehanici",
+     "csvet": 2,
+     "teme": [
+      "Pojam i osnovne karakteristike tijela",
+      "Odabrana svojstva tijela u mehanici",
+      "Odabrana svojstva materijalne točke u mehanici",
+      "Pojam tlaka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati osnovne karakteristike tijela s obzirom na agregacijska stanja.",
+       "dobar": "Objasniti osnovne karakteristike tijela s obzirom na agregacijska stanja (kruto, tekuće, plinovito)."
+      },
+      {
+       "ishod": "Opisati sastavnice procesa mjerenja fizikalnih veličina.",
+       "dobar": "Demonstrirati sastavnice procesa mjerenja fizikalnih veličina."
+      },
+      {
+       "ishod": "Mjeriti odabrana svojstva tijela u mehanici: geometrijska svojstva tijela, masu, gustoću mase.",
+       "dobar": "Mjeriti odabrana svojstva tijela u mehanici: geometrijska svojstva tijela (duljina, visina, širina, polumjer, površina, obujam, težište), masu, gustoću mase."
+      },
+      {
+       "ishod": "Mjeriti odabrana svojstva u mehanici za materijalnu točku: položaj, brzinu, akceleraciju, odabrane primjere sila (sila teže, elastična sila, sila pritiska, sila napetosti, s a trenja), kinetičku energiju, količinu gibanja, rad i snagu.",
+       "dobar": "Odrediti odabrana svojstva u mehanici za materijalnu točku: položaj, brzinu, akceleraciju, odabrane primjere sila (sila teže, elastična sila, sila pritiska, sila napetosti, sila trenja), kinetičku energiju, količinu gibanja, rad i snagu."
+      },
+      {
+       "ishod": "Mjeriti tlak u tekućinama i plinovima.",
+       "dobar": "Odrediti tlak u tekućinama i plinovima."
+      }
+     ]
+    },
+    {
+     "id": "fizikalne-velicine-i-mjerenja-siu2",
+     "naziv": "Električna mjerljiva svojstva i temperatura",
+     "csvet": 1,
+     "teme": [
+      "Električna svojstva tijela",
+      "Temperatura i vlažnost"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Mjeriti električni napon, električnu struju, električni otpor, električnu ix otpornost, rad i: snagu električne i struje.",
+       "dobar": "Odrediti električni napon, Pp električnu struju,) električni otpor, Pp električnu otpornost, rad i snagu električne struje."
+      },
+      {
+       "ishod": "Mjeriti temperaturu tijela i relativnu vlažnost, te promjenu električnih i geometrijskih svojstava tijela = uslijed promjene temperature i vlage.",
+       "dobar": "Odrediti temperaturu tijela i relativnu vlažnost, te promjenu električnih i geometrijskih svojstava tijela uslijed promjene temperature i vlage."
+      }
+     ]
+    },
+    {
+     "id": "fizikalne-velicine-i-mjerenja-siu3",
+     "naziv": "Mjerljiva svojstva zvuka i svjetlosti",
+     "csvet": 1,
+     "teme": [
+      "Odabrana svojstva zvuka",
+      "Odabrana svojstva svjetlosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Mjeriti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, intenzitet i razina zvuka).",
+       "dobar": "Odrediti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, intenzitet i razina zvuka)."
+      },
+      {
+       "ishod": "Mjeriti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, intenzitet, svjetlosni tok).",
+       "dobar": "Odrediti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, intenzitet, svjetlosni tok)."
+      },
+      {
+       "ishod": "Pokusima demonstrirati razlaganje i sastavljanje svjetlosti u boje.",
+       "dobar": "Pokusima objasniti razlaganje i sastavljanje svjetlosti u boje."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prva-pomoci-zastita-na-radu-u-logistici-i-prometu",
+   "naziv": "Prva pomoći zaštita na radu u logistici i prometu",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "prva-pomoci-zastita-na-radu-u-logistici-i-prometu-siu1",
+     "naziv": "Prva pomoću logistici i prometu",
+     "csvet": 1,
+     "teme": [
+      "+ Značaj prve pomoći",
+      "+ Ozljede na radnom mjestu u prometu i logistici",
+      "+ Naglo nastupajuće bolesti",
+      "+ Sredstva za pružanje prve pomoći",
+      "+ Pravila pružanja prve pomoći"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati ozljede na radu i bolesti na radnom mjestu.",
+       "dobar": "Usporediti značajke ozljeda na radu i bolesti na radnom mjestu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Opisati sredstva za pružanje prve pomoći i sadržaj ormarića za prvu pomoć.",
+       "dobar": "Odabrati odgovarajuća sredstva za pružanje prve pomoći pri najčešćim vrstama ozljeda i/ili za naglo oboljele na radnom mjestu."
+      },
+      {
+       "ishod": "Objasniti pravila pružanja prve pomoći pri ozljedama na radu i bolestima na radnom mjestu.",
+       "dobar": "Protumačiti pravila pružanja prve pomoći za najčešće vrste ozljeda i/ili za naglo oboljele na radnom mjestu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Demonstrirati pružanje prve pomoći pri simuliranim ozljedama na radu i bolestima na radnom mjestu.",
+       "dobar": "Primijeniti pravila pružanja prve pomoći za najčešće vrste ozljeda i/ili za naglo oboljele na radnom mjestu."
+      },
+      {
+       "ishod": "Nezadovoljavajuće",
+       "dobar": "Zadovoljavajuće"
+      },
+      {
+       "ishod": "Razlikovati ozljede na = radu i bolesti na radnom mjestu.",
+       "dobar": "Ne može razlikovati osnovne značajke ozljeda na radu ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Opisati sredstva za pružanje prve pomoći i sadržaj ormarića za prvu pomoć.",
+       "dobar": "Ne može opisati sredstva za pružanje prve pomoći i sadržaj ormarića za prvu pomoć ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Objasniti pravila pružanja prve pomoći pri ozljedama na radu i bolestima na radnom _ mjestu.",
+       "dobar": "Ne može objasniti pravila pružanja prve pomoći pri ozljedama na radu i bolestima na radnom mjestu ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Demonstrirati pružanje prve pomoći pri simuliranim ozljedama na radu i bolestima na radnom mjestu.",
+       "dobar": "Ne može primijeniti pravila pružanja prve pomoći pri simuliranim ozljedama na radu i bolestima na radnom mjestu ni uz nastavnikovu pomoć"
+      },
+      {
+       "ishod": "Sadržaji za darovite učenike",
+       "dobar": ""
+      }
+     ]
+    },
+    {
+     "id": "prva-pomoci-zastita-na-radu-u-logistici-i-prometu-siu2",
+     "naziv": "Zaštita na radu i zaštita od požara u logistici i prometu",
+     "csvet": 2,
+     "teme": [
+      "+ Uloga i značaj zaštite na radu",
+      "+ Propisi o zaštiti na radu",
+      "+ Izvori opasnosti na radu u prometu i logistici",
+      "+ Provedba mjera zaštite na radu u prometu i logistici",
+      "+ Osobna zaštitna sredstva",
+      "+ Znakovi sigurnosti u radnom okruženju",
+      "+ Pravila kretanja po operativnim površinama",
+      "+ Gašenje požara"
+     ],
+     "ishodi": [
+      {
+       "ishod": "logistici Objasniti ulogu i značaj zaštite na radu u prometu i",
+       "dobar": "Povezati ulogu i značaj zaštite na radu u prometu i logistici s radnim mjestom i radnom situacijom."
+      },
+      {
+       "ishod": "Interpretirati prava i dužnosti zaposlenika i poslodavca u procesu zaštite na radu.",
+       "dobar": "Usporediti prava i dužnosti zaposlenika i poslodavca u procesu zaštite na radu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Prepoznati znakove sigurnosti.",
+       "dobar": "Izvesti I radnje I u skladu sa znakovima I sigurnosti I I u radnom okruženju. 2."
+      },
+      {
+       "ishod": "Primijeniti odgovarajuće zaštitne mjere s obzirom na_ vrstu izvora opasnosti.",
+       "dobar": "Primijeniti odgovarajuće zaštitne mjere u skladu s radnom situacijom."
+      },
+      {
+       "ishod": "Odabrati osobna zaštitna sredstva s obzirom na mjesto rada i potencijalne izvore opasnosti.",
+       "dobar": "Odabrati osobna zaštitna sredstva s obzirom na mjesto rada i potencijalne izvore opasnosti uz objašnjenje njihove uloge."
+      },
+      {
+       "ishod": "Primijeniti pravila sigurnog kretanja po operativnim površinama.",
+       "dobar": "Primijeniti pravila sigurnog kretanja po operativnim površinama u radnoj situaciji."
+      },
+      {
+       "ishod": "Demonstrirati korištenje aparata za gašenje požara na simuliranim požarima. nezadovoljavajuće",
+       "dobar": "Demonstrirati korištenje aparata za gašenje požara na simuliranim požarima. zadovoljavajuće"
+      },
+      {
+       "ishod": "Objasniti ulogu i značaj zaštite na radu u prometu i logistici.",
+       "dobar": "Ne može objasniti ulogu i značaj zaštite na radu u prometu i logistici ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Interpretirati prava i dužnosti zaposlenika i poslodavca u procesu zaštite na radu.",
+       "dobar": "Ne može interpretirati prava i dužnosti zaposlenika i poslodavca u procesu zaštite na radu ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Prepoznati znakove sigurnosti.",
+       "dobar": "Ne može prepoznati znakove sigurnosti ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Primijeniti odgovarajuće zaštitne mjere s obzirom na vrstu izvora opasnosti.",
+       "dobar": "Ne može primijeniti odgovarajuće zaštitne mjere s obzirom na vrstu izvora opasnosti ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Odabrati osobna zaštitna sredstva s obzirom na mjesto rada i potencijalne izvore opasnosti.",
+       "dobar": "Ne može odabrati osobna zaštitna sredstva s obzirom na mjesto rada i potencijalne izvore opasnosti ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Primijeniti pravila sigurnog kretanja po operativnim površinama.",
+       "dobar": "Ne može primijeniti pravila sigurnog kretanja po operativnim površinama ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Demonstrirati korištenje aparata za gašenje požara na simuliranim požarima.",
+       "dobar": "Ne može koristiti aparate za gašenje požara na simuliranim požarima ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Sadržaji za darovite učenike",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "informacijsko-komunikacijska-tehnologija",
+   "naziv": "Informacijsko-komunikacijska tehnologija",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "informacijsko-komunikacijska-tehnologija-siu1",
+     "naziv": "Osnove računalnog sustava i Internet",
+     "csvet": 1,
+     "teme": [
+      "Osnovne komponente računalnog sustava",
+      "Internetske tražilice i elektronički komunikacijski kanali"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti osnovne komponente računalnog sustava te koristiti računalni sustav primjenjujući osnovna pravila kibernetičke sigurnosti.",
+       "dobar": "Objasniti osnovne komponente računalnog sustava te koristiti računalni sustav primjenjujući osnovna pravila kibernetičke sigurnosti."
+      },
+      {
+       "ishod": "Primijeniti osnovne korisničke programe operacijskog sustava u radu s mapama i datotekama za izradu crteža i obradu fotografije.",
+       "dobar": "Primijeniti osnovne korisničke programe operacijskog sustava u radu s mapama i datotekama za izradu crteža i obradu fotografije."
+      },
+      {
+       "ishod": "Koristiti internetske usluge za pronalaženje podataka i informacija, odabirati izvore informacija poštujući autorska prava i vrste licenci.",
+       "dobar": "Koristiti internetske usluge za pronalaženje podataka i informacija, odabirati izvore informacija poštujući autorska prava i vrste licenci."
+      },
+      {
+       "ishod": "Odabrati i koristiti osnovne mogućnosti digitalnog okruženja za odgovornu komunikaciju i suradnju.",
+       "dobar": "Odabrati i koristiti osnovne mogućnosti digitalnog okruženja za odgovornu komunikaciju i suradnju."
+      }
+     ]
+    },
+    {
+     "id": "informacijsko-komunikacijska-tehnologija-siu2",
+     "naziv": "primjena uredskih aplikacija",
+     "csvet": 3,
+     "teme": [
+      "Alati za obradu teksta",
+      "Unos, obrada i pohranjivanje teksta",
+      "Uporaba alata za obradu teksta u administrativnim poslovima u brodostrojarstvu",
+      "Alati za proračunske tablice za vođenje evidencija u brodostrojarstvu",
+      "Unos, obrada i pohranjivanje proračunskih tablica za vođenje evidencije u brodostrojarstvu",
+      "Alati za izradu prezentacija",
+      "Uporaba alata za izradu prezentacija u brodostrojarstvu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Urediti tekst, tablicu i sliku uporabom uredske aplikacije za obradu teksta prema zadanim parametrima.",
+       "dobar": "Urediti tekst, tablicu isliku uporabom uredske aplikacije za obradu teksta prema zadanim parametrima."
+      },
+      {
+       "ishod": "Kreirati jednostavan dokument pomoću uredske aplikacije za obradu teksta prema zadanim parametrima.",
+       "dobar": "Kreirati jednostavan dokument pomoću uredske aplikacije za obradu teksta prema zadanim parametrima."
+      },
+      {
+       "ishod": "Oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji za jednostavni tablični proračun.",
+       "dobar": "Oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji za jednostavni tablični proračun."
+      },
+      {
+       "ishod": "Koristiti formule i primijeniti osnovne funkcije u uredskoj aplikaciji za jednostavni tablični proračun.",
+       "dobar": "Koristiti formule i primijeniti osnovne funkcije u uredskoj aplikaciji za jednostavni tablični proračun."
+      },
+      {
+       "ishod": "Kreirati jednostavnu radnu knjigu u uredskoj aplikaciji za tablični proračun prema zadanim parametrima.",
+       "dobar": "Kreirati jednostavnu radnu knjigu u uredskoj aplikaciji za tablični proračun prema zadanim parametrima."
+      },
+      {
+       "ishod": "Urediti tekst, sliku, crtež, tablicu, grafikon, zvuk i video u prezentaciji prema zadanim parametrima.",
+       "dobar": "Urediti tekst, sliku, crtež, tablicu, grafikon, zvuk i video u prezentaciji prema zadanim parametrima."
+      },
+      {
+       "ishod": "Kreirati jednostavnu prezentaciju prema zadanim parametrima te primijeniti animaciju objekata i efekte prijelaza slajdova.",
+       "dobar": "Kreirati jednostavnu prezentaciju prema zadanim parametrima te primijeniti animaciju objekata i efekte prijelaza slajdova."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "organizacija-procesa-u-logistickom-skladistu",
+   "naziv": "Organizacija procesa u logističkom skladištu",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "organizacija-procesa-u-logistickom-skladistu-siu1",
+     "naziv": "Organizacija prihvata robe u logističko skladište",
+     "csvet": 2,
+     "teme": [
+      "Funkcija prihvata robe u logističko skladište",
+      "Postupak istovara i ulazna kontrola robe",
+      "Postupci s robom u prijamnoj zoni skladišta (označavanje, privremeno odlaganje, prepakiranje, usmjeravanje)",
+      "Transport u zonu skladištenja, komisioniranja ili otpremnu zonu",
+      "Kontrola prijevozne dokumentacije i evidentiranje prijama robe"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Isplanirati postupke i redoslijed izvođenja radnji pri = preuzimanju robe u skladište.",
+       "dobar": "Izraditi hodogram aktivnosti pri preuzimanju robe u skladište."
+      },
+      {
+       "ishod": "Isplanirati prihvat vozila na istovarnom mjestu.",
+       "dobar": "Isplanirati prihvat vozila na istovarnom mjestu u skladu s raspoloživim skladišnim kapacitetima, opremom, uređajima te vrstom vozila i svojstvima robe."
+      },
+      {
+       "ishod": "Objasniti provedbu radnji na robi u ulaznoj zoni skladišta.",
+       "dobar": "Objasniti provedbu radnji na robi u ulaznoj zoni skladišta ovisno o usmjeravanju robe u zonu skladištenja, komisioniranja ili otpreme (cross-docking) na stvarnom primjeru."
+      },
+      {
+       "ishod": "Provesti nadzor istovara robe s prijevoznog sredstva.",
+       "dobar": "Provesti nadzor istovara robe s prijevoznog sredstva provjerom usklađenosti planiranih postupaka i načina izvršenja istovara."
+      },
+      {
+       "ishod": "Primijeniti procedure kontrole stanja i količine robe = pri prihvatu robe u skladište.",
+       "dobar": "Provjeriti stanje i količinu robe koristeći odgovarajuće uređaje i opremu."
+      },
+      {
+       "ishod": "Izvesti evidentiranje prijema robe u skladište.",
+       "dobar": "Izvesti evidentiranje prijema robe u skladište koristeći odgovarajuće skladišne dokumente i računalne aplikacije."
+      }
+     ]
+    },
+    {
+     "id": "organizacija-procesa-u-logistickom-skladistu-siu2",
+     "naziv": "Organizacija skladištenja robe u logističkom skladištu",
+     "csvet": 3,
+     "teme": [
+      "Funkcija skladištenja robe u logističkom skladištu",
+      "Pravila smještaja robe i označavanje lokacije u logističkom skladištu",
+      "+ Čuvanje robe u logističkom skladištu i njezin utjecaj na okolinu",
+      "Kontrola kakvoće i količine uskladištene robe"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati pojmove smještaja i čuvanja robe.",
+       "dobar": "Razlikovati pojmovno određenje smještaja i čuvanja robe u svrhu mogućnosti primjene propisa i pravila u postupcima s robom u skladištu."
+      },
+      {
+       "ishod": "Objasniti pravila smještaja i čuvanja robe u logističkom skladištu.",
+       "dobar": "Protumačiti pravila smještaja robe i uvjete čuvanja pojedinih vrsta roba u logističkom skladištu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Objasniti utjecaj pohranjene robe na okolinu.",
+       "dobar": "Povezati svojstva robe, način čuvanja robe i njezin utjecaj na okolinu na stvarnom primjeru."
+      },
+      {
+       "ishod": "Provesti organizaciju sortiranja robe prema vrsti i mjestu skladištenja.",
+       "dobar": "Organizirati sortiranje robe prema vrsti i mjestu skladištenja."
+      },
+      {
+       "ishod": "Primijeniti pravila pohranjivanje robe prema predviđenim procedurama",
+       "dobar": "Demonstrirati primjenu pravila pohranjivanja robe prema predviđenim procedurama."
+      },
+      {
+       "ishod": "Odrediti lokaciju za pohranu robe u logističkom skladištu.",
+       "dobar": "Odrediti lokaciju za pohranu robe u logističkom skladištu uvažavajući raspoložive skladišne kapacitete i svojstva robe prema radnoj situaciji."
+      },
+      {
+       "ishod": "Protumačiti način označavanja lokacije pohranjene robe",
+       "dobar": "Protumačiti način označavanja lokacije pohranjene robe prema radnoj situaciji na stvarnom primjeru."
+      },
+      {
+       "ishod": "Primijeniti propise i procedure u provjeri kakvoće i količine pohranjene robe.",
+       "dobar": "Provesti provjeru kakvoće i količine pohranjene robe u skladu s propisima i procedurama koje se odnose na robe određenih svojstava prema radnoj situaciji."
+      }
+     ]
+    },
+    {
+     "id": "organizacija-procesa-u-logistickom-skladistu-siu3",
+     "naziv": "Organizacija otpreme robe iz logističkog skladišta",
+     "csvet": 2,
+     "teme": [
+      "Funkcija otpreme robe iz logističkog skladišta",
+      "Postupci s robom u zoni komisioniranja, sortiranja i pakiranja",
+      "Postupci s robom u otpremnoj zoni skladišta",
+      "Utovar robe",
+      "Evidentiranje otpreme robe"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Isplanirati postupke i redoslijed izvođenja radnji u otpremanju robe iz skladišta.",
+       "dobar": "Izraditi hodogram aktivnosti pri otpremi robe iz skladište."
+      },
+      {
+       "ishod": "Isplanirati izuzimanje, pakiranje i dostavu robe u izlaznu zonu skladišta.",
+       "dobar": "Isplanirati postupke izuzimanja (komisioniranja), pakiranja i premještanja robe u izlaznu zonu skladišta prema radnoj situaciji."
+      },
+      {
+       "ishod": "Objasniti interne procedure otpreme robe iz skladišta.",
+       "dobar": "Povezati interne procedure otpreme robe iz skladišta s oblikovanjem otpremne zone skladišta i operacijama koje se u njoj obavljaju."
+      },
+      {
+       "ishod": "Provesti nadzor utovara robe na prijevozno sredstvo.",
+       "dobar": "Provesti nadzor utovara robe na prijevozno sredstvo provjerom usklađenosti planiranih postupaka i načina izvršenja utovara u radnoj situaciji."
+      },
+      {
+       "ishod": "Primijeniti procedure kontrole stanja i količine robe pri: otpremanju: robe iz: skladišta. iz",
+       "dobar": "Provjeriti stanje i količinu robe koristeći odgovarajuće uređaje i opremu u radnoj situaciji."
+      },
+      {
+       "ishod": "Evidentirati otpreme robe iz skladišta.",
+       "dobar": "Evidentirati otpremu robe iz skladišta u radnoj situaciji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "distribucija-robe",
+   "naziv": "Distribucija robe",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "distribucija-robe-siu1",
+     "naziv": "Organizacija i tehnika prijevoza robe",
+     "csvet": 3,
+     "teme": [
+      "Fizička distribucija",
+      ". Kanali ana ! distribucij i \" ucije",
+      "Sudionici: u distribuciji ui",
+      "Lanci opskrbe",
+      "Logističko-distribucijski centri"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti temeljne pojmove u distribuciji robe",
+       "dobar": "Protumačiti temeljne pojmove u distribuciji robe na stvarnom primjeru"
+      },
+      {
+       "ishod": "Razlikovati vrste kanala distribucije",
+       "dobar": "Usporediti obilježja različitih vrsta kanala distribucije na stvarnom primjeru"
+      },
+      {
+       "ishod": "Izabrati optimalni kanal distribucije",
+       "dobar": "Izabrati optimalni kanal distribucije za određenu robu u radnoj situaciji"
+      },
+      {
+       "ishod": "Prikazati načine funkcioniranja logističkodistribucijskih centara",
+       "dobar": "Prikazati načine funkcioniranja logističko distribucijskih-centara za različite vrste roba na stvarnom primjeru"
+      },
+      {
+       "ishod": "Isplanirati fizičku distribuciju robe iz logističkog skladišta",
+       "dobar": "Isplanirati fizičku distribuciju robe iz logističkog skladišta u zadanoj radnoj situaciji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekologija-i-odrziv-razvoj-u-prometu-roba",
+   "naziv": "Ekologija i održiv razvoj u prometu roba",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "ekologija-i-odrziv-razvoj-u-prometu-roba-siu1",
+     "naziv": "Ekologija i održiv razvoj u prometu roba",
+     "csvet": 4,
+     "teme": [
+      "Prometi održivi razvoj",
+      "Alternativni izvori energije i njihov utjecaj na promet",
+      "Nepovoljni utjecaji prometa na okoliš i zdravlje ljudi",
+      "Smjernice, mjere i rješenja za smanjenje nepovoljnog utjecaja prometa",
+      "Eko vožnja si",
+      "Zelena logistika i zeleni marketing",
+      "Povratna logistika",
+      "Odvajanje otpada",
+      "Recikliranje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prepoznati alternativne izvore energije i njihov doprinos razvoju prometa.",
+       "dobar": "Navesti primjere i statističke pokazatelje korištenja alternativnih oblika energije koji imaju pozitivne učinke na okoliš, na stvarnim primjerima."
+      },
+      {
+       "ishod": "Objasniti utjecaj različitih vrsta prometa na okoliš i zdravlje ljudi.",
+       "dobar": "Objasniti negativne učinke u prometu roba na okoliš i zdravlje ljudi na stvarnim primjerima."
+      },
+      {
+       "ishod": "Objasniti prednosti i nedostatke korištenja različitih prometnih modaliteta.",
+       "dobar": "Objasniti prednosti i nedostatke korištenja različitih prometnih modaliteta u prijevozu roba na stvarnim primjerima."
+      },
+      {
+       "ishod": "Protumačiti utjecaj rasta prometa roba na klimatske promjene.",
+       "dobar": "Protumačiti utjecaj rasta prometa roba na klimatske promjene i održiv razvoj na stvarnim primjerima."
+      },
+      {
+       "ishod": "Nabrojati jedinice mjere i zakonska ograničenja kojima se mjeri utjecaj prometa na okoliš.",
+       "dobar": "Obrazložiti norme i mjere kojima se ublažavaju nepovoljni utjecaji prometa na okoliš, na stvarnim primjerima."
+      },
+      {
+       "ishod": "Primijeniti propise za zbrinjavanje otpada u prijevozu i skladištenju roba.",
+       "dobar": "Primijeniti propise za zbrinjavanje otpada u prijevozu i skladištenju roba na stvarnim primjerima."
+      },
+      {
+       "ishod": "Navesti primjere zelenog marketinga u prometnoj logistici.",
+       "dobar": "Analizirati primjere zelenog marketinga u prometnoj logistici koji doprinose održivom razvoju."
+      },
+      {
+       "ishod": "Objasniti = pojam održivosti razvoja prijevoza roba.",
+       "dobar": "Objasniti pojam i čimbenike održivosti prijevoza i skladištenja roba na stvarnim primjerima."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-mehanike-materijalne-tocke",
+   "naziv": "Osnove mehanike materijalne točke",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu1",
+     "naziv": "Uvod u kinematiku",
+     "csvet": 1,
+     "teme": [
+      "Jednoliko gibanje po pravcu",
+      "Pravocrtna gibanja sa stalnom akceleracijom",
+      "Složena U gibanja I.",
+      "Jednoliko gibanje po kružnici"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički.",
+       "dobar": "Analizirati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički."
+      },
+      {
+       "ishod": "Grafički prikazati nejednoliko pravocrtno gibanje.",
+       "dobar": "Grafički analizirati nejednoliko pravocrtno gibanje."
+      },
+      {
+       "ishod": "Povezati slobodni pad s jednolikim ubrzanim gibanjem.",
+       "dobar": "Primijeniti jednoliko ubrzano gibanje na slobodni pad."
+      },
+      {
+       "ishod": "Objasniti gibanje složeno od dva jednolika gibanja.",
+       "dobar": "Analizirati gibanje složeno od dva jednolika gibanja."
+      },
+      {
+       "ishod": "Opisati vertikalni i horizontalni hitac.",
+       "dobar": "Primijeniti vertikalni i horizontalni hitac."
+      },
+      {
+       "ishod": "Opisati jednoliko gibanje po kružnici.",
+       "dobar": "Objasniti jednoliko gibanje po kružnici."
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu2",
+     "naziv": "Uvod u dinamiku",
+     "csvet": 1,
+     "teme": [
+      "Newtonovi zakoni gibanja",
+      "Primjeri sila",
+      "Zbrajanje i rastavljanje sila",
+      "Referentni sustavi",
+      "Impuls sile, količina gibanja i očuvanje količine gibanja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Iskazati Newtonove zakone gibanja.",
+       "dobar": "Primijeniti Newtonove zakone gibanja."
+      },
+      {
+       "ishod": "Opisati silu težu, elastičnu silu, reakciju podloge, napetost niti, silu trenja te pojam centripetalne sile.",
+       "dobar": "Odrediti iznos sile teže, elastične sile, reakcije podloge, napetosti niti, sile trenja i centripetalne sile."
+      },
+      {
+       "ishod": "Zbrojiti sile i rastaviti silu na dvije komponente.",
+       "dobar": "Odrediti rezultantnu silu i komponente sile."
+      },
+      {
+       "ishod": "Objasniti inercijski i akcelerirani sustav i inercijsku silu.",
+       "dobar": "Razlikovati inercijski i akcelerirani sustav, uz određivanje inercijske sile u primjerima."
+      },
+      {
+       "ishod": "Opisati impuls sile, te kako se određuje računski i grafički iz (F,t) grafa.",
+       "dobar": "Odrediti impuls sile, računski i grafički iz (F,t) grafa."
+      },
+      {
+       "ishod": "Navesti količinu gibanja i vezu impulsa sile i promjene količine gibanja.",
+       "dobar": "Analizirati količinu gibanja i vezu impulsa sile i promjene količine gibanja."
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja količine gibanja.",
+       "dobar": "Primijeniti zakon očuvanja količine gibanja."
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu3",
+     "naziv": "Rad, energija i snaga",
+     "csvet": 1,
+     "teme": [
+      "Rad sile",
+      "Kinetička energija",
+      "Gravitacijska potencijalna energija i elastična potencijalna energija",
+      "Zakon očuvanja energije",
+      "Snaga i korisnost"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati rad sile, odrediti rad računski i grafički iz (F,s) grafa te vezu rada i energije.",
+       "dobar": "Odrediti rad sile računski i grafički iz (F,s) grafa te promjenu energije tijela radom."
+      },
+      {
+       "ishod": "Iskazati kinetičku energiju.",
+       "dobar": "Analizirati kinetičku energiju."
+      },
+      {
+       "ishod": "Iskazati gravitacijsku potencijalnu i elastičnu potencijalnu energiju.",
+       "dobar": "Analizirati gravitacijsku potencijalnu i elastičnu potencijalnu energiju."
+      },
+      {
+       "ishod": "Objasniti snagu i korisnost.",
+       "dobar": "Primijeniti snagu i korisnost."
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja energije.",
+       "dobar": "Primijeniti zakon očuvanja energije."
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu4",
+     "naziv": "Gravitacija",
+     "csvet": 1,
+     "teme": [
+      "Opći zakon gravitacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati Newtonov zakon gravitacije.",
+       "dobar": "Primijeniti Newtonov zakon gravitacije."
+      },
+      {
+       "ishod": "Iskazati Keplerove zakone.",
+       "dobar": "Primijeniti Keplerove zakone."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osobni-podatci-u-pisanom-i-usmenom-izricaju-i-poslovanje-str",
+   "naziv": "Osobni podatci u pisanom i usmenom izričaju i poslovanje (strani jezik struke)",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "osobni-podatci-u-pisanom-i-usmenom-izricaju-i-poslovanje-str-siu1",
+     "naziv": "Engleski jezik struke, SIU 3: Obrazovanje i zanimanje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Škola",
+      "Izobrazba i zanimanje",
+      "Popunjavanje životopisa",
+      "Vokabular proširiti jezikom određene struke po potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A1 ZEROJ-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izdvojiti tražene informacije iz kratkih i jednostavnih tekstova poznate tematike.",
+       "dobar": "Izdvojiti većinu traženih informacija iz kratkih i jednostavnih tekstova poznate tematike."
+      },
+      {
+       "ishod": "Primijeniti intonacijska obilježja jednostavne rečenice.",
+       "dobar": "Samostalno primijeniti većinu intonacijskih obilježja jednostavne rečenice."
+      },
+      {
+       "ishod": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike.",
+       "dobar": "Sudjelovati u kratkoj i jednostavnoj govornoj interakciji poznate tematike uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Strukturirati kratke i jednostavne tekstove poznate tematike koristeći se preporučenim jezičnim strukturama.",
+       "dobar": "Strukturirati kratke i jednostavne tekstove poznate tematike koristeći se preporučenim jezičnim strukturama, uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Izdvojiti ključne informacije iz kratkih i jednostavnih, autentičnih ili prilagođenih tekstova",
+       "dobar": "Izdvojiti većinu traženih informacija iz kratkih i jednostavnih tekstova poznate tematike."
+      },
+      {
+       "ishod": "Pravilno napisati poznate i učestale riječi",
+       "dobar": "Pravilno napisati većinu poznatih i učestalih riječi"
+      }
+     ]
+    },
+    {
+     "id": "osobni-podatci-u-pisanom-i-usmenom-izricaju-i-poslovanje-str-siu2",
+     "naziv": "Engleski jezik struke, SIU 4: Ponuda proizvoda i usluga",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline prilagođavaju se pojedinoj struci te se biraju od ponuđenih:",
+      "Ponuda",
+      "Kupovina",
+      "Rasprodaja",
+      "Račun",
+      "Reklamacija",
+      "Vokabular proširiti jezikom određene struke po potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A1 ZEROJ-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti osnovnu poruku u kratkim i jednostavnim tekstovima i prepoznati i opisati osnovne društvenojezične funkcije jezika.",
+       "dobar": "Samostalno odrediti osnovnu poruku u kratkim i jednostavnim tekstovima i prepoznati i opisati osnovne društveno-jezične funkcije jezika."
+      },
+      {
+       "ishod": "Razlikovati tekstne vrste karakteristične za poslovnu komunikaciju od općih tekstova.",
+       "dobar": "Samostalno razlikovati tekstne vrste karakteristične za poslovnu komunikaciju od općih tekstova."
+      },
+      {
+       "ishod": "Analizirati strukturu poslovnih dopisa karakterističnih za pojedinu struku.",
+       "dobar": "Samostalno analizirati strukturu poslovnih dopisa karakterističnih za pojedinu struku."
+      },
+      {
+       "ishod": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike.",
+       "dobar": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Oblikovati pojedine dijelove kratkih i jednostavnih poslovnih dopisa na temelju predloška.",
+       "dobar": "Oblikovati pojedine dijelove kratkih i jednostavnih poslovnih dopisa uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      }
+     ]
+    },
+    {
+     "id": "osobni-podatci-u-pisanom-i-usmenom-izricaju-i-poslovanje-str-siu3",
+     "naziv": "Njemački jezik struke, SIU 3: Obrazovanje i zanimanje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Škola",
+      "Izobrazba i zanimanje",
+      "Popunjavanje pun)) životopisa P u Europass P obliku.",
+      "Preporučene jezične strukture: prezent, preterit glagola haben i sein, imperativ sa Sie, jednostavne i proširene izjavne i upitne rečenice, nezavisnosložene rečenice s veznicima und, aber, oder, denn, povratne zamjenice u nominativu i akuzativu, pridjevi kao dio predikata, stupnjevanje učestalih pridjeva.",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izdvojiti ključne informacije iz kratkih i jednostavnih, autentičnih ili prilagođenih tekstova",
+       "dobar": "Samostalno izdvojiti ključne informacije iz kratkih i jednostavnih, autentičnih ili prilagođenih tekstova"
+      },
+      {
+       "ishod": "Povezati rečenice jednostavnim linearnim veznicima",
+       "dobar": "Povezati rečenice jednostavnim linearnim veznicima uz manje pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Opisati dosadašnji tijek obrazovanja uz upotrebu preporučenih jezičnih sredstava",
+       "dobar": "Opisati dosadašnji tijek obrazovanja uz upotrebu preporučenih jezičnih sredstava uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta."
+      },
+      {
+       "ishod": "Izraditi životopis prema zadanom predlošku",
+       "dobar": "Izraditi životopis prema zadanom predlošku uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta."
+      },
+      {
+       "ishod": "Razmijeniti informacije u kratkim i jednostavnim razgovorima",
+       "dobar": "Razmijeniti informacije u kratkim i jednostavnim razgovorima uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Pravilno napisati poznate i učestale riječi",
+       "dobar": "Pravilno napisati poznate i učestale riječi uz manja odstupanja"
+      }
+     ]
+    },
+    {
+     "id": "osobni-podatci-u-pisanom-i-usmenom-izricaju-i-poslovanje-str-siu4",
+     "naziv": "Njemački jezik struke, SIU 4: Ponuda proizvoda i usluga",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Ponuda",
+      "Kupovina",
+      "Rasprodaja",
+      "Račun",
+      "Reklamacija",
+      "Preporučene jezične strukture: prezent, preterit glagola haben i sein, konjunktiv II. od haben, sein, mčgen",
+      "/ kondicional za izražavanje želja i pretpostavki, glagoli s dativom i akuzatiovom, stupnjevanje pridjeva",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Pronaći tražene informacije u autentičnom i prilagođenom tekstu karakterističnom za struku.",
+       "dobar": "Samostalno pronaći tražene informacije u autentičnom i prilagođenom tekstu karakterističnom za struku"
+      },
+      {
+       "ishod": "Prepričati sadržaj kratkih i jednostavnih tekstova",
+       "dobar": "Prepričati sadržaj kratkih i jednostavnih tekstova uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Razmijeniti informacije u kratkim i jednostavnim pisanim i usmenim interakcijama.",
+       "dobar": "Razmijeniti informacije u kratkim i jednostavnim pisanim i usmenim interakcijama uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Primijeniti prikladan izgovor i intonaciju u govoru i razgovoru",
+       "dobar": "Primijeniti prikladan izgovor i intonaciju u govoru i razgovoru uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Upotrijebiti uvježbana jezična sredstva za produkciju neuvježbanih iskaza",
+       "dobar": "Upotrijebiti uvježbana jezična sredstva za produkciju neuvježbanih iskaza uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Urediti sadržaj jednostavnog teksta",
+       "dobar": "Urediti sadržaj jednostavnog teksta uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "izvori-propisa-u-prometnoj-logistici",
+   "naziv": "Izvori propisa u prometnoj logistici",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "izvori-propisa-u-prometnoj-logistici-siu1",
+     "naziv": "Zakoni i propisi u prijevozu robe",
+     "csvet": 3,
+     "teme": [
+      "Pravni pojmovi u prijevozu robe",
+      "Pravna načela u prijevozu robe",
+      "Nacionalni i međunarodni izvori prometnog prava po granama prometa",
+      "Postupak i načini sklapanja ugovora u prometnoj logistici",
+      "Prava i obveze ugovornih strana u ugovorima o prijevozu i drugim ugovorima u prometnoj logistici",
+      "Odgovornost sudionika u prijevozničkoj djelatnosti",
+      "Zakonska regulativa o prijevozu i sigurnosti prometa",
+      "Međunarodna udruženja i institucije u pružanju logističkih usluga"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Protumačiti osnovne pravne pojmove i pravna načela u prijevozu robe.",
+       "dobar": "Interpretirati osnovne pravne pojmove i pravna načela u prijevozu robe na stvarnom primjeru."
+      },
+      {
+       "ishod": "Izdvojiti nacionalne i međunarodne izvore prometnog prava po granama prometa.",
+       "dobar": "Povezati nacionalne i međunarodne izvore prometnog prava za određene grane prometa u prijevozu robe na stvarnom primjeru."
+      },
+      {
+       "ishod": "Objasniti postupak i načine sklapanja ugovora u prometnoj logistici.",
+       "dobar": "Demonstrirati postupak i načine sklapanja ugovora o prijevozu robe u prometnoj logistici u radnoj situaciji."
+      },
+      {
+       "ishod": "Interpretirati prava i obveze ugovornih strana u ugovorima o prijevozu i drugim ugovorima u prometnoj logistici.",
+       "dobar": "Identificirati prava i obveze ugovornih strana u ugovorima o prijevozu i drugim ugovorima u radnoj situaciji."
+      },
+      {
+       "ishod": "Protumačiti odgovornost sudionika u prijevozničkoj djelatnosti.",
+       "dobar": "Analizirati odgovornost sudionika u prijevozu u radnoj situaciji."
+      },
+      {
+       "ishod": "Koristiti zakonsku regulativu o prijevozu i sigurnosti prometa.",
+       "dobar": "Koristiti zakonsku regulativu o prijevozu i sigurnosti prometa u radnoj situaciji."
+      },
+      {
+       "ishod": "Objasniti svrhu i značaj međunarodnih udruženja i institucija u pružanju logističkih usluga.",
+       "dobar": "Protumačiti svrhu i značaj međunarodnih udruženja i institucija u pružanju logističkih usluga na stvarnom primjeru."
+      },
+      {
+       "ishod": "nezadovoljavajuće",
+       "dobar": "zadovoljavajuće"
+      },
+      {
+       "ishod": "Protumačiti osnovne pravne pojmove i pravna načela u prijevozu robe.",
+       "dobar": "Ne može protumačiti osnovne pravne pojmove i pravna načela u prijevozu robe ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Izdvojiti nacionalne i međunarodne izvore prometnog prava po granama prometa.",
+       "dobar": "Ne može izdvojiti nacionalne i međunarodne izvore prometnog prava po granama prometa ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Objasniti postupak i načine sklapanja ugovora u prometnoj logistici.",
+       "dobar": "Ne može objasniti postupak i načine sklapanja ugovora u prometnoj logistici ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Interpretirati prava i obveze ugovornih strana u ugovorima o prijevozu i drugim ugovorima u prometnoj logistici.",
+       "dobar": "Ne može interpretirati prava i obveze ugovornih strana u ugovorima o prijevozu i drugim ugovorima u prometnoj logistici ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Protumačiti odgovornost sudionika u prijevozničkoj djelatnosti.",
+       "dobar": "Ne može protumačiti odgovornost sudionika u prijevozničkoj djelatnosti ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Koristiti zakonsku regulativu o prijevozu i sigurnosti prometa.",
+       "dobar": "Ne može koristiti zakonsku regulativu o prijevozu i sigurnosti prometa ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Objasniti svrhu i značaj međunarodnih udruženja i institucija u pružanju logističkih usluga.",
+       "dobar": "Ne može objasniti i svrhu i značaj međunarodnih udruženja i institucija u pružanju logističkih usluga ni uz nastavnikovu pomoć."
+      },
+      {
+       "ishod": "Sadržaji za darovite učenike",
+       "dobar": ""
+      }
+     ]
+    },
+    {
+     "id": "izvori-propisa-u-prometnoj-logistici-siu2",
+     "naziv": "Carinski zakoni i propisi",
+     "csvet": 3,
+     "teme": [
+      "Ustrojstvo carine",
+      "Odrednice carinskih postupaka propisane u zakonodavstvu EU (uredbe)",
+      "Odrednice carinskih postupaka propisane u nacionalnim propisima (direktive)",
+      "Upravni postupak pri povredi carinskih propisa",
+      "Prekršajni postupak pri povredi carinskih propisa",
+      "Status robe prema dokumentaciji"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti ustrojstvo carine.",
+       "dobar": "Protumačiti ustrojstvo carine uz shematski prikaz na stvarnom primjeru."
+      },
+      {
+       "ishod": "Primijeniti odrednice carinskih postupaka propisane u zakonodavstvu EU (uredbe).",
+       "dobar": "Primijeniti odrednice carinskih postupaka propisane u zakonodavstvu EU (uredbe) za zadanu radnu situaciju."
+      },
+      {
+       "ishod": "Primijeniti odrednice carinskih postupaka propisane u nacionalnim propisima (direktive).",
+       "dobar": "Primijeniti odrednice carinskih postupaka propisane u nacionalnim propisima (direktive) za zadanu radnu situaciju."
+      },
+      {
+       "ishod": "Protumačiti upravni postupak pri povredi carinskih propisa.",
+       "dobar": "Protumačiti pravila postupanja u upravnom postupku pri povredi carinskih propisa na stvarnom primjeru."
+      },
+      {
+       "ishod": "Protumačiti prekršajni postupak pri povredi carinskih propisa.",
+       "dobar": "Protumačiti pravila postupanja u prekršajnom postupku pri povredi carinskih propisa na stvarnom primjeru."
+      },
+      {
+       "ishod": "Identificirati status robe prema dokumentaciji koja prati robu.",
+       "dobar": "Analizirati status robe prema dokumentaciji koja prati robu u radnoj situaciji."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "suvremeni-logisticki-procesi",
+   "naziv": "Suvremeni logistički procesi",
+   "razred": 2,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "suvremeni-logisticki-procesi-siu1",
+     "naziv": "Suvremeni skladišni sustavi",
+     "csvet": 4,
+     "teme": [
+      "Vrste skladišta prema stupnju mehanizacije i automatizacije",
+      "Visokomehanizirani skladišni sustavi",
+      "IoT stvari unutar skladišnih sustava",
+      "Automatizirani skladišni sustavi",
+      "Digitalizirani i robotizirani skladišni sustavi",
+      "Umjetna inteligencija u skladišnim sustavima",
+      "Cross Docking sustav skladišta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati tehničke preduvjete za uporabu mehaniziranih skladišnih sustava",
+       "dobar": "Opisati nužne tehničke preduvjete za primjenu mehaniziranih skladišnih sustava na stvarnom primjeru"
+      },
+      {
+       "ishod": "Objasniti sustav automatiziranog skladištenja",
+       "dobar": "Razlikovati vrste skladišnih sustava prema stupnju mehanizacije i automatizacije na stvarnom primjeru"
+      },
+      {
+       "ishod": "Objasniti sustav robotiziranog skladištenja",
+       "dobar": "Protumačiti tehnološki proces automatiziranog skladištenja robe na stvarnom primjeru"
+      },
+      {
+       "ishod": "Protumačiti prednosti primjene automatiziranih i robotiziranih skladišnih sustava",
+       "dobar": "Protumačiti tehnološki proces robotiziranog skladištenja robe na stvarnom primjeru"
+      },
+      {
+       "ishod": "Razlikovati vrste skladišnih sustava prema stupnju mehanizacije",
+       "dobar": "Analizirati prednosti primjene automatiziranih i robotiziranih skladišnih sustava u odnosu prema klasičnim skladištima na stvarnom primjeru"
+      },
+      {
+       "ishod": "nezadovoljavajuće",
+       "dobar": "zadovoljavajuće"
+      },
+      {
+       "ishod": "Opisati tehničke preduvjete za uporabu mehaniziranih skladišnih sustava",
+       "dobar": "Ne može opisati tehničke preduvjete za uporabu mehaniziranih skladišnih sustava ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Prepoznati vrste skladišnih sustava prema stupnju mehanizacije",
+       "dobar": "Ne može prepoznati vrste skladišnih sustava prema stupnju mehanizacije ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Objasniti sustav automatiziranog skladištenja",
+       "dobar": "Ne može objasniti sustav automatiziranog skladištenja ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Objasniti sustav robotiziranog skladištenja",
+       "dobar": "Ne može objasniti sustav robotiziranog skladištenja ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Protumačiti prednosti primjene automatiziranih i robotiziranih skladišnih sustava",
+       "dobar": "Ne može protumačiti prednosti primjene automatiziranih i robotiziranih skladišnih sustava ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Sadržaji za darovite učenike",
+       "dobar": ""
+      }
+     ]
+    },
+    {
+     "id": "suvremeni-logisticki-procesi-siu2",
+     "naziv": "Inteligentni transportni sustavi",
+     "csvet": 4,
+     "teme": [
+      "Arhitektura ITS-a u cestovnom prometu",
+      "Inteligentne prometnice",
+      "Inteligentna vozila",
+      "Inteligentni sustavi informiranja putnika",
+      "Inteligentni transportni terminali i sučelja",
+      "Inteligentno upravljanje prometom i transportom",
+      "Autonomna vozila u cestovnom prometu",
+      "Povezana vozila u cestovnom prometu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati arhitekturu inteligentnih transportnih sustava",
+       "dobar": "Obrazložiti arhitekturu inteligentnih transportnih sustava u cestovnom prometu uz shematski prikaz na stvarnom primjeru"
+      },
+      {
+       "ishod": "Protumačiti inteligentni transportni sustav za potporu procesu upravljanja prometom",
+       "dobar": "Protumačiti inteligentni transportni sustav za potporu procesu upravljanja prometom u radnoj situaciji"
+      },
+      {
+       "ishod": "Protumačiti inteligentni transportni sustav u upravljanju motornim vozilom",
+       "dobar": "Protumačiti inteligentni transportni sustav u upravljanju motornim vozilom u radnoj situaciji"
+      },
+      {
+       "ishod": "Protumačiti inteligentni transportni sustav za informiranje korisnika prometa",
+       "dobar": "Protumačiti inteligentni transportni sustav za informiranje korisnika prometa u radnoj situaciji"
+      },
+      {
+       "ishod": "Objasniti prednosti korištenja inteligentnih transportnih sustava u prometu",
+       "dobar": "Izdvojiti prednosti korištenja inteligentnih transportnih sustava u cestovnom prometu na stvarnom primjeru"
+      },
+      {
+       "ishod": "Opisati mogućnosti primjene umjetne inteligencije u prometu",
+       "dobar": "Istražiti mogućnosti primjene umjetne inteligencije u cestovnom prometu na stvarnom primjeru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "radno-okruzenje-i-komunikacija-u-prometnoj-logistici",
+   "naziv": "Radno okruženje i komunikacija u prometnoj logistici",
+   "razred": 2,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "radno-okruzenje-i-komunikacija-u-prometnoj-logistici-siu1",
+     "naziv": "Psihologija rada u prometnoj logistici",
+     "csvet": 4,
+     "teme": [
+      "Psihologija rada",
+      "Osobine ličnosti",
+      "Stavovio radu",
+      "Metode motivacije Je za rad",
+      "Osnovni: uzročnici x stresa na radnome mjestu:",
+      "Načini prevencije stresnog stanja na radnome mjestu",
+      "Načela suradničkog ponašanja i snošljivosti u timskom radu",
+      "Dizajn organizacijske strukture radnog mjesta",
+      "Priprema radnog mjesta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati osobine ličnosti",
+       "dobar": "Procijeniti poželjne osobine ličnosti prikazanih suradnika u prometnoj logistici na stvarnom primjeru"
+      },
+      {
+       "ishod": "Razlikovati metode motivacije za rad",
+       "dobar": "Usporediti različite metode motivacije za rad u prometnoj logistici na stvarnom primjeru"
+      },
+      {
+       "ishod": "Navesti osnovne uzročnike stresa na radnome mjestu",
+       "dobar": "Izdvojiti česte uzročnike stresa na radnome mjestu u prometnoj logistici na stvarnom primjeru"
+      },
+      {
+       "ishod": "Primijeniti načela suradničkog ponašanja i snošljivosti u timskom radu",
+       "dobar": "Komentirati načela suradničkog ponašanja i snošljivosti u timskom radu u radnoj situaciji"
+      },
+      {
+       "ishod": "Pokazati pripremu radnog mjesta",
+       "dobar": "Izvesti pripremu radnog mjesta u radnoj situaciji"
+      },
+      {
+       "ishod": "Objasniti važnost psihologije rada u radnoj sredini",
+       "dobar": "Protumačiti važnost psihologije rada u radnoj sredini u prometnoj logistici na stvarnom primjeru"
+      },
+      {
+       "ishod": "Interpretirati stavove o radu",
+       "dobar": "Analizirati poželjne i nepoželjne stavove o radu u prometnoj logistici na stvarnom primjeru"
+      },
+      {
+       "ishod": "Objasniti načine = prevencije stresnog stanja na radnome mjestu",
+       "dobar": "Odabrati način prevencije stresnog stanja na radnome mjestu u prometnoj logistici na stvarnom primjeru"
+      },
+      {
+       "ishod": "Raspraviti dizajn organizacijske strukture radnog mjesta",
+       "dobar": "Analizirati dizajn organizacijske strukture radnog mjesta u prometnoj logistici na stvarnom primjeru"
+      }
+     ]
+    },
+    {
+     "id": "radno-okruzenje-i-komunikacija-u-prometnoj-logistici-siu2",
+     "naziv": "Poslovna komunikacija u prometnoj logistici",
+     "csvet": 4,
+     "teme": [
+      "Oblici poslovne komunikacije",
+      "Pravila poslovnog bontona u poslovnoj komunikaciji",
+      "Načela uspješne komunikacije",
+      "Integrirana marketinška komunikacija",
+      "Pisana poslovna komunikacija",
+      "Nepisana poslovna komunikacija",
+      "Poslovne informacije",
+      "E-bonton"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati oblike poslovne komunikacije",
+       "dobar": "Usporediti značajke pojedinih oblika poslovne komunikacije u prometnoj logistici na stvarnom primjeru"
+      },
+      {
+       "ishod": "Primijeniti pravila poslovnog bontona u poslovnoj = komunikaciji",
+       "dobar": "Demonstrirati primjenu pravila poslovnog bontona u komunikaciji sa zadanim dionikom logističkog procesa u radnoj situaciji"
+      },
+      {
+       "ishod": "Interpretirati primljenu poslovnu informaciju",
+       "dobar": "Analizirati primljenu poslovnu informaciju u radnoj situaciji logističkog poslovanja na stvarnom primjeru"
+      },
+      {
+       "ishod": "Demonstrirati komunikaciju s pomoću računala i informacijske tehnologije",
+       "dobar": "Demonstrirati komunikaciju s pomoću računala i informacijske tehnologije u radnoj situaciji logističkog poslovanja"
+      },
+      {
+       "ishod": "Koristiti se načelima uspješne komunikacije sa suradnicima, nadređenima i korisnicima logističke – usluge",
+       "dobar": "Primijeniti načela uspješne komunikacije sa zadanim dionicima u pružanju logističke usluge na stvarnom primjeru"
+      },
+      {
+       "ishod": "Prikazati ilustracijom i opisom integriranu marketinšku komunikaciju u svrhu promoviranja prodaje logističke usluge",
+       "dobar": "Prikazati ilustracijom i opisom integriranu marketinšku komunikaciju u svrhu promoviranja prodaje zadane logističke usluge na stvarnom primjeru"
+      },
+      {
+       "ishod": "Prikazati pisanu poslovnu komunikaciju primjenjujući stručnu terminologiju u logističkom poslovanju",
+       "dobar": "Izvesti pisanu poslovnu komunikaciju primjenjujući stručnu terminologiju u zadanoj radnoj situaciji logističkog poslovanja"
+      },
+      {
+       "ishod": "Izvesti poslovnu komunikaciju usmenim i pismenim putem",
+       "dobar": "Demonstrirati primjenu pravila u poslovnoj komunikaciji usmenim i pismenim putem u simuliranoj radnoj situaciji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "covjek-i-zdravlje",
+   "naziv": "Čovjek i zdravlje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "covjek-i-zdravlje-siu1",
+     "naziv": "Održavanje homeostaze čovjeka",
+     "csvet": null,
+     "teme": [
+      "Stanica",
+      "Organizam",
+      "Homeostaza",
+      "Energetske potrebe organizma u održavanju homeostaze"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu.",
+       "dobar": "Opisati uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu i energetskim potrebama organizma pri različitim aktivnostima."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu2",
+     "naziv": "Narušavanje homeostaze čovjeka",
+     "csvet": null,
+     "teme": [
+      "Narušavanje homeostaze",
+      "Utjecaj životnih navika na održavanje homeostaze",
+      "Prevencija bolesti i ozljeda, prva pomoć i samopomoć"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati poznate primjere utjecaja različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje te osnovne postupke pružanja prve pomoći i samopomoći",
+       "dobar": "Raspraviti o utjecaju različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje i važnost poznavanja osnovnih postupaka pružanja prve pomoći i samopomoći"
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu3",
+     "naziv": "Životni ciklus čovjeka",
+     "csvet": null,
+     "teme": [],
+     "ishodi": [
+      {
+       "ishod": "Opisati uloge spolnog sustava u životnom ciklusu čovjeka.",
+       "dobar": "Objasniti uloge spolnog sustava u životnom ciklusu čovjeka."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu4",
+     "naziv": "Spolno zdravlje",
+     "csvet": null,
+     "teme": [
+      "Planiranje obitelji",
+      "Spolno prenosive bolesti i bolesti spolnog sustava",
+      "Očuvanje x: spolnog zdravlja ii i odgovorno spolno ponašanje Ani",
+      "Suvremeni aspekti spolnosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati načine očuvanja spolnog zdravlja, metode planiranja obitelji te važnost izgradnje pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja.",
+       "dobar": "Povezati načine očuvanja spolnog zdravlja i metode planiranja obitelji s izgradnjom pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agencijske-usluge-i-posredovanje-u-osiguranju",
+   "naziv": "Agencijske usluge i posredovanje u osiguranju",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 10,
+   "siu": [
+    {
+     "id": "agencijske-usluge-i-posredovanje-u-osiguranju-siu1",
+     "naziv": "Agencijske usluge u pomorskom prometu",
+     "csvet": 4,
+     "teme": [
+      "Agencijske usluge u pomorskom prometu",
+      "Prava, obveze i odgovornosti agenta u pomorskom prometu",
+      "Vrste agenata",
+      "Poslovi pomorskog agenta u zastupanju, posredovanju i pomaganju u robnom i putničkom prijevozu u pomorskom prometu",
+      "Prijevozna i popratna dokumentacija u pomorskom prometu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti normativni okvir pružanja agencijske usluge u pomorskom prometu",
+       "dobar": "Primijeniti normativni okvir pružanja agencijske usluge u pomorskom prometu u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Prikazati organizacijsku strukturu i djelokrug rada poslovnog subjekta za pružanje agencijske usluge u pomorskom prometu",
+       "dobar": "Objasniti odgovarajuću organizacijsku strukturu i djelokrug rada za poslovni subjekt koji se bavi pružanjem agencijskih usluga u pomorskom prometu uz shematski prikaz organizacijske strukture"
+      },
+      {
+       "ishod": "Objasniti prava, obveze i odgovornosti agenta u pomorskom prometu",
+       "dobar": "Protumačiti prava, obveze i odgovornosti agenta u pomorskom prometu na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Razlikovati vrste agenata prema području djelovanja i širini ovlaštenja",
+       "dobar": "Povezati različite vrste agenata u pomorskom prometu s područjem djelovanja i širinom dobivenog ovlaštenja za rad"
+      },
+      {
+       "ishod": "Obrazložiti poslove pomorskog agenta u zastupanju, – posredovanju i pomaganju u robnom i putničkom prijevozu",
+       "dobar": "Obrazložiti poslove pomorskog agenta u zastupanju, posredovanju i pomaganju u robnom i putničkom prijevozu prema zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Koristiti se prijevoznom i popratnom dokumentacijom u pomorskom prometu",
+       "dobar": "Izraditi prijevoznu i popratnu dokumentaciju u pomorskom prometu u zadanoj radnoj situaciji"
+      }
+     ]
+    },
+    {
+     "id": "agencijske-usluge-i-posredovanje-u-osiguranju-siu2",
+     "naziv": "Agencijske usluge u zračnom i cestovnom prometu",
+     "csvet": 3,
+     "teme": [
+      "Agencijske usluge u zračnom prometu",
+      "Agencijske usluge u cestovnom prometu",
+      "Prava, obveze i odgovornosti agenta u zračnom i cestovnom prometu",
+      "Vrste agenata",
+      "Poslovi agenta u zastupanju, posredovanju i pomaganju u prijevozu robe i pošte u zračnom prometu",
+      "Poslovi agenta u zastupanju, posredovanju i pomaganju u cestovnom prijevozu tereta i putnika",
+      "Vježbe: Prijevozna i popratna dokumentacija u zračnom prometu",
+      "Vježbe: Prijevozna i popratna dokumentacija u cestovnom prometu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti normativni okvir pružanja agencijske usluge u zračnom i cestovnom prometu",
+       "dobar": "Primijeniti normativni okvir pružanja agencijske usluge u zračnom i cestovnom prometu u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Prikazati organizacijsku strukturu i djelokrug rada poslovnog subjekta za pružanje agencijske usluge u zračnom i cestovnom prometu",
+       "dobar": "Objasniti odgovarajuću organizacijsku strukturu i djelokrug rada za poslovni subjekt koji se bavi pružanjem agencijskih usluga u zračnom/cestovnom prometu uz shematski prikaz organizacijske strukture"
+      },
+      {
+       "ishod": "Objasniti prava, obveze i odgovornosti agenta u zračnom i cestovnom prometu",
+       "dobar": "Protumačiti prava, obveze i odgovornosti agenta u zračnom/cestovnom prometu na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Razlikovati vrste agenata prema području djelovanja i širini ovlaštenja",
+       "dobar": "Usporediti djelokrug rada različitih vrsta agenata ovisno o području djelovanja i širini ovlaštenja u zračnom/cestovnom prometu"
+      },
+      {
+       "ishod": "Obrazložiti poslove agenta u zračnom prometu u zastupanju, posredovanju i pomaganju u prijevozu robe i pošte",
+       "dobar": "Obrazložiti poslove agenta u zračnom prometu u zastupanju, posredovanju i pomaganju u prijevozu robe i pošte prema zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Obrazložiti način obavljanja poslova u zastupanju, posredovanju i pomaganju u cestovnom prijevozu tereta i putnika",
+       "dobar": "Obrazložiti poslove agenta u cestovnom prometu u zastupanju, posredovanju i pomaganju u cestovnom prijevozu tereta i putnika prema zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Rabiti prijevoznu i popratnu dokumentaciju u zračnom i cestovnom prometu",
+       "dobar": "Izraditi prijevoznu i popratnu dokumentaciju u zračnom/cestovnom prometu u zadanoj radnoj situaciji"
+      }
+     ]
+    },
+    {
+     "id": "agencijske-usluge-i-posredovanje-u-osiguranju-siu3",
+     "naziv": "Posredovanje u osiguranju robe, vozila i prijevoznika",
+     "csvet": 3,
+     "teme": [
+      "Temeljni pojmovi u osiguranju",
+      "Osi siguranje: u prijevozu 3",
+      "Osiguranje robe u svim granama prometa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste i obilježja osiguranja u prijevozu",
+       "dobar": "Usporediti obilježja pojedinih vrsta osiguranja u prijevozu"
+      },
+      {
+       "ishod": "Protumačiti temeljne pojmove u osiguranju",
+       "dobar": "Protumačiti temeljne pojmove u osiguranju robe, vozila i prijevoznika"
+      },
+      {
+       "ishod": "Objasniti način, svrhu i važnost osiguranja robe u svim granama prometa",
+       "dobar": "Objasniti način, svrhu i važnost osiguranja robe u svim granama prometa u zadanim radnim situacijama"
+      },
+      {
+       "ishod": "Objasniti način, svrhu i važnost osiguranja vozila u svim granama prometa",
+       "dobar": "Objasniti način, svrhu i važnost osiguranja vozila u svim granama prometa u zadanim radnim situacijama"
+      },
+      {
+       "ishod": "Objasniti način, svrhu i važnost osiguranja odgovornosti prijevoznika u svim granama prometa",
+       "dobar": "Objasniti način, svrhu i važnost osiguranja odgovornosti prijevoznika u svim granama prometa u zadanim radnim situacijama"
+      },
+      {
+       "ishod": "Protumačiti bitne elemente police osiguranja",
+       "dobar": "Protumačiti bitne elemente police osiguranja za zadanu situaciju"
+      },
+      {
+       "ishod": "Provesti posredovanje pri sklapanju ugovora o osiguranju robe, vozila i odgovornosti prijevoznika",
+       "dobar": "Primijeniti pravila i postupke pri posredovanju u sklapanju ugovora o osiguranju robe, vozila i odgovornosti prijevoznika u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Primijeniti pravila pri sastavljanju odštetnog zahtjeva u slučaju nastanka štetnog događaja",
+       "dobar": "Sastaviti odštetni zahtjev u slučaju nastanka štetnog događaja u zadanoj radnoj situaciji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "komunikacija-i-oglasavanje-strani-jezik-struke",
+   "naziv": "Komunikacija i oglašavanje (strani jezik struke)",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "komunikacija-i-oglasavanje-strani-jezik-struke-siu1",
+     "naziv": "Engleski jezik struke, SIU 5: Komunikacija u javnim ustanovama",
+     "csvet": 2,
+     "teme": [
+      "Nastavne se cjeline prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Institucije i ustanove u gradu",
+      "Zdravlje i zdravstvene usluge",
+      "Osiguranje",
+      "Usluge u banci i pošti.",
+      "Vokabular proširiti jezikom određene struke prema potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A2 ZEROJ-a."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati strukturu poslovnih dopisa karakterističnih za pojedinu struku",
+       "dobar": "Samostalno analizirati strukturu poslovnih dopisa karakterističnih za pojedinu struku"
+      },
+      {
+       "ishod": "Izdvojiti elemente poslovnog dopisa koji ukazuju kulturne specifičnosti zemalja ciljnog jezika",
+       "dobar": "Izdvojiti elemente poslovnog dopisa koji ukazuju na kulturne specifičnosti zemalja ciljnog jezika uz manja odstupanja"
+      },
+      {
+       "ishod": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike",
+       "dobar": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Strukturirati kratak i jednostavan poslovni dopis na temelju predloška",
+       "dobar": "Strukturirati kratak i jednostavan poslovni dopis uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Sažeti ključne informacije iz poznatih tekstova za krajnjeg korisnika",
+       "dobar": "Sažeti ključne informacije iz teksta za krajnjeg korisnika"
+      }
+     ]
+    },
+    {
+     "id": "komunikacija-i-oglasavanje-strani-jezik-struke-siu2",
+     "naziv": "Engleski jezik struke, SIU 6: Oglašavanje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne se cjeline prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Oglašavanja proizvoda ili usluge",
+      "Uslužne djelatnosti povezane s estetikom",
+      "Obrtnici",
+      "Sajam:",
+      "Brošure %",
+      "Oglašavanje u medijima.",
+      "Vokabular proširiti jezikom određene struke prema potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A2 ZEROJ-a."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati sadržaj kratkih i jednostavnih poslovnih dopisa vezanih za struku s posebnim naglaskom na kulturne specifičnosti zemalja ciljanog jezika",
+       "dobar": "Samostalno analizirati sadržaj kratkih i jednostavnih poslovnih dopisa karakterističnih za pojedinu struku s posebnim naglaskom na kulturne specifičnosti zemalja ciljanog jezika"
+      },
+      {
+       "ishod": "Prezentirati poznatu temu uz pravilno strukturiranje ključnih informacija",
+       "dobar": "Prezentirati temu uz pravilno strukturiranje ključnih informacija"
+      },
+      {
+       "ishod": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike",
+       "dobar": "Sudjelovati u kratkoj i jednostavnoj interakciji poznate tematike uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Strukturirati kratak i jednostavni poslovni dopis",
+       "dobar": "Strukturirati kratki i jednostavni poslovni dopis uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Prepričati sadržaj kratkog i jednostavnog teksta karakterističnog za struku",
+       "dobar": "Prepričati sadržaj kratkog i teksta karakterističnog za struku"
+      }
+     ]
+    },
+    {
+     "id": "komunikacija-i-oglasavanje-strani-jezik-struke-siu3",
+     "naziv": "Njemački jezik struke, SIU 5: Komunikacija u javnim ustanovama",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Institucije i ustanove u gradu",
+      "Zdravlje i zdravstvene usluge",
+      "Osiguranje",
+      "Usluge u banci, pošti",
+      "Preporučene jezične strukture: prezent, perfekt pravilnih i učestalih nepravilnih glagola, konjunktiv II. glagola haben, sein, mogen / kondicional za izražavanje želja i pretpostavki, imperativ, vrijeme i vremenski prilozi (um, am, im), lokalni prijedlozi, jednostavne proširene i nezavisnosložene rečenice.",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Sažeti ključne informacije iz poznatih tekstova za krajnjeg korisnika",
+       "dobar": "Samostalno sažeti ključne informacije iz poznatih tekstova za krajnjeg korisnika"
+      },
+      {
+       "ishod": "Strukturirati kratki i jednostavni poslovni dopis na temelju predloška",
+       "dobar": "Strukturirati kratki i jednostavni poslovni dopis na temelju predloška uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Prepričati događaj uz upotrebu preporučenih jezičnih sredstava",
+       "dobar": "Prepričati događaj uz upotrebu preporučenih jezičnih sredstava uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Razmijeniti informacije u kratkom i jednostavnom razgovoru na temu iz struke",
+       "dobar": "Razmijeniti informacije u kratkom i jednostavnom razgovoru na temu iz struke uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Primijeniti konvencije za oblikovanje određenih tekstnih vrsta (npr. upiti, pozivi, molbe)",
+       "dobar": "Primijeniti konvencije za oblikovanje određenih tekstnih vrsta uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Izdvojiti tražene informacije u srednje dugim i jednostavnim tekstovima karakterističnim za struku",
+       "dobar": "Izdvojiti tražene informacije u srednje dugim i jednostavnim tekstovima karakterističnim za struku uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      }
+     ]
+    },
+    {
+     "id": "komunikacija-i-oglasavanje-strani-jezik-struke-siu4",
+     "naziv": "Njemački jezik struke, SIU 6: Oglašavanje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Oglašavanja proizvoda ili usluge",
+      "Uslužne djelatnosti povezane s estetikom",
+      "Obrtnici",
+      "Sajam",
+      "Brošure",
+      "Oglašavanje u medijima",
+      "Preporučene jezične strukture: prezent, perfekt, preterit modalnih glagola, konjunktiv II. glagola haben, sein, mogen / kondicional za izražavanje želja i pretpostavki, imperativ, pridjevi kao dio predikata i kao atributi nakon određenoga i neodređenoga člana, osobne i posvojne zamjenice, upitne, neodređene i pokazne zamjenice, odnosne zamjenice der/die/das u nominativu i akuzativu, jednostavne proširene i nezavisnosložene rečenice.",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Strukturirati kratki i jednostavni poslovni dopis",
+       "dobar": "Samostalno strukturirati kratki i jednostavni poslovni dopis"
+      },
+      {
+       "ishod": "Usporediti informacije o određenim proizvodima i uslugama",
+       "dobar": "Samostalno usporediti informacije o određenim proizvodima i uslugama"
+      },
+      {
+       "ishod": "Prepričati sadržaj srednje dugog i jednostavnog teksta karakterističnog za struku",
+       "dobar": "Prepričati sadržaj srednje dugog i jednostavnog teksta karakterističnog za struku uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Analizirati sadržaj srednje dugih i jednostavnih poslovnih dopisa",
+       "dobar": "Analizirati sadržaj srednje dugih i jednostavnih poslovnih dopisa uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Prezentirati poznatu temu uz pravilno strukturiranje ključnih informacija",
+       "dobar": "Prezentirati poznatu temu uz pravilno strukturiranje ključnih informacija uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta."
+      },
+      {
+       "ishod": "Razmijeniti informacije u srednje dugom i jednostavnom razgovoru",
+       "dobar": "Razmijeniti informacije u srednje dugim i razgovorima uz pogreške koje ne utječu na lako razumijevanje teksta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ikt-u-logistickom-poslovanju",
+   "naziv": "IKT u logističkom poslovanju",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "ikt-u-logistickom-poslovanju-siu1",
+     "naziv": "IKT u logističkom poslovanju",
+     "csvet": 5,
+     "teme": [
+      "IKTu prometnoj logistici",
+      "Računalni programi za evidenciju poslovnih procesa u logističkom skladištu",
+      "Računalni programi za praćenje poslovnih procesa u logističkom skladištu",
+      "Računalni programi za upravljanje poslovnim procesima u logističkom skladištu",
+      "Računalni programi za praćenje vozila u logističkom procesu",
+      "Računalni programi za upravljanje voznim parkom",
+      "Računalni programi za izradu skladišne, carinske i prijevozne dokumentacije",
+      "Računalni programi za komunikaciju sa sudionicima logističkih procesa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Koristiti se bazama podataka u logističkom poslovanju",
+       "dobar": "Demonstrirati uporabu programa za izradu baza podataka u logističkom poslovanju u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se programom za proračunske tablice u izradi tabličnih izračuna s pomoću formula i ugrađenih funkcija",
+       "dobar": "Koristiti se programom za proračunske tablice u izradi tabličnih izračuna s pomoću formula i ugrađenih funkcija u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se IKT-om za vođenje skladišnog poslovanja",
+       "dobar": "Primijeniti IKT programska rješenja za vođenje skladišnog poslovanja u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se digitalnim uređajima i računalnim aplikacijama za prikupljanje podataka i izvještavanje o radu voznog parka i posade vozila",
+       "dobar": "Primijeniti digitalne uređaje i računalne aplikacije za prikupljanje podataka i izvještavanje o radu zadanih vozila i posada vozila u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se aplikacijama za upravljanje voznim parkom",
+       "dobar": "Rabiti aplikacije za upravljanje zadanim vozilima u voznom parku u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se digitalnim alatima za organizaciju rada u logističko-poslovnim subjektima",
+       "dobar": "Upotrijebiti digitalne alate za organizaciju rada u logističko-poslovnim subjektima u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se digitalnim alatima za organizaciju prijevoza roba",
+       "dobar": "Primijeniti digitalne alate za organizaciju zadanog prijevoza robe u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se digitalnim alatima za organizaciju distribucije roba",
+       "dobar": "Koristiti se digitalnim alatima za organizaciju distribucije robe u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se IKT-om za vođenje prijevozne, skladišne i carinske dokumentacije",
+       "dobar": "Koristiti se alatima IKT-a za vođenje prijevozne, skladišne i carinske dokumentacije u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "nezadovoljavajuće",
+       "dobar": "zadovoljavajuće"
+      },
+      {
+       "ishod": "Koristiti se bazama podataka u logističkom poslovanju",
+       "dobar": "Ne može demonstrirati osnovne načine uporabe baza podataka u logističkom procesu ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Koristiti se IKT-om za vođenje skladišnog poslovanja",
+       "dobar": "Ne može demonstrirati načine uporabe IKT-a za vođenje skladišnog poslovanja ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Koristiti se digitalnim uređajima i računalnim aplikacijama za prikupljanje podataka i izvještavanje o radu voznog parka i posade vozila",
+       "dobar": "Ne može demonstrirati načine uporabe digitalnih uređaja i računalnih aplikacija za prikupljanje podataka i izvještavanje o radu voznog parka i posade vozila ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Koristiti se aplikacijama za upravljanje voznim parkom",
+       "dobar": "Ne može demonstrirati načine uporabe aplikacija za upravljanje voznim parkom ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Koristiti se digitalnim alatima za organizaciju rada = u logističkoposlovnim subjektima",
+       "dobar": "Ne može demonstrirati načine uporabe digitalnih alata za organizaciju rada u logističkoposlovnim subjektima ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Koristiti se digitalnim alatima za organizaciju prijevoza roba",
+       "dobar": "Ne može demonstrirati načine uporabe digitalnih alata za organizaciju prijevoza roba ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Koristiti se digitalnim alatima za organizaciju distribucije roba",
+       "dobar": "Ne može demonstrirati načine uporabe digitalnih alata za organizaciju distribucije roba ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Sadržaji za darovite učenike",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "logistika-u-prometu-roba",
+   "naziv": "Logistika u prometu roba",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "logistika-u-prometu-roba-siu1",
+     "naziv": "Logistika u prometu roba",
+     "csvet": 5,
+     "teme": [
+      "Općenito o logistici",
+      "Elementi logističkog sustava",
+      ". Logistički podsustavi",
+      "Logističko-transportni lanci",
+      "Logistički operator u logističkoj mreži",
+      "Virtualna logistika",
+      "Međunarodni logistički sustavi"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti temeljne pojmove logistike u prometu roba",
+       "dobar": "Objasniti temeljne pojmove, čimbenike razvoja i zadatke logistike u prometu roba"
+      },
+      {
+       "ishod": "Razlikovati vrste logističkih podsustava",
+       "dobar": "Usporediti značajke logističkih podsustava"
+      },
+      {
+       "ishod": "Protumačiti obilježja logističkih mreža i logističkotransportnih lanaca",
+       "dobar": "Povezati obilježja logističke mreže / logističko-transportnih lanaca s poslovima i zadatcima logističkog operatora"
+      },
+      {
+       "ishod": "Interpretirati način ostvarenja virtualne logistike",
+       "dobar": "Povezati koncepte virtualne logistike s klasičnim logističkim sustavima"
+      },
+      {
+       "ishod": "Razlikovati sudionike međunarodnih logističkih procesa i njihovu ulogu",
+       "dobar": "Razlikovati sudionike međunarodnih logističkih procesa u određenome modelu organizacije međunarodne logistike"
+      }
+     ]
+    },
+    {
+     "id": "logistika-u-prometu-roba-siu2",
+     "naziv": "Prodaja logističkih usluga",
+     "csvet": 3,
+     "teme": [
+      "Normativni okvir za pružanje logističke usluge",
+      "INCOTERMS pariteti",
+      ": Ralčulacija cijena roškovi pružanja logistički logističke usluge I",
+      "Financijski rezultat pružanja logističke usluge",
+      "Dokumentacija za praćenje pružanja logističke usluge",
+      "Praćenje naplate obavljene logističke usluge"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti normativni okvir prodaje logističke usluge",
+       "dobar": "ri normativni okvir u prodaji logističke usluge u zadanoj radnoj"
+      },
+      {
+       "ishod": "Primijeniti odgovarajući INCOTERMS paritet",
+       "dobar": "Primijeniti odgovarajući INCOTERMS paritet u prodaji logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Objasniti strukturu i elemente cijene logističke usluge",
+       "dobar": "Objasniti strukturu i elemente cijene logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Obraditi upit za ponudu logističke usluge",
+       "dobar": "Koristiti se informacijama iz upita za izradu ponude logističke usluge prema zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Izraditi kalkulaciju cijene logističke usluge",
+       "dobar": "Izračunati cijenu i prodajnu cijenu logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Sastaviti ponudu za pružanje logističke usluge",
+       "dobar": "Izraditi ponudu za pružanje logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Primijeniti postupke i propise pri ugovaranju provedbe logističke usluge",
+       "dobar": "Demonstrirati odgovarajuće metode pregovaranja za ugovaranje logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Primijeniti pravila i procedure pri izvještavanju komitenta o tijeku realizacije logističke usluge",
+       "dobar": "Izraditi izvješće o pojedinoj fazi logističke usluge prema zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Izvesti ispostavljanje računa i naplatu provedene logističke usluge",
+       "dobar": "Izraditi račun i pratiti naplatu na zadanom primjeru radne situacije u prodaji logističke usluge"
+      }
+     ]
+    },
+    {
+     "id": "logistika-u-prometu-roba-siu3",
+     "naziv": "Integrirani i intermodalni sustavi prijevoza robe",
+     "csvet": 4,
+     "teme": [
+      "Racionalizacija prijevoza tereta",
+      "Integrirani transportni sustavi",
+      "Paletizacija",
+      "Kontejnerizacija",
+      "Intermodalni sustavi",
+      "Bimodalni sustavi",
+      "Multimodalni sustavi",
+      "Prijevozne isprave u kombiniranom prijevozu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti prednosti okrupnjavanja teretnih jedinica tijekom prijevoza",
+       "dobar": "Razlikovati načine okrupnjavanja teretnih jedinica i njihove prednosti i nedostatke"
+      },
+      {
+       "ishod": "Izvesti proračun potrebnog broja kontejnera i paleta na određenome prijevoznom sredstvu",
+       "dobar": "Odrediti broj zadanih vrsta kontejnera/paleta koji može preuzeti na prijevoz određeno prijevozno sredstvo"
+      },
+      {
+       "ishod": "Razlikovati vrste integralnih transportnih tehnologija",
+       "dobar": "Protumačiti obilježja integralnih sustava i njihov utjecaj na racionalizaciju prijevoza robe"
+      },
+      {
+       "ishod": "Odabrati odgovarajuću intermodalnu transportnu tehnologiju za prijevoz robe",
+       "dobar": "Protumačiti obilježja intermodalnih sustava i njihov utjecaj na izbor tehnologije prijevoza robe"
+      },
+      {
+       "ishod": "Izvesti pripremu potrebnih prijevoznih isprava za prijevoz u kojem se rabi više vrsta vozila različitih grana prometa",
+       "dobar": "Izvesti pripremu prijevozne isprave za kombinirani zadani prijevoz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poduzetnistvo-u-logistici",
+   "naziv": "Poduzetništvo u logistici",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "poduzetnistvo-u-logistici-siu1",
+     "naziv": "Poduzetništvo u logistici",
+     "csvet": 4,
+     "teme": [
+      "Općenito o poduzetništvu",
+      "Pravni oblici poslovanja poduzeća",
+      "Poslovne funkcije poduzeća",
+      ". Planiranje poslovanja logističkog poduzeća",
+      "Realizacija poduzetničkog pothvata u logistici"
+     ],
+     "ishodi": [
+      {
+       "ishod": "interpretirati definicije pojmova vezanih za poduzetništvo",
+       "dobar": "Protumačiti definicije pojmova vezanih za poduzetništvo"
+      },
+      {
+       "ishod": "Objasniti elemente poduzetničke aktivnosti",
+       "dobar": "Objasniti elemente poduzetničke aktivnosti u logistici"
+      },
+      {
+       "ishod": "Protumačiti pravne oblike poslovanja poduzeća",
+       "dobar": "Protumačiti pravne oblike poslovanja poduzeća u svrhu osnivanja ogističke vježbeničke tvrtke"
+      },
+      {
+       "ishod": "Opisati poslovne funkcije poduzeća",
+       "dobar": "Razlikovati poslovne funkcije poduzeća u logistici"
+      },
+      {
+       "ishod": "Objasniti proces formuliranja ciljeva poduzeća u logistici",
+       "dobar": "Provesti proces formuliranja ciljeva poduzeća u logistici u svrhu osnivanja logističke vježbeničke tvrtke"
+      },
+      {
+       "ishod": "Prikazati organizacijsku strukturu logističkog poduzeća",
+       "dobar": "Prikazati organizacijsku strukturu logističkog poduzeća / školske vježbeničke tvrtke"
+      },
+      {
+       "ishod": "Objasniti način planiranja poslovanja logističkog noduzeća",
+       "dobar": "zraditi plan poslovanja logističkog poduzeća / školske vježbeničke tvrtke"
+      },
+      {
+       "ishod": "Navesti zadaće upravljačke funkcije u logističkom poduzeću",
+       "dobar": "Opisati zadaće upravljačke funkcije u logističkom poduzeću / školskoj vježbeničkoj tvrtki"
+      },
+      {
+       "ishod": "Prikazati slijed realizacije poduzetničkog pothvata u logistici",
+       "dobar": "Prikazati slijed realizacije poduzetničkog pothvata u logistici s pomoću osnivanja školske vježbeničke tvrtke"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "organizacija-poslovanja-u-logistici",
+   "naziv": "Organizacija poslovanja u logistici",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "organizacija-poslovanja-u-logistici-siu1",
+     "naziv": "Organizacija poslovanja u logističkim poslovnim subjektima",
+     "csvet": 4,
+     "teme": [
+      "Strateško logističko planiranje",
+      "Modeli organiziranja logističkih poslova unutar vlastita poduzeća",
+      "Modeli organiziranja logističkih poslova primjenjujući specijalizirana logistička poduzeća"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati osnovne metode strateškoga logističkog planiranja",
+       "dobar": "Opisati osnovne metode strateškoga logističkog planiranja"
+      },
+      {
+       "ishod": "Razlikovati vrste logističkih usluga",
+       "dobar": "Objasniti značajke pojedinih vrsta logističkih usluga"
+      },
+      {
+       "ishod": "Objasniti uvjete za organiziranje logističkih poslova unutar/izvan poduzeća",
+       "dobar": "Usporediti uvjete za organiziranje logističkih poslova unutar i izvan poduzeća"
+      },
+      {
+       "ishod": "Protumačiti obilježja poduzeća koja obavljaju logističke poslove unutar poduzeća",
+       "dobar": "Analizirati obilježja poduzeća koja obavljaju logističke poslove unutar vlastita poduzeća"
+      },
+      {
+       "ishod": "Protumačiti obilježja poduzeća koja se koriste uslugama specijaliziranih logističkih poduzeća",
+       "dobar": "Analizirati obilježja poduzeća koja se koriste uslugama specijaliziranih logističkih poduzeća"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "organizacija-prijevoza-robe",
+   "naziv": "Organizacija prijevoza robe",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 11,
+   "siu": [
+    {
+     "id": "organizacija-prijevoza-robe-siu1",
+     "naziv": "Organizacija i tehnika konvencionalnih prijevoza robe",
+     "csvet": 4,
+     "teme": [
+      "Temeljni pojmovi u prijevozu robe",
+      "Operativno osoblje u prijevoznom procesu",
+      "Tehnološki proces prijevoza robe",
+      ".e.9$.e..e.e Izbor prijevoznog puta",
+      "Izbor prijevoznog sredstva",
+      "Prijevozna dokumentacija i isprave u prijevozu",
+      "Plan slaganja tereta na prijevozno sredstvo"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti temeljne pojmove u prijevozu robe",
+       "dobar": "Objasniti značenje temeljnih pojmova u prijevozu robe na stvarnom primjeru"
+      },
+      {
+       "ishod": "Razlikovati operativno osoblje u prijevoznom procesu u svim granama prometa",
+       "dobar": "Povezati imenovano operativno osoblje u prijevozu tereta zadane grane prometa i njihovu ulogu u prijevoznom procesu na stvarnom primjeru"
+      },
+      {
+       "ishod": "Objasniti poslove operativnog osoblja u prijevoznom procesu u svim granama prometa",
+       "dobar": "Objasniti radne zadatke operativnog osoblja u prijevozu tereta u zadanoj grani prometa na stvarnom primjeru"
+      },
+      {
+       "ishod": "Objasniti tehnološki proces prijevoza robe u svim granama prometa",
+       "dobar": "Opisati tehnološki proces prijevoza robe u svim granama prometa uz razlikovanje faza tehnološkog procesa (pripremna faza prijevoza, faza prijevoza i faza okončanja prijevoza) i izraditi shematski prikaz"
+      },
+      {
+       "ishod": "Primijeniti načela izbora prijevoznog puta",
+       "dobar": "Primijeniti načela izbora prometne grane i prijevoznog puta za provedbu određenoga prijevoznog zadatka"
+      },
+      {
+       "ishod": "Primijeniti načela izbora prijevoznog sredstva",
+       "dobar": "Primijeniti načela izbora prometne grane i prijevoznog sredstva za provedbu određenoga prijevoznog zadatka"
+      },
+      {
+       "ishod": "Pripremiti prijevozne i popratne isprave",
+       "dobar": "Pripremiti potrebnu dokumentaciju i isprave za određeni prijevozni zadatak"
+      },
+      {
+       "ishod": "Izvesti obradu prijevoznih isprava",
+       "dobar": "Izvesti obradu prijevoznih isprava za obavljeni prijevozni zadatak"
+      },
+      {
+       "ishod": "Primijeniti načela slaganja tereta na prijevozno sredstvo",
+       "dobar": "Izraditi plan slaganja tereta na vozilo za određeni prijevozni zadatak"
+      }
+     ]
+    },
+    {
+     "id": "organizacija-prijevoza-robe-siu2",
+     "naziv": "Prijevozna dokumentacija",
+     "csvet": 3,
+     "teme": [
+      "Vrste i sadržaj prijevozne dokumentacije",
+      "Vođenje i popunjavanje prijevozne dokumentacije",
+      "Dokumentacija definirana konvencijama u prijevozu robe e. Dokumentacija za posebne vrste robe"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste prijevozne dokumentacije u svim granama prometa",
+       "dobar": "Istražiti vrste prijevozne dokumentacije u svim granama prometa za stvarnu radnu situaciju"
+      },
+      {
+       "ishod": "Protumačiti sadržaj i važnost prijevozne dokumentacije",
+       "dobar": "Objasniti sadržaj i važnost prijevozne dokumentacije u pojedinim granama prometa na stvarnom primjeru"
+      },
+      {
+       "ishod": "Opisati procedure vođenja i kolanja prijevozne dokumentacije",
+       "dobar": "Objasniti procedure vođenja i kolanja prijevozne dokumentacije na stvarnom primjeru"
+      },
+      {
+       "ishod": "Primijeniti pravila popunjavanja obrazaca prijevozne dokumentacije",
+       "dobar": "Primijeniti pravila popunjavanja obrazaca prijevozne dokumentacije za zadani prijevozni zadatak"
+      },
+      {
+       "ishod": "Objasniti svrhu i sadržaj dodatnih dokumenata definiranih konvencijama o prijevozu robe",
+       "dobar": "Objasniti svrhu i sadržaj dodatnih dokumenata definiranih određenom konvencijom o prijevozu robe na stvarnom primjeru"
+      },
+      {
+       "ishod": "Razlikovati dokumentaciju u prijevozu posebnih vrsta robe",
+       "dobar": "Objasniti svrhu i sadržaj dokumentacije u prijevozu zadane posebne vrste robe na stvarnom primjeru"
+      }
+     ]
+    },
+    {
+     "id": "organizacija-prijevoza-robe-siu3",
+     "naziv": "Organizacija i tehnika prijevoza posebnih vrsta robe",
+     "csvet": 4,
+     "teme": [
+      "Prijevoz živih životinja",
+      "Prijevoz opasnih tvari",
+      "Prijevoz specijalnog tereta e. Prijevoz lako pokvarljive robe"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti vrste robe koje se primaju na prijevoz pod posebnim uvjetima",
+       "dobar": "Grupirati vrste roba koje se primaju na prijevoz pod posebnim uvjetima uz obrazloženje razloga za dodatne uvjete i postupke u prijevozu"
+      },
+      {
+       "ishod": "Objasniti uvjete i način prijevoza živih životinja",
+       "dobar": "Povezati uvjete pod kojima se prevoze žive životinje s organizacijom i tehnikom prijevoza"
+      },
+      {
+       "ishod": "Objasniti uvjete i način prijevoza opasnih tvari",
+       "dobar": "Povezati uvjete pod kojima se prevoze opasne tvari s organizacijom i tehnikom prijevoza"
+      },
+      {
+       "ishod": "Objasniti uvjete i način prijevoza specijalnog tereta",
+       "dobar": "Povezati uvjete pod kojima se prevozi specijalni teret s organizacijom i tehnikom prijevoza"
+      },
+      {
+       "ishod": "Objasniti uvjete i način prijevoza lako pokvarljivih roba",
+       "dobar": "Povezati uvjete pod kojima se prevoze lako pokvarljive robe s organizacijom i tehnikom prijevoza"
+      },
+      {
+       "ishod": "Protumačiti značenje listica i oznaka koje se rabe pri prijevozu posebnih vrsta robe",
+       "dobar": "Protumačiti značenje listica i oznaka koje se rabe pri prijevozu posebnih vrsta robe u određenoj radnoj situaciji"
+      },
+      {
+       "ishod": "Primijeniti načela izbora prijevoznog puta u prijevozu posebnih vrsta robe",
+       "dobar": "Primijeniti načela izbora prijevoznog puta u prijevozu zadane posebne vrste robe"
+      },
+      {
+       "ishod": "Izvesti pripremu prijevoznih i popratnih isprava za prijevoz posebnih vrsta robe",
+       "dobar": "Pripremiti dodatnu prijevoznu dokumentaciju koja prati prijevoz određene vrste robe s posebnim uvjetima prevoženja u radnoj situaciji"
+      },
+      {
+       "ishod": "Izvesti obradu prijevoznih isprava za prijevoz posebnih vrsta robe",
+       "dobar": "Izvesti obradu dodatne prijevozne dokumentacije nakon prijevoza određene vrste robe pod posebnim uvjetima"
+      },
+      {
+       "ishod": "Primijeniti načela slaganja posebnih vrsta robe na prijevozno sredstvo",
+       "dobar": "Izraditi plan slaganja zadane posebne vrste robe na prijevozno sredstvo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marketing-logistickih-usluga",
+   "naziv": "Marketing logističkih usluga",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "marketing-logistickih-usluga-siu1",
+     "naziv": "Praćenje tržišta logističkih usluga",
+     "csvet": 2,
+     "teme": [
+      "Tržištei njegove funkcije",
+      "Specifičnosti tržišta logističkih usluga",
+      "Ponuda, potražnja i cijene logističkih usluga",
+      "Platforme za praćenje virtualnog tržišta logističke usluge"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Protumačiti pojmove vezane za tržište logističkih usluga",
+       "dobar": "Objasniti značenje pojmova vezanih za tržište"
+      },
+      {
+       "ishod": "Objasniti funkcije tržišta logističkih usluga",
+       "dobar": "Objasniti funkcije tržišta na odabranim primjerima"
+      },
+      {
+       "ishod": "Objasniti čimbenike koji utječu na tržište logističke usluge",
+       "dobar": "Ilustrirati djelovanje čimbenika koji utječu na tržište logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Objasniti utjecaj ponude i potražnje na cijenu logističke usluge",
+       "dobar": "Objasniti utjecaj ponude i potražnje na cijenu logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Prikazati krivulje ponude i potražnje logističke usluge",
+       "dobar": "Nacrtati krivulje ponude i potražnje logističke usluge"
+      },
+      {
+       "ishod": "Odrediti ravnotežnu cijenu logističke usluge",
+       "dobar": "Pokazati način određivanja ravnotežne cijene logističke usluge"
+      },
+      {
+       "ishod": "Koristiti se platformama za praćenje virtualnog tržišta logističke usluge",
+       "dobar": "Demonstrirati uporabu platforme za praćenje virtualnog tržišta logističke usluge na zadanom primjeru radne situacije"
+      },
+      {
+       "ishod": "Pratiti prometne tokove tereta",
+       "dobar": "Pratiti prometne tokove tereta na zadanom primjeru radne situacije"
+      }
+     ]
+    },
+    {
+     "id": "marketing-logistickih-usluga-siu2",
+     "naziv": "Promocija logističkih usluga",
+     "csvet": 2,
+     "teme": [
+      "Pojam, važnost i uloga promocije u modernom poslovanju i pružanju logističkih usluga",
+      "Promotivne strategije i tipovi promocije",
+      "Plan promotivnih aktivnosti temeljen na principima društvene odgovornosti",
+      "Digitalni alati i platforme za promociju logističkih usluga"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti važnost i ciljeve promocije logističkih usluga",
+       "dobar": "Objasniti važnost i cilj promocije zadane logističke usluge"
+      },
+      {
+       "ishod": "Opisati ciljno tržište logističkih usluga",
+       "dobar": "Opisati svojstva ciljnog tržišta logističkih usluga u zadanoj radnoj situaciji"
+      },
+      {
+       "ishod": "Razlikovati promotivne strategije i tipove promocija",
+       "dobar": "Odabrati odgovarajuću promotivnu strategiju i tip promocije na zadanom primjeru ti radne situacije; 3"
+      },
+      {
+       "ishod": "Izraditi plan promotivnih aktivnosti logističkog poduzeća uvažavajući društvenu odgovornost",
+       "dobar": "Izraditi plan promotivnih aktivnosti logističkog poduzeća na zadanom primjeru radne situacije uvažavajući društvenu odgovornost"
+      },
+      {
+       "ishod": "Koristiti se digitalnim alatima i platformama za promociju logističkih usluga",
+       "dobar": "Koristiti se digitalnim alatima i platformama za promociju zadane logističke usluge u radnoj situaciji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posredovanje-pri-carinskim-postupcima",
+   "naziv": "Posredovanje pri carinskim postupcima",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "posredovanje-pri-carinskim-postupcima-siu1",
+     "naziv": "Posredovanje pri carinskim postupcima u prijevozu robe",
+     "csvet": 5,
+     "teme": [
+      "Carinski postupci",
+      "Carinska tarifa",
+      "Carinski dug",
+      "Carinska vrijednost robe"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti osnovne i posebne carinske postupke",
+       "dobar": "Razlikovati značajke osnovnih i posebnih carinskih postupaka"
+      },
+      {
+       "ishod": "Izabrati odgovarajuću šifru robe u tarifnoj knjizi za zadanu robu",
+       "dobar": "Izabrati odgovarajuću šifru robe u tarifnoj knjizi za zadanu robu u radnoj situaciji"
+      },
+      {
+       "ishod": "Nabrojiti robe koje podliježe obračunu trošarine i posebnog poreza",
+       "dobar": "Izdvojiti robe koje podliježu obračunu trošarine i posebnog poreza u radnoj situaciji"
+      },
+      {
+       "ishod": "Koristiti se računalnom aplikacijom za izračun iznosa carinskog duga za zadanu robu",
+       "dobar": "Koristiti se računalnom aplikacijom za izračun iznosa carinskog duga za zadanu robu u radnoj situaciji"
+      },
+      {
+       "ishod": "Razlikovati tarifne i netarifne mjere trgovinske politike",
+       "dobar": "Analizirati tarifne i netarifne mjere trgovinske politike"
+      },
+      {
+       "ishod": "Predvidjeti odgovarajuću vrstu posebnog nadzora za zadanu robu",
+       "dobar": "Odrediti odgovarajuću vrstu posebnog nadzora za zadanu robu u radnoj situaciji"
+      },
+      {
+       "ishod": "Izračunati carinsku vrijednost robe",
+       "dobar": "Izračunati carinsku vrijednost robe u radnoj situaciji"
+      }
+     ]
+    },
+    {
+     "id": "posredovanje-pri-carinskim-postupcima-siu2",
+     "naziv": "Carinska dokumentacija",
+     "csvet": 3,
+     "teme": [
+      "Jedinstvena carinska deklaracija",
+      "Carinska deklaracija za provozni postupak",
+      "Carinska deklaracija za uvozni postupak",
+      "Carinska deklaracija za izvozni postupak",
+      "Prateća dokumentacija potrebna za provođenje carinskih postupaka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti polja jedinstvene carinske deklaracije (obrasca JCD)",
+       "dobar": "Protumačiti sadržaj polja jedinstvene carinske deklaracije (obrasca JCD)"
+      },
+      {
+       "ishod": "Primijeniti pravila popunjavanja carinske deklaracije za provozni postupak",
+       "dobar": "Primijeniti pravila popunjavanja carinske deklaracije za provozni postupak u radnoj situaciji"
+      },
+      {
+       "ishod": "Primijeniti pravila popunjavanja carinske deklaracije za uvozni postupak",
+       "dobar": "Primijeniti pravila popunjavanja carinske deklaracije za uvozni postupak u radnoj situaciji"
+      },
+      {
+       "ishod": "Primijeniti pravila popunjavanja carinske deklaracije za izvozni postupak",
+       "dobar": "Primijeniti pravila popunjavanja carinske deklaracije za izvozni postupak u radnoj situaciji"
+      },
+      {
+       "ishod": "Razlikovati prateću dokumentaciju potrebnu za provođenje carinskih postupaka",
+       "dobar": "Usporediti prateću dokumentaciju potrebnu za provođenje određenih carinskih postupaka"
+      },
+      {
+       "ishod": "Opisati procedure kolanja dokumentacije tijekom carinskih postupaka nezadovoljavajuće",
+       "dobar": "Prikazati procedure kolanja dokumentacije tijekom carinskih postupaka zadovoljavajuće"
+      },
+      {
+       "ishod": "Ispuniti polja jedinstvene carinske deklaracije (obrasca JCD)",
+       "dobar": "Ne može ispuniti polja jedinstvene carinske deklaracije ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Primijeniti pravila popunjavanja carinske deklaracije za provozni postupak prema zadanim podatcima",
+       "dobar": "Ne može primijeniti pravila popunjavanja carinske deklaracije za provozni postupak prema zadanim podatcima ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Primijeniti pravila popunjavanja carinske deklaracije za uvozni postupak prema zadanim podatcima",
+       "dobar": "Ne može primijeniti pravila popunjavanja carinske deklaracije za uvozni postupak prema zadanim podatcima ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Primijeniti pravila popunjavanja carinske deklaracije za izvozni postupak prema zadanim podatcima",
+       "dobar": "Ne može primijeniti pravila popunjavanja carinske deklaracije za izvozni postupak prema zadanim podatcima ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Usporediti prateću dokumentaciju potrebnu za provođenje određenih carinskih postupaka",
+       "dobar": "Ne može usporediti prateću dokumentaciju potrebnu za provođenje određenih carinskih postupaka ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Prikazati procedure kolanja dokumentacije tijekom carinskih postupaka",
+       "dobar": "Ne može prikazati procedure kolanja dokumentacije tijekom carinskih postupaka ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Sadržaji za darovite učenike",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aktivnosti-u-poslovnom-okruzenju-strani-jezik-struke",
+   "naziv": "Aktivnosti u poslovnom okruženju (strani jezik struke)",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "aktivnosti-u-poslovnom-okruzenju-strani-jezik-struke-siu1",
+     "naziv": "Engleski jezik struke, SIU 7: Organizacija događanja i službeni dopisi",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline prilagođavaju se pojedinoj struci te se biraju od ponuđenih:",
+      "Koncerti",
+      "Izložbe",
+      "Manifestacije",
+      "Proslave",
+      "Worldskills.",
+      "Vokabular proširiti jezikom određene struke prema potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A2 ZEROJ-a."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati komunikacijske procese i vještine",
+       "dobar": "Samostalno analizirati komunikacijske procese i vještine te objasniti većinu osnovnih pojmova vezanih uz interpersonalnu komunikaciju"
+      },
+      {
+       "ishod": "Primijeniti znanja i vještine poslovnog komuniciranja u različitim unaprijed određenim poslovnim situacijama",
+       "dobar": "Samostalno primijeniti znanja i vještine poslovnog komuniciranja u različitim unaprijed određenim poslovnim situacijama uz manja odstupanja od zadane forme"
+      },
+      {
+       "ishod": "Primijeniti strategije vezane uz primjerenu verbalnu i neverbalnu komunikaciju te razvoj interpersonalnih = odnosa u poslovnim situacijama",
+       "dobar": "Samostalno primijeniti većinu strategija vezanih uz primjerenu verbalnu i neverbalnu komunikaciju te razvoj interpersonalnih odnosa u poslovnim situacijama"
+      },
+      {
+       "ishod": "Koristiti suvremene tehnologije i uređaje za prikupljanje informacija iz različitih izvora za potrebe poslovne komunikacije",
+       "dobar": "Samostalno koristiti suvremene tehnologije i uređaje za prikupljanje informacija iz različitih izvora za potrebe poslovne komunikacije"
+      },
+      {
+       "ishod": "Oblikovati prezentaciju na zadanu temu iz struke",
+       "dobar": "Oblikovati prezentaciju na temu iz struke"
+      }
+     ]
+    },
+    {
+     "id": "aktivnosti-u-poslovnom-okruzenju-strani-jezik-struke-siu2",
+     "naziv": "Engleski jezik struke, SIU 8: Volontiranje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline prilagođavaju se pojedinoj struci te se biraju od ponuđenih:",
+      "Azil",
+      "Klima/ Okoliš",
+      "Prirodni resursi;",
+      "Vrijeme. 3",
+      "Vokabular proširiti jezikom određene struke prema potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini A2 ZEROJ-a."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prilagoditi zadani komunikacijski obrazac u uporabi u različitim, unaprijed određenim poslovnim kontekstima",
+       "dobar": "Samostalno prilagoditi većinu zadanih komunikacijskih obrazaca u različitim, unaprijed određenim poslovnim kontekstima"
+      },
+      {
+       "ishod": "Sudjelovati u jednostavnoj interakciji u različitim, unaprijed određenim poslovnim kontekstima",
+       "dobar": "Sudjelovati u jednostavnoj interakciji u različitim, unaprijed određenim poslovnim kontekstima uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Primijeniti primjerene komunikacijske obrasce u različitim međukulturnim susretima",
+       "dobar": "Samostalno primijeniti primjerene komunikacijske obrasce u različitim međukulturnim susretima uz manja odstupanja od zadane forme"
+      },
+      {
+       "ishod": "Izdvojiti elemente kulture zemalja ciljnog jezika koji utječu na poslovnu komunikaciju",
+       "dobar": "Samostalno izdvojiti elemente kulture zemalja ciljnog jezika koji utječu na poslovnu komunikaciju"
+      },
+      {
+       "ishod": "Strukturirati tekstove srednje dužine i poznate tematike koristeći se preporučenim jezičnim strukturama",
+       "dobar": "Strukturirati tekstove srednje dužine i poznate tematike koristeći se preporučenim jezičnim strukturama uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta"
+      }
+     ]
+    },
+    {
+     "id": "aktivnosti-u-poslovnom-okruzenju-strani-jezik-struke-siu3",
+     "naziv": "Njemački jezik struke, SIU 7: Organizacija događanja i službeni dopisi",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Koncerti",
+      "Izložbe",
+      "Manifestacije",
+      "Proslave",
+      "Worldskills"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izdvojiti važne informacije iz medijskih sadržaja",
+       "dobar": "Samostalno izdvojiti važne informacije iz medijskih sadržaja"
+      },
+      {
+       "ishod": "Strukturirati službeni dopis uz upotrebu jednostavnih veznika",
+       "dobar": "Samostalno strukturirati službeni dopis uz upotrebu jednostavnih veznika"
+      },
+      {
+       "ishod": "Opisati tijek određenog događanja (npr. sajmovi, dani = otvorenih vrata)",
+       "dobar": "Opisati tijek određenog događanja uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Oblikovati prezentaciju na zadanu temu iz struke",
+       "dobar": "Oblikovati prezentaciju na zadanu temu iz struke uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Primijeniti znanja i vještine poslovnog komuniciranja u različitim unaprijed određenim poslovnim situacijama",
+       "dobar": "Primijeniti znanja i vještine poslovnog komuniciranja u različitim unaprijed određenim poslovnim situacijama uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Primijeniti intonaciju koja odgovara komunikacijskom kontekstu",
+       "dobar": "Primijeniti intonaciju koja odgovara komunikacijskom kontekstu uz pogreške koje ne utječu na lako razumijevanje teksta"
+      }
+     ]
+    },
+    {
+     "id": "aktivnosti-u-poslovnom-okruzenju-strani-jezik-struke-siu4",
+     "naziv": "Njemački jezik struke, SIU 8: Volontiranje",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Klima / Okoliš",
+      "Vrijeme",
+      "Prirodni resursi",
+      "Životinje",
+      "Azi",
+      "Preporučene jezične strukture: prezent, perfekt, preterit pomoćnih i modalnih glagola, povratni glagoli, konjunktiv II glagola haben, sein, mčgen / kondicional za izražavanje želja i pretpostavki, zamjenica es, prijedlozi s dativom, deklinacija pridjeva nakon određenog i neodređenog člana, zavisnosložene rečenice",
+      "(dass, weil, wenn, als), vremenske rečenice, odnosne zamjenice der/die/das u nominativu i akuzativu",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Oblikovati tekstove srednje dužine i poznate tematike koristeći se preporučenim jezičnim strukturama",
+       "dobar": "Oblikovati tekstove srednje dužine i poznate tematike koristeći se preporučenim jezičnim strukturama uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Iznijeti kratke i uvježbane prezentacije na poznatu temu",
+       "dobar": "Iznijeti kratke i uvježbane prezentacije na poznatu temu uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Izvoditi zaključke iz srednje dugih i jednostavnih tekstova",
+       "dobar": "Samostalno izvoditi zaključke iz srednje dugih i jednostavnih tekstova"
+      },
+      {
+       "ishod": "Iznijeti osobno mišljenje ili stav o poznatoj temi",
+       "dobar": "Iznijeti osobno mišljenje ili stav o poznatoj temi uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Razmijeniti informacije u srednje dugim i jednostavnim razgovorima i raspravama",
+       "dobar": "Razmijeniti informacije u srednje dugim i jednostavnim razgovorima i raspravama uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Primijeniti primjerene komunikacijske obrasce u različitim međukulturnim susretima",
+       "dobar": "Primijeniti primjerene komunikacijske obrasce u različitim međukulturnim susretima uz pogreške koje ne utječu na lako razumijevanje teksta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poslovna-komunikacija-na-stranom-jeziku",
+   "naziv": "Poslovna komunikacija na stranom jeziku",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "poslovna-komunikacija-na-stranom-jeziku-siu1",
+     "naziv": "Engleski jezik struke, SIU 16: Poslovni odnosi u neposrednom okruženju",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline prilagođavaju se pojedinoj struci te se biraju od ponuđenih:",
+      "Različite kulture i načini života",
+      "Građansko društvo",
+      "Prosvjedi",
+      "Rješavanje sukoba.",
+      "Vokabular proširiti jezikom određene struke prema potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini B2 ZEROJ-a."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati duži izvoran ili prilagođen tekst o temama iz struke pri slušanju i čitanju",
+       "dobar": "Samostalno analizirati duži izvoran ili prilagođen tekst o većini tema iz struke pri slušanju i čitanju"
+      },
+      {
+       "ishod": "Govoriti dug tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji",
+       "dobar": "Govoriti dug tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Sudjelovati u dužemu neplaniranom i dugome planiranom razgovoru o temama iz struke",
+       "dobar": "Sudjelovati u dužemu neplaniranom i dugome planiranom razgovoru o temama iz struke uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Pisati dug strukturiran tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji",
+       "dobar": "Pisati dug strukturiran tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Posredovati složene koncepte i složene stručne tekstove te posredovati u neformalnim komunikacijskim situacijama u poslovnom okruženju =",
+       "dobar": "Posredovati složene koncepte i složene stručne tekstove te posredovati u neformalnim komunikacijskim situacijama u poslovnom okruženju uz pogreške koje ne utječu na lako razumijevanje teksta"
+      }
+     ]
+    },
+    {
+     "id": "poslovna-komunikacija-na-stranom-jeziku-siu2",
+     "naziv": "Engleski jezik struke, SIU 18: Aktivnosti u poslovanju",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Službeni dopisi",
+      "Promidžbeni materijali",
+      "+ Statistika",
+      "Vokabular proširiti jezikom određene struke po potrebi.",
+      "Teme/vrste tekstova povezane s učenikovom strukom, jezično prilagođene razini B2 ZEROJ-a."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati duži izvorni ili prilagođeni tekst o temama iz struke pri slušanju i čitanju.",
+       "dobar": "Samostalno analizirati duži izvorni ili prilagođeni tekst o većini tema iz struke pri slušanju i čitanju."
+      },
+      {
+       "ishod": "Govoriti dugi tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji.",
+       "dobar": "Govoriti dugi tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Sudjelovati u dužemu neplaniranom i dugome planiranom razgovoru o temama iz struke.",
+       "dobar": "Sudjelovati u dužemu neplaniranom i dugome planiranom razgovoru o temama iz struke uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Pisati dug strukturirani tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji.",
+       "dobar": "Pisati dug strukturirani tekst o temama iz struke koristeći se složenim jezičnim strukturama i stilom primjerenim komunikacijskoj situaciji uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Posredovati složene koncepte i složene stručne tekstove te posredovati u neformalnim komunikacijskim situacijama u poslovnom okruženju.",
+       "dobar": "Posredovati složene koncepte i složene stručne tekstove te posredovati u neformalnim komunikacijskim situacijama u poslovnom okruženju uz pogreške koje ne utječu na lako razumijevanje teksta."
+      },
+      {
+       "ishod": "Sažeti informacije iz različitih vrsta izvora u dužim prezentacijama uz primjenu pravila za citiranje izvora",
+       "dobar": "Sažeti informacije iz različitih vrsta izvora u dužim prezentacijama uz primjenu pravila za citiranje izvora uz manja odstupanja od zadane forme i pogreške koje ne utječu na lako razumijevanje teksta"
+      }
+     ]
+    },
+    {
+     "id": "poslovna-komunikacija-na-stranom-jeziku-siu3",
+     "naziv": "Njemački i a... jezik struke, SIU 16: Odnosi J u neposrednom okruženju",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline prilagođavaju se pojedinoj struci te se biraju od ponuđenih:",
+      "Odnosi u poslovnom i privatnom okruženju",
+      "Suradnja i teškoće u poslovnoj i privatnoj svakodnevici",
+      "Rješavanje pritužbi na događaj ili uslugu/proizvod",
+      "Rješavanje konflikta",
+      "Pravila i zakoni.",
+      "Preporučene jezične strukture: ponavljanje glagolskih vremena, zavisnosložene rečenice (odnosne rečenice, rečenice s dvodijelnim veznikom...).",
+      "Vokabular proširiti jezikom određene struke prema potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Globalno, selektivno i detaljno razumjeti srednje duge i srednje složene autentične i prilagođene tekstove o = temama iz područja struke",
+       "dobar": "Bez dodatne pripreme, globalno, selektivno i detaljno razumjeti srednje duge i srednje složene autentične i prilagođene tekstove o temama iz područja struke"
+      },
+      {
+       "ishod": "Usporediti zadane sadržaje i iznijeti mišljenje ili stav o njima u pisanom i usmenom obliku",
+       "dobar": "Usporediti zadane sadržaje i iznijeti mišljenje ili stav o njima u pisanom i usmenom obliku uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Sporazumijevati se u spontanim svakodnevnim privatnim i poslovnim komunikacijskim situacijama",
+       "dobar": "Sporazumijevati se u spontanim svakodnevnim privatnim i poslovnim komunikacijskim situacijama uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Razmijeniti informacije u srednje dugim i jednostavnim razgovorima karakterističnim za struku",
+       "dobar": "Razmijeniti informacije u srednje dugim i jednostavnim razgovorima karakterističnim za struku uz pogreške koje ne utječu na razumijevanje teksta"
+      },
+      {
+       "ishod": "Ispravno izgovarati riječi i intonirati rečenice",
+       "dobar": "Ispravno izgovarati riječi i intonirati rečenice uz pogreške koje ne utječu na lako razumijevanje i: teksta"
+      },
+      {
+       "ishod": "Primijeniti konvencije za oblikovanje kraćih i dužih tekstnih vrsta karakterističnih za komunikaciju u poslovnom i privatnom okruženju",
+       "dobar": "Primijeniti konvencije za oblikovanje kraćih i dužih tekstnih vrsta karakterističnih za komunikaciju u poslovnom i privatnom okruženju uz manja odstupanja od zadane forme i pogreške koje ne utječu na razumijevanje teksta"
+      }
+     ]
+    },
+    {
+     "id": "poslovna-komunikacija-na-stranom-jeziku-siu4",
+     "naziv": "Njemački I a... jezik struke, SIU 18: Aktivnosti v I u poslovanju, I",
+     "csvet": 2,
+     "teme": [
+      "Nastavne cjeline se prilagođavaju pojedinoj struci te se biraju od ponuđenih:",
+      "Grafički prikazi i statistički podatci o poslovanju unutar struke",
+      "Izvješće o provedenim aktivnostima ili poslovanju",
+      "Odnos muškaraca i žena te osoba s invaliditetom unutar struke",
+      "Razlike u poslovanju unutar struke u Hrvatskoj i zemljama njemačkog govornog područja",
+      "Preporučene jezične strukture: ponavljanje glagolskih vremena, zavisnosložene rečenice (odnosne rečenice, rečenice s dvodijelnim veznikom,...)",
+      "Vokabular proširiti jezikom određene struke po potrebi."
+     ],
+     "ishodi": [
+      {
+       "ishod": "Globalno, selektivno i detaljno razumjeti srednje duge i srednje složene autentične i prilagođene tekstove o = temama iz područja struke",
+       "dobar": "Bez dodatne pripreme, globalno, selektivno i detaljno razumjeti srednje duge i srednje složene autentične i prilagođene tekstove o temama iz područja struke"
+      },
+      {
+       "ishod": "Sudjelovati u srednje dugim i srednje složenim razgovorima o temama iz područja struke",
+       "dobar": "Sudjelovati u srednje dugim i srednje složenim razgovorima o temama iz područja struke uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Usporediti sadržaje iz raznih medija na temu iz područja struke",
+       "dobar": "Usporediti sadržaje iz raznih medija na temu iz područja struke uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Izvijestiti o provedenoj analizi informacija o poslovanju na jasan i strukturiran način",
+       "dobar": "Izvijestiti o provedenoj analizi informacija o poslovanju na jasan i strukturiran način uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Izraziti osobno kritičko mišljenje o poznatoj temi",
+       "dobar": "Izraziti osobno kritičko mišljenje o poznatoj temi uz pogreške koje ne utječu na lako razumijevanje teksta"
+      },
+      {
+       "ishod": "Upotrijebiti preporučena jezična sredstava za proizvodnju novih, neuvježbanih iskaza",
+       "dobar": "Upotrijebiti preporučena jezična sredstava za proizvodnju novih, neuvježbanih iskaza uz pogreške koje ne utječu na razumijevanje teksta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ergonomija-u-prometu-i-logistici",
+   "naziv": "Ergonomija u prometu i logistici",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "ergonomija-u-prometu-i-logistici-siu1",
+     "naziv": "Ergonomija u prometu i logistici",
+     "csvet": 4,
+     "teme": [
+      "Pojam ergonomije u prometu i logistici",
+      "Radne pozicije tijekom obavljanja radnih zadataka u prometu i logistici",
+      "Antropološke mjere čovjeka",
+      "Utjecaj buke na radnu okolinu",
+      "Pravila ergonomije u radnom okruženju prometa i logistike"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izložiti pojam ergonomije u prometu i logistici",
+       "dobar": "Protumačiti pojam i važnost ergonomije u prometu i logistici"
+      },
+      {
+       "ishod": "Nacrtati odgovarajuće radne pozicije tijekom obavljanja radnih zadataka u prometu i logistici",
+       "dobar": "Nacrtati česte radne pozicije tijekom obavljanja radnih zadataka u logističkom skladištu"
+      },
+      {
+       "ishod": "Opisati antropološke mjere čovjeka",
+       "dobar": "Povezati antropološke mjere čovjeka i ergonomska pravila u dizajniranju radnog mjesta"
+      },
+      {
+       "ishod": "Protumačiti utjecaj buke na radnu okolinu",
+       "dobar": "Protumačiti utjecaj buke na radnu okolinu u logističkom skladištu"
+      },
+      {
+       "ishod": "Prilagoditi radno okruženje u prometu i logistici pravilima ergonomije",
+       "dobar": "Primijeniti pravila ergonomije na prilagodbu radnog okruženja na radnome mjestu"
+      },
+      {
+       "ishod": "Odabrati odgovarajuću ergonomsku poziciju tijekom izvođenja radnih zadataka u prometu i logistici",
+       "dobar": "Demonstrirati odgovarajuću ergonomsku poziciju tijekom izvođenja radnih zadataka u logističkom skladištu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "optimizacija-logistickih-procesa",
+   "naziv": "Optimizacija logističkih procesa",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "optimizacija-logistickih-procesa-siu1",
+     "naziv": "Optimizacija logističkih procesa",
+     "csvet": 4,
+     "teme": [
+      "_ Planiranje logističkih procesa",
+      "Metode i faze provedbe logističkog procesa",
+      "Elementi logističkog procesa",
+      "Nositelji logističkog procesa",
+      "Uloga kontrolinga u logističkom procesu",
+      "Postupak provedbe kontrolinga u logističkom procesu",
+      "Optimizacija logističkih procesa",
+      "Učinkovitost i prednosti optimizacije logističkih procesa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati razine planiranja logističkih procesa",
+       "dobar": "Identificirati razine planiranja logističkih procesa na zadanom primjeru logističkoga poslovnog subjekta"
+      },
+      {
+       "ishod": "Protumačiti metode planiranja logističkih procesa",
+       "dobar": "Razlikovati metode pri planiranju logističkih procesa"
+      },
+      {
+       "ishod": "Objasniti faze planiranja logističkih procesa",
+       "dobar": "Objasniti aktivnosti u pojedinim fazama planiranja logističkih procesa"
+      },
+      {
+       "ishod": "Protumačiti elemente logističkih 8 Pp procesa",
+       "dobar": "Prezentirati pojedine elemente logističkih procesa"
+      },
+      {
+       "ishod": "Objasniti uloge nositelja logističkih procesa",
+       "dobar": "Objasniti uloge nositelja logističkih procesa na zadanom primjeru logističkoga poslovnog subjekta"
+      },
+      {
+       "ishod": "Objasniti funkcije logističkog kontrolinga",
+       "dobar": "Objasniti funkciju logističkog kontrolinga pri optimizaciji logističkih procesa"
+      },
+      {
+       "ishod": "Izraditi prijedlog optimizacije jednostavnijega logističkog procesa",
+       "dobar": "Izraditi prijedlog optimizacije jednostavnijega logističkog procesa"
+      },
+      {
+       "ishod": "nezadovoljavajuće",
+       "dobar": "zadovoljavajuće"
+      },
+      {
+       "ishod": "Identificirati razine planiranja logističkih procesa =",
+       "dobar": "Ne može identificirati razine planiranja logističkih procesa ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Protumačiti metode planiranja logističkih procesa",
+       "dobar": "Ne može protumačiti metode planiranja logističkih procesa ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Objasniti faze planiranja logističkih procesa",
+       "dobar": "Ne može objasniti faze planiranja logističkih procesa ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Protumačiti elemente logističkih procesa",
+       "dobar": "Ne može protumačiti elemente logističkih procesa ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Objasniti funkcije logističkog kontrolinga",
+       "dobar": "Ne može objasniti funkcije logističkog kontrolinga ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Izraditi prijedlog optimizacije jednostavnijega logističkog procesa",
+       "dobar": "Ne može izraditi prijedlog optimizacije jednostavnijega logističkog procesa ni uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Sadržaji za darovite učenike",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

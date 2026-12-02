@@ -1,0 +1,3554 @@
+{
+ "id": "tehnicar-za-elektricne-strojeve-i-elektroenergetiku",
+ "naziv": "Tehničar za električne strojeve i elektroenergetiku / tehničarka za električne strojeve i elektroenergetiku",
+ "sifra_kvalifikacije": "041105",
+ "sektor": "Elektrotehnika i računarstvo",
+ "izvor": "Strukovni kurikul za stjecanje kvalifikacije, NN 54/2025",
+ "napomena": "Podaci izvučeni OCR-om iz Narodnih novina; ishod = ishod učenja, dobar = ishod na razini usvojenosti »dobar«.",
+ "moduli": [
+  {
+   "id": "osnove-mehanike-materijalne-tocke",
+   "naziv": "Osnove mehanike materijalne točke",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu1",
+     "naziv": "Uvod u kinematiku",
+     "csvet": 1,
+     "teme": [
+      "Jednoliko gibanje po pravcu",
+      "Pravocrtna gibanja sa stalnom akceleracijom",
+      "Složena gibanja",
+      "Jednoliko gibanje po kružnici"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički",
+       "dobar": "Analizirati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički"
+      },
+      {
+       "ishod": "Grafički prikazati nejednoliko pravocrtno gibanje",
+       "dobar": "Grafički analizirati nejednoliko pravocrtno gibanje"
+      },
+      {
+       "ishod": "Povezati slobodni pad s jednoliko ubrzanim gibanjem",
+       "dobar": "Primijeniti jednoliko ubrzano gibanje na slobodni pad"
+      },
+      {
+       "ishod": "Objasniti gibanje složeno od dva jednolika gibanja",
+       "dobar": "Analizirati gibanje složeno od dva jednolika gibanja"
+      },
+      {
+       "ishod": "Opisati vertikalni i horizontalni hitac",
+       "dobar": "Primijeniti vertikalni i horizontalni hitac"
+      },
+      {
+       "ishod": "Opisati jednoliko gibanje po kružnici",
+       "dobar": "Objasniti jednoliko gibanje po kružnici"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu2",
+     "naziv": "Uvod u dinamiku",
+     "csvet": 1,
+     "teme": [
+      "Newtonovi zakoni gibanja",
+      "Primjeri sila",
+      "Zbrajanje i rastavljanje sila",
+      "Referentni sustavi",
+      "Impuls sile, količina gibanja i očuvanje količine gibanja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Iskazati Newtonove zakone gibanja",
+       "dobar": "Primijeniti Newtonove zakone gibanja"
+      },
+      {
+       "ishod": "Opisati silu težu, elastičnu silu, reakciju podloge, napetost niti, silu trenja te pojam centripetalne sile",
+       "dobar": "Odrediti iznos sile teže, elastične sile, reakcije podloge, napetosti niti, sile trenja i centripetalne sile"
+      },
+      {
+       "ishod": "Zbrojiti sile i rastaviti silu na dvije komponente",
+       "dobar": "Odrediti rezultantnu silu i komponente sile."
+      },
+      {
+       "ishod": "Objasniti inercijski, akcelerirani sustav i inercijsku silu",
+       "dobar": "Razlikovati inercijski i akcelerirani sustav, uz određivanje inercijske sile u primjerima"
+      },
+      {
+       "ishod": "Opisati impuls sile te kako se određuje računski i grafički iz (F,t) grafa",
+       "dobar": "Odrediti impuls sile, računski i grafički iz (F,t) grafa"
+      },
+      {
+       "ishod": "Navesti količinu gibanja i vezu impulsa sile i promjene količine gibanja",
+       "dobar": "Analizirati količinu gibanja i vezu impulsa sile i promjene količine gibanja"
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja količine gibanja",
+       "dobar": "Primijeniti zakon očuvanja količine gibanja"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu3",
+     "naziv": "Rad, energija i snaga",
+     "csvet": 1,
+     "teme": [
+      "Rad sile",
+      "Kinetička energija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati rad sile, određivanje rada računski i grafički iz (F, s) grafa te vezu rada i energije",
+       "dobar": "Odrediti rad sile, računski i grafički iz (F, s) grafa te promjenu energije tijela radom"
+      },
+      {
+       "ishod": "Iskazati kinetičku energiju",
+       "dobar": "Analizirati kinetičku energiju"
+      },
+      {
+       "ishod": "Iskazati gravitacijsku potencijalnu i elastičnu potencijalnu energiju",
+       "dobar": "Analizirati gravitacijsku potencijalnu i elastičnu potencijalnu energiju"
+      },
+      {
+       "ishod": "Objasniti snagu i korisnost",
+       "dobar": "Primijeniti snagu i korisnost"
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja energije",
+       "dobar": "Primijeniti zakon očuvanja energije"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu4",
+     "naziv": "Gravitacija",
+     "csvet": 1,
+     "teme": [
+      "Opći zakon gravitacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati Newtonov zakon gravitacije",
+       "dobar": "Primijeniti Newtonov zakon gravitacije"
+      },
+      {
+       "ishod": "Iskazati Keplerove zakone",
+       "dobar": "Primijeniti Keplerove zakone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-informacijske-i-komunikacijske-tehnologije",
+   "naziv": "Uvod u informacijske i komunikacijske tehnologije",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "uvod-u-informacijske-i-komunikacijske-tehnologije-siu1",
+     "naziv": "Osnovne računalnog sustava i internet",
+     "csvet": 1,
+     "teme": [
+      "Računalno sklopovlje",
+      "Programska podrška",
+      "Rad s podacima",
+      "Kibernetička sigurnost",
+      "Internet",
+      "Zaštita privatnosti i opasnosti na internetu",
+      "Komunikacija i suradnja u digitalnom okruženju",
+      "Etički izazovi u primjeni IKT-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti osnovne komponente računalnog sustava te koristiti računalni sustav primjenjujući osnovna pravila kibernetičke sigurnosti",
+       "dobar": "Objasniti komponente računalnog sustava, koristiti računalni sustav primjenjujući pravila kibernetičke sigurnosti"
+      },
+      {
+       "ishod": "Primijeniti osnovne korisničke programe operacijskog sustava u radu s mapama i datotekama i za izradu crteža i obradu fotografije",
+       "dobar": "Primijeniti korisničke programe operacijskog sustava u radu s mapama i datotekama i za izradu crteža i obradu fotografija"
+      },
+      {
+       "ishod": "Koristiti usluge interneta za pronalaženje podataka i informacija, odabirati izvore informacija poštujući autorska = prava i vrste licenci",
+       "dobar": "Koristiti usluge interneta za pronalaženje podataka i informacija, kritički odabirati pouzdane izvore informacija poštujući autorska prava i vrste licenci"
+      },
+      {
+       "ishod": "Odabrati i koristiti osnovne mogućnosti digitalnog okruženja za odgovornu komunikaciju i suradnju",
+       "dobar": "Odabrati i koristiti mogućnosti digitalnog okruženja za odgovornu komunikaciju i učinkovitu suradnju"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-informacijske-i-komunikacijske-tehnologije-siu2",
+     "naziv": "Primjena uredskih aplikacija",
+     "csvet": 3,
+     "teme": [
+      "Oblikovanje teksta i odlomaka u uredskoj aplikaciji za obradu teksta",
+      "Oblikovanje tablica u uredskoj aplikaciji za obradu teksta",
+      "Oblikovanje slika i ilustracija u uredskoj aplikaciji za obradu teksta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Urediti tekst, tablicu, sliku uporabom uredske aplikacije za obradu teksta prema zadanim parametrima",
+       "dobar": "Urediti tekst, tablicu, sliku uporabom uredske aplikacije za obradu teksta"
+      },
+      {
+       "ishod": "Kreirati jednostavni dokument pomoću uredske aplikacije za obradu teksta prema zadanim parametrima",
+       "dobar": "Kreirati dokument pomoću uredske aplikacije za obradu teksta"
+      },
+      {
+       "ishod": "Oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji za jednostavni tablični proračun",
+       "dobar": "Oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji za tablični proračun"
+      },
+      {
+       "ishod": "Koristiti formule i primijeniti osnovne funkcije u uredskoj aplikaciji za jednostavni tablični proračun",
+       "dobar": "Koristiti formule i primijeniti funkcije u uredskoj aplikaciji za tablični proračun"
+      },
+      {
+       "ishod": "Kreirati jednostavnu radnu knjigu u uredskoj aplikaciji za tablični proračun prema zadanim parametrima",
+       "dobar": "Kreirati radnu knjigu u uredskoj aplikaciji za tablični proračun"
+      },
+      {
+       "ishod": "Urediti tekst, sliku, crtež, tablicu, grafikon, zvuk, video u prezentaciji prema zadanim parametrima",
+       "dobar": "Urediti tekst, sliku, crtež, tablicu, grafikon, zvuk, video u prezentaciji"
+      },
+      {
+       "ishod": "Kreirati jednostavnu prezentaciju prema zadanim parametrima te primijeniti animaciju objekata i efekte prijelaza slajdova",
+       "dobar": "Kreirati prezentaciju te primijeniti animaciju objekata i efekte prijelaza slajdova"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obrada-i-spajanje-materijala-u-elektrotehnici",
+   "naziv": "Obrada i spajanje materijala u elektrotehnici",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "obrada-i-spajanje-materijala-u-elektrotehnici-siu1",
+     "naziv": "Osnove zaštite na radu u elektrotehnici",
+     "csvet": 1,
+     "teme": [
+      "Propisi zaštite na radu",
+      "Zaštita od požara",
+      "Zaštita od električnog udara",
+      "Zaštita od utjecaja opasnih tvari",
+      "Zaštitna oprema, odjeća i obuća",
+      "Prva pomoć"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati propisane postupke zaštite na radu, zaštite od požara, zaštite od udara električne struje i zaštite od utjecaja opasnih tvari",
+       "dobar": "Tumačiti propisane postupke zaštite na radu, zaštite od požara, zaštite od udara električne struje i zaštite od utjecaja opasnih tvari"
+      },
+      {
+       "ishod": "Koristiti IKI propisanu; zaštitnu ži opremu, odjeću IA i i obuću Z",
+       "dobar": "Odabrati i koristiti propisanu zaštitnu opremu, odjeću i obuću za zadanu namjenu:"
+      },
+      {
+       "ishod": "Opisati postupke pružanja prve pomoći kod ozljeda, nagnječenja, lomova i nakon oslobađanja iz strujnog kruga",
+       "dobar": "Demonstrirati postupke pružanja prve pomoći kod ozljeda, nagnječenja, lomova i nakon oslobađanja iz strujnog kruga"
+      }
+     ]
+    },
+    {
+     "id": "obrada-i-spajanje-materijala-u-elektrotehnici-siu2",
+     "naziv": "Obrada i zbrinjavanje materijala",
+     "csvet": 3,
+     "teme": [
+      "Izbor i svojstva materijala",
+      "Klasifikacija obradnih materijala",
+      "Klasifikacija alatnih materijala",
+      "Mjerenje dimenzija i kontrola oblika",
+      "Rukovanje ručnim i električnim alatima",
+      "Postupci i kvaliteta obrade materijala",
+      "Razvrstavanje otpadnog materijala"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati mjerne jedinice za mjerenje dimenzija i oblika",
+       "dobar": "Usporediti mjerne jedinice za mjerenje dimenzija i oblika s obzirom: na zadanu namjenu:"
+      },
+      {
+       "ishod": "Razlikovati vrste materijala za obradu",
+       "dobar": "Klasificirati vrste materijala s obzirom na zadanu namjenu"
+      },
+      {
+       "ishod": "Primijeniti alate za mjerenje dimenzija i oblika te ručnu obradu materijala",
+       "dobar": "Odabrati i primijeniti alate za mjerenje dimenzija i oblika te ručnu obradu materijala"
+      },
+      {
+       "ishod": "Primijeniti ručni električni alat za bušenje, rezanje, brušenje i alate za obradu materijala",
+       "dobar": "Odabrati i primijeniti električni za rezanje, brušenje i bušenje za obradu materijala"
+      },
+      {
+       "ishod": "Razvrstati otpadni materijal prema važećoj klasifikaciji te primijeniti postupke odlaganja otpada",
+       "dobar": "Interpretirati norme za razvrstavanje otpadnog materijala te razvrstati otpadni materijal prema važećoj klasifikaciji uz primjenu postupaka odlaganja otpada"
+      }
+     ]
+    },
+    {
+     "id": "obrada-i-spajanje-materijala-u-elektrotehnici-siu3",
+     "naziv": "Spajanje materijala",
+     "csvet": 3,
+     "teme": [
+      "Vrste i svojstva materijala za spajanje",
+      "Alati za spajanje materijala",
+      "Postupci spajanja materijala",
+      "Kvaliteta spajanja materijala"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste i svojstva materijala za spajanje",
+       "dobar": "Klasificirati vrste i svojstva materijala za spajanje"
+      },
+      {
+       "ishod": "Primijeniti rastavljive postupke spajanja materijala",
+       "dobar": "Primijeniti rastavljive postupke spajanja materijala i usporediti ih"
+      },
+      {
+       "ishod": "Primijeniti nerastavljive postupke spajanja materijala",
+       "dobar": "Primijeniti nerastavljive postupke spajanja materijala i usporediti ih"
+      },
+      {
+       "ishod": "Provjeriti ispravnost spojeva spojenih materijala",
+       "dobar": "Ispitati kvalitetu spoja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tehnicko-crtanje-i-dokumentiranje-u-elektrotehnici",
+   "naziv": "Tehničko crtanje i dokumentiranje u elektrotehnici",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "tehnicko-crtanje-i-dokumentiranje-u-elektrotehnici-siu1",
+     "naziv": "Osnovna primjena normi u tehničkom crtanju",
+     "csvet": 1,
+     "teme": [
+      "Norme u tehničkom crtanju",
+      "Tehničko pismo",
+      "Kotiranje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati zaglavlje te vrste crta, mjerilo i formate papira",
+       "dobar": "Primijeniti vrste crta, mjerilo i formate papira ovisno o projektnom zadatku"
+      },
+      {
+       "ishod": "Koristiti tehničko pismo prilikom izrade jednostavnije tehničke dokumentacije",
+       "dobar": "Primijeniti tehničko pismo prilikom izrade tehničke dokumentacije"
+      },
+      {
+       "ishod": "Primijeniti osnovna pravila kotiranja",
+       "dobar": "Primijeniti pravila kotiranja prilikom izrade tehničke dokumentacije a"
+      }
+     ]
+    },
+    {
+     "id": "tehnicko-crtanje-i-dokumentiranje-u-elektrotehnici-siu2",
+     "naziv": "Osnovne geometrijske konstrukcije",
+     "csvet": 1,
+     "teme": [
+      "Nacrtna geometrija",
+      "Krivulje i mnogokuti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati osnove nacrtne geometrije na zadanom zadatku",
+       "dobar": "Primijeniti osnove nacrtne geometrije na zadanom zadatku"
+      },
+      {
+       "ishod": "Nacrtati osnovne krivulje koristeći norme u tehničkom crtanju uz pomoć CAD programa",
+       "dobar": "Nacrtati krivulje koristeći norme u tehničkom crtanju uz pomoć CAD programa"
+      },
+      {
+       "ishod": "Nacrtati mnogokute koristeći norme tehničkog crtanja uz pomoć CAD programa",
+       "dobar": "Nacrtati mnogokute i kružne prijelaze koristeći norme tehničkog crtanja uz pomoć CAD programa"
+      }
+     ]
+    },
+    {
+     "id": "tehnicko-crtanje-i-dokumentiranje-u-elektrotehnici-siu3",
+     "naziv": "Električni simboli i sheme",
+     "csvet": 1,
+     "teme": [
+      "Električni simboli",
+      "Električne sheme"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati osnovne električne simbole prema predlošku zadatka",
+       "dobar": "Identificirati električne simbole prema predlošku zadatka"
+      },
+      {
+       "ishod": "Skicirati jednostavne električne sheme koristeći simbole",
+       "dobar": "Skicirati manje složene električne sheme koristeći simbole"
+      },
+      {
+       "ishod": "Nacrtati jednostavne električne sheme uz pomoć CAD programa",
+       "dobar": "Nacrtati manje složene električne sheme uz pomoć CAD programa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-elektrotehniku",
+   "naziv": "Uvod u elektrotehniku",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "uvod-u-elektrotehniku-siu1",
+     "naziv": "Elektricitet",
+     "csvet": 2,
+     "teme": [
+      "Građa tvari i električni naboj",
+      "Električno polje",
+      "Električni potencijal i napon",
+      "Kondenzatori"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti električni naboj, električnu silu i električno polje",
+       "dobar": "Objasniti i izračunati električni naboj, električnu silu i električno ix polje:"
+      },
+      {
+       "ishod": "Odrediti električni potencijal i napon odgovarajućim mjernim instrumentima",
+       "dobar": "Odrediti električni potencijal i napon odgovarajućim mjernim instrumentima te interpretirati rezultate mjerenja"
+      },
+      {
+       "ishod": "Odrediti električni kapacitet pomoću postupka nabijanja i izbijanja kondenzatora",
+       "dobar": "Odrediti električni kapacitet pomoću postupka nabijanja i izbijanja kondenzatora te objasniti električni kapacitet"
+      },
+      {
+       "ishod": "Spojiti i izmjeriti električne veličine u serijskom, paralelnom i mješovitom spoja kondenzatora",
+       "dobar": "Spojiti i izmjeriti električne veličine u serijskom, paralelnom i mješovitom spoju kondenzatora te interpretirati dobivene rezultate"
+      },
+      {
+       "ishod": "Izračunati električne vrijednosti u serijskom, paralelnom i mješovitom spoju kondenzatora",
+       "dobar": "Izračunati električne veličine u serijskom, paralelnom i mješovitom spoju kondenzatora te komentirati dobivene vrijednosti"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-elektrotehniku-siu2",
+     "naziv": "Istosmjerni električni strujni krugovi",
+     "csvet": 3,
+     "teme": [
+      "Električna struja i otpor",
+      "Mreže istosmjerne struje",
+      "Snaga u istosmjernim strujnim krugovima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati izvore istosmjernog napona",
+       "dobar": "Razlikovati izvore istosmjernog napona te izvršiti pravilan odabir izvora prema zadanoj shemi spoja"
+      },
+      {
+       "ishod": "Odrediti električni otpor i električnu struju odgovarajućim mjernim instrumentima",
+       "dobar": "Odrediti električni otpor i električnu struju odgovarajućim mjernim instrumentima te interpretirati rezultate mjerenja"
+      },
+      {
+       "ishod": "Spojiti i izmjeriti osnovne električne veličine u serijskom, paralelnom i mješovitom spoju otpornika",
+       "dobar": "Spojiti i izmjeriti osnovne električne veličine u serijskom, paralelnom i mješovitom spoju otpornika te interpretirati rezultate mjerenja"
+      },
+      {
+       "ishod": "Primijeniti metode električnih strujnih krugova pri izračunu električnih veličina u krugovima istosmjerne struje",
+       "dobar": "Odabrati i primijeniti metode električnih strujnih krugova pri izračunu električnih veličina istosmjernih strujnih krugova"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-elektrotehniku-siu3",
+     "naziv": "Elektromagnetizam i izmjenična struja",
+     "csvet": 3,
+     "teme": [
+      "Elektromagnetizam",
+      "Izmjenična ANnIK sinusna: struja:"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti djelovanje magnetskog polja na vodič i zavojnicu prolaskom električne struje",
+       "dobar": "Odrediti djelovanje magnetskog polja na vodič i zavojnicu prolaskom električne struje te demonstrirati djelovanje magnetskog polja na vodič prolaskom električne struje"
+      },
+      {
+       "ishod": "Odrediti elektromagnetsku indukciju zavojnice promjenom magnetskog polja i elektromagnetsku indukciju gibanjem vodiča",
+       "dobar": "Odrediti i demonstrirati elektromagnetsku indukciju zavojnice promjenom magnetskog polja i elektromagnetsku indukciju gibanjem vodiča"
+      },
+      {
+       "ishod": "Izmjeriti sinusno promjenjive veličine u izmjeničnom električnom strujnom krugu te interpretirati rezultate",
+       "dobar": "Izmjeriti sinusno promjenjive veličine u izmjeničnom električnom strujnom krugu te interpretirati rezultate mjerenja"
+      },
+      {
+       "ishod": "Odrediti svojstva zavojnica u strujnom krugu s jednom i dvije zavojnice",
+       "dobar": "Odrediti i objasniti svojstva zavojnica u strujnom krugu s jednom i dvije zavojnice"
+      },
+      {
+       "ishod": "Izmjeriti osnovne električne veličine na transformatoru u praznom hodu i s opterećenjem te interpretirati rezultate",
+       "dobar": "Ispitati svojstva transformatora u strujnom krugu u stanjima praznog hoda i opterećenja te utvrditi pogodnija pogonska stanja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-elektroniku-s-primjenom",
+   "naziv": "Uvod u elektroniku s primjenom",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 11,
+   "siu": [
+    {
+     "id": "uvod-u-elektroniku-s-primjenom-siu1",
+     "naziv": "Sklopovi s diodama",
+     "csvet": 2,
+     "teme": [
+      "Poluvodička dioda",
+      "Ostale vrste dioda",
+      "Sklopovi s diodama"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati rad i svojstva poluvodičkih dioda",
+       "dobar": "Navesti primjere uporabe različitih poluvodičkih dioda"
+      },
+      {
+       "ishod": "Analizirati osnovne spojeve, područja rada i primjenu poluvodičkih dioda",
+       "dobar": "Identificirati osnovne spojeve poluvodičkih dioda i njihovu svrhu"
+      },
+      {
+       "ishod": "Interpretirati snimljene karakteristike i ograničenja u radu poluvodičkih dioda",
+       "dobar": "Interpretirati i objasniti snimljene karakteristike i ograničenja u radu poluvodičkih dioda"
+      },
+      {
+       "ishod": "Analizirati rad sklopova s diodama s pomoću simulacijskog programa",
+       "dobar": "Analizirati osnovna ograničenja i uvjete koji utječu na rad dioda"
+      },
+      {
+       "ishod": "Interpretirati rezultate mjerenja na sklopovima s diodama u simulacijskom programu i/ili na stvarnim sklopovima",
+       "dobar": "Interpretirati rezultate mjerenja na sklopovima s diodama u simulacijskom programu i/ili na stvarnim sklopovima te odrediti njihovu primjenu"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-elektroniku-s-primjenom-siu2",
+     "naziv": "Osnovni sklopovi s tranzistorima",
+     "csvet": 2,
+     "teme": [
+      "Bipolarni tranzistor",
+      "Unipolarni tranzistor",
+      "Osnovni sklopovi s tranzistorom",
+      "Fotodetektori u spoju s tranzistorom",
+      "Fototranzistor"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati rad i svojstva bipolarnih i unipolarnih tranzistora",
+       "dobar": "Analizirati rad i svojstva bipolarnih i unipolarnih tranzistorima"
+      },
+      {
+       "ishod": "Analizirati osnovne spojeve, područja rada i moguću primjenu bipolarnih i unipolarnih tranzistora",
+       "dobar": "Analizirati i usporediti osnovne spojeve, područja rada i moguću primjenu bipolarnih i unipolarnih tranzistora"
+      },
+      {
+       "ishod": "Interpretirati snimljene statičke karakteristike i ograničenja u radu bipolarnih i unipolarnih tranzistora",
+       "dobar": "Interpretirati i objasniti snimljene statičke karakteristike i ograničenja u radu bipolarnih i unipolarnih tranzistora"
+      },
+      {
+       "ishod": "Analizirati rad osnovnih sklopova s tranzistorima s pomoću simulacijskog programa",
+       "dobar": "Prilagoditi postavke simulacijskog programa kako bi se analizirao rad osnovnih sklopova s tranzistorima"
+      },
+      {
+       "ishod": "Interpretirati rezultate mjerenja na osnovnim sklopovima s tranzistorom u simulacijskom programu i/ili na stvarnim sklopovima",
+       "dobar": "Interpretirati rezultate mjerenja na osnovnim sklopovima s tranzistorom u simulacijskom programu i/ili na stvarnim sklopovima te odrediti njihovu primjenu"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-elektroniku-s-primjenom-siu3",
+     "naziv": "Osnovni logički sklopovi",
+     "csvet": 2,
+     "teme": [
+      "Brojevni sustavi",
+      "Kodovi",
+      "Logički sklopovi"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti primjenu brojevnih sustava i kodiranja",
+       "dobar": "Odrediti i razlikovati primjenu brojevnih sustava i kodiranja"
+      },
+      {
+       "ishod": "Objasniti logička svojstva i simbole osnovnih logičkih sklopova",
+       "dobar": "Objasniti logička svojstva i simbole logičkih sklopova"
+      },
+      {
+       "ishod": "Objasniti algebarske izraze i tablice stanja osnovnih logičkih = sklopova",
+       "dobar": "Prikazati algebarske izraze raznim načinima te objasniti tablice stanja jednostavnih logičkih sklopova"
+      },
+      {
+       "ishod": "Ispitati rad osnovnih logičkih sklopova u simulacijskom programu i/ili na stvarnim sklopovima",
+       "dobar": "Ispitati rad logičkih sklopova u simulacijskom programu i/ili na stvarnim sklopovima"
+      },
+      {
+       "ishod": "Interpretirati rezultate mjerenja na osnovnim logičkim sklopovima u simulacijskom programu i/ili na stvarnim sklopovima",
+       "dobar": "Interpretirati rezultate mjerenja na logičkim sklopovima u simulacijskom programu i/ili na stvarnim sklopovima"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-elektroniku-s-primjenom-siu4",
+     "naziv": "Primjena sklopova s diodama i tranzistorima",
+     "csvet": 5,
+     "teme": [
+      "Simuliranje rada elektroničkog sklopa",
+      "Ispitivanje ispravnosti elektroničkih komponenti",
+      "Spajanje, mjerenja i analiza rezultata na zadanom elektroničkom sklopu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ispitati ispravnost elemenata zadanog sklopa",
+       "dobar": "Izvršiti pravilan odabir i ispitati ispravnost elemenata zadanog sklopa"
+      },
+      {
+       "ishod": "Spojiti elemente zadanog sklopa na eksperimentalnoj pločici",
+       "dobar": "Spojiti i postaviti elemente zadanog sklopa na eksperimentalnoj pločici"
+      },
+      {
+       "ishod": "Izmjeriti električne vrijednosti zadanog sklopa",
+       "dobar": "Analizirati rezultate mjerenja električnih vrijednosti zadanog sklopa"
+      },
+      {
+       "ishod": "Snimiti valne oblike električnih vrijednosti zadanog sklopa",
+       "dobar": "Interpretirati snimljene valne oblike električnih vrijednosti zadanog sklopa"
+      },
+      {
+       "ishod": "Usporediti izmjerene i simulirane vrijednosti zadanog sklopa",
+       "dobar": "Usporediti i objasniti izmjerene i simulirane vrijednosti zadanog sklopa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-termodinamike",
+   "naziv": "Osnove termodinamike",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "osnove-termodinamike-siu1",
+     "naziv": "Termičke pojave i idealni plin",
+     "csvet": 1,
+     "teme": [
+      "Linearno toplinsko rastezanje",
+      "Volumno toplinsko rastezanje",
+      "Plinski zakoni",
+      "Jednadžba stanja idealnog plina"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati temperaturu, linearno i volumno termičko rastezanje",
+       "dobar": "Primijeniti temperaturne ljestvice, zakone linearnog i volumnog termičkog rastezanja"
+      },
+      {
+       "ishod": "Navesti plinske zakone",
+       "dobar": "Objasniti izotermni, izobarni i izohorni proces uz primjenu na primjerima"
+      },
+      {
+       "ishod": "Navesti jednadžbu stanja idealnog plina",
+       "dobar": "Primijeniti jednadžbu stanja idealnog plina"
+      }
+     ]
+    },
+    {
+     "id": "osnove-termodinamike-siu2",
+     "naziv": "Termodinamički sustavi i procesi",
+     "csvet": 1,
+     "teme": [
+      "Unutarnja energija i toplina",
+      "Rad u termodinamici",
+      "Prvi zakon termodinamike",
+      "Toplinski strojevi",
+      "Drugi zakon termodinamike"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati unutarnju energiju i toplinu",
+       "dobar": "Odrediti unutarnju energiju idealnog plina te promjenu unutarnje energije tijela hlađenjem ili zagrijavanjem"
+      },
+      {
+       "ishod": "Navesti vezu srednje kinetičke energije nasumičnog gibanja čestica plina s temperaturom plina",
+       "dobar": "Primijeniti vezu srednje kinetičke energije nasumičnog gibanja čestica plina s temperaturom plina"
+      },
+      {
+       "ishod": "Opisati promjene agregacijskih stanja",
+       "dobar": "Analizirati promjene agregacijskih stanja"
+      },
+      {
+       "ishod": "Opisati rad plina",
+       "dobar": "Odrediti rad plina pri izobarnom procesu, u kružnom procesu te iz (p,V) prikaza promjene stanja plina"
+      },
+      {
+       "ishod": "Navesti prvi zakon termodinamike",
+       "dobar": "Primijeniti prvi zakon termodinamike"
+      },
+      {
+       "ishod": "Navesti drugi zakon termodinamike",
+       "dobar": "Objasniti načelo rada toplinskih i rashladnih strojeva te drugi zakon termodinamike"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elektronika-i-digitalna-tehnika",
+   "naziv": "Elektronika i digitalna tehnika",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "elektronika-i-digitalna-tehnika-siu1",
+     "naziv": "Sklopovi s tranzistorima",
+     "csvet": 2,
+     "teme": [
+      "Tranzistorska pojačala",
+      "Statička i dinamička analiza sklopova s tranzistorima",
+      "Oscilatori s tranzistorom",
+      "Stabilizatori s tranzistorom"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati način rada, svojstva i primjenu tranzistorskih pojačala te obrazložiti rezultate mjerenja na tranzistorskim pojačalima u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati i objasniti način rada, svojstva i primjenu tranzistorskih pojačala te obrazložiti rezultate mjerenja na tranzistorskim pojačalima u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Izračunati električne vrijednosti u statičkoj analizi i pojačanja pojačala u dinamičkoj analizi",
+       "dobar": "Izračunati električne vrijednosti u statičkoj analizi i pojačanja pojačala i druge relevantne parametre u dinamičkoj analizi"
+      },
+      {
+       "ishod": "Izraditi tranzistorsko pojačalo prema projektnom zadatku uz interpretaciju rezultata izmjerenih i izračunatih električnih vrijednosti",
+       "dobar": "Izraditi tranzistorsko pojačalo i interpretirati rezultate mjerenja na tranzistorskim pojačalima u simulacijskom programu i/ili u stvarnim uvjetima te povezati s primjenom"
+      },
+      {
+       "ishod": "Izraditi oscilator i stabilizator napona prema projektnom zadatku te analizirati način rada i primjenu tranzistora kod oscilatora i stabilizatora",
+       "dobar": "Izraditi oscilator i stabilizator prema projektnom zadatku te analizirati i objasniti način rada i primjenu tranzistora kod oscilatora i stabilizatora u simulacijskom programu i/ili u stvarnim uvjetima"
+      }
+     ]
+    },
+    {
+     "id": "elektronika-i-digitalna-tehnika-siu2",
+     "naziv": "Sklopovi s operacijskim pojačalom",
+     "csvet": 2,
+     "teme": [
+      "Svojstva operacijskih pojačala",
+      "Sklopovi s operacijskim pojačalom",
+      "Aktivni filtri",
+      "Oscilatori s operacijskim pojačalom",
+      "Integrirani stabilizator"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ispitati način rada, svojstva i primjenu sklopova s operacijskim pojačalom u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati i objasniti način rada, svojstva i primjenu sklopova s operacijskim pojačalom u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Analizirati način rada i primjenu operacijskog pojačala kod aktivnih filtera u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati te objasniti način rada i primjenu operacijskog pojačala kod aktivnih filtera u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Analizirati način rada i primjenu operacijskog pojačala kod oscilatora i integriranog stabilizatora napona u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati te objasniti način rada i primjenu operacijskog pojačala kod oscilatora i integriranog stabilizatora napona u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Izraditi sklop s operacijskim pojačalom (aktivni filter, oscilator, integrirani stabilizator napona) te interpretirati rezultate mjerenja na sklopovima s operacijskim pojačalom",
+       "dobar": "Izraditi sklop s operacijskim pojačalom prema projektnom zadatku te analizirati i objasniti način rada i primjenu operacijskog pojačala u simulacijskom programu i/ili u stvarnim uvjetima"
+      }
+     ]
+    },
+    {
+     "id": "elektronika-i-digitalna-tehnika-siu3",
+     "naziv": "Složeni logički sklopovi",
+     "csvet": 2,
+     "teme": [
+      "Temeljna pravila i zakoni logičke algebre",
+      "Mintermi i makstermi",
+      "Minimizacija logičkih funkcija",
+      "Skupine integriranih digitalnih sklopova",
+      "Primjena digitalnih sklopova"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti pravila i zakone logičke algebre na složenim logičkim sklopovima te pri rješavanju logičkih problema",
+       "dobar": "Analizirati i primijeniti pravila i zakone logičke algebre na složenim logičkim sklopovima"
+      },
+      {
+       "ishod": "Koristiti logičku algebru i grafičke metode minimizacije za pojednostavljenje složenih logičkih sklopova u simulacijskom programu",
+       "dobar": "Koristiti logičku algebru i grafičke metode minimizacije za pojednostavljenje složenih logičkih sklopova u simulacijskom programu u praktičnim scenarijima"
+      },
+      {
+       "ishod": "Analizirati rad i primjenu digitalnih sklopova s bipolarnim i unipolarnim tranzistorom u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati rad i objasniti primjenu digitalnih sklopova s bipolarnim i unipolarnim tranzistorom u simulacijskom programu i/ili u stvarnim uvjetima s obzirom na funkcionalnost i primjenu"
+      },
+      {
+       "ishod": "Izraditi složeni logički sklop za zadanu namjenu prema projektnom zadatku",
+       "dobar": "Izraditi složeni logički sklop za zadanu namjenu prema projektnom zadatku te analizirati i objasniti način rada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "izmjenicni-strujni-krugovi",
+   "naziv": "Izmjenični strujni krugovi",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "izmjenicni-strujni-krugovi-siu1",
+     "naziv": "Izmjenični električni strujni krugovi i prijelazne pojave",
+     "csvet": 3,
+     "teme": [
+      "Pasivne komponente u krugu izmjenične struje",
+      "Serijski i paralelni RLC spoj u krugu izmjenične struje",
+      "Snaga u krugu izmjenične struje",
+      "Primjena kompleksnog računa za izmjenične sinusne struje i napone",
+      "Prijelazne pojave u RLC krugovima",
+      "Odziv RC, CR, RL i LR mreže na različite oblike napona"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ispitati svojstva pasivnih komponenti u izmjeničnom električnom strujnom krugu u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Ispitati i objasniti svojstva pasivnih komponenti u izmjeničnom električnom strujnom krugu u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Objasniti međusobnu ovisnost električnih veličina u serijskom i paralelnom RLC krugu i utjecaj rezonantne frekvencije na spoj",
+       "dobar": "Objasniti međusobnu ovisnost električnih veličina u serijskom i paralelnom RLC krugu i utjecaj rezonantne frekvencije na spoj te objasniti značenje faktora snage"
+      },
+      {
+       "ishod": "Primijeniti kompleksni račun za izračunavanje električnih veličina u izmjeničnim električnim strujnim krugovima",
+       "dobar": "Primijeniti i objasniti važnost primjene kompleksnog računa za izračunavanje električnih veličina u izmjeničnim električnim ini strujnim ni krugovima:"
+      },
+      {
+       "ishod": "Analizirati prijelazne pojave u RLC krugovima te odziv RC, CR, RL i LR mreže na različite oblike napona u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati i objasniti prijelazne pojave u RLC krugovima te odziv RC, CR, RL i LR mreže na različite oblike napona u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Izraditi serijski i paralelni krug za zadanu namjenu prema projektnom zadatku",
+       "dobar": "Izraditi serijski i paralelni krug za zadanu namjenu prema projektnom zadatku te analizirati i objasniti način rada"
+      }
+     ]
+    },
+    {
+     "id": "izmjenicni-strujni-krugovi-siu2",
+     "naziv": "Strujni krugovi trofazne izmjenične struje",
+     "csvet": 1,
+     "teme": [
+      "Trofazni sustav",
+      "Snaga u trofaznom sustavu",
+      "Kompenzacija jalove snage u trofaznom sustavu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Spojiti i izmjeriti fazne i linijske napone, struje i snage u spoju zvijezda i trokut sa simetričnim i nesimetričnim opterećenjem u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Spojiti i izmjeriti fazne i linijske napone, struje i snage u spoju zvijezda i trokut sa simetričnim i nesimetričnim opterećenjem u simulacijskom programu i/ili u stvarnim uvjetima te interpretirati rezultate mjerenja"
+      },
+      {
+       "ishod": "Izvršiti kompenzaciju jalove snage u trofaznom sustavu",
+       "dobar": "Izraditi i objasniti kompenzaciju jalove snage u trofaznom sustavu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spajanje-vodova-i-elektricne-instalacije",
+   "naziv": "Spajanje vodova i električne instalacije",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "spajanje-vodova-i-elektricne-instalacije-siu1",
+     "naziv": "Obrada i spajanje električnih vodova",
+     "csvet": 3,
+     "teme": [
+      "Materijali za vodiče i izolacijski materijali",
+      "Oznake, vrste i primjena vodiča, vodova i kabela",
+      "Obrada izolacije vodiča, vodova i kabela",
+      "Tehnike spajanja vodiča"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati materijale za vodiče i izolacijske materijale",
+       "dobar": "Razlikovati materijale za vodiče i izolacijske materijale te opisati DRA njihova svojstva:"
+      },
+      {
+       "ishod": "Razlikovati načine označavanja vodiča, vodova i kabela",
+       "dobar": "Razlikovati načine označavanja vodiča, vodova i kabela; odabrati vodič, vod ili kabela za određenu namjenu na temelju oznake"
+      },
+      {
+       "ishod": "Primijeniti postupke obrade izolacije vodiča, vodova i kabela",
+       "dobar": "Odabrati odgovarajuće alate za postupke obrade izolacije vodiča, vodova i kabela te primijeniti te postupke"
+      },
+      {
+       "ishod": "Spojiti vodiče upletanjem, omatanjem, vijcima, uticanjem, stezaljkama i konektorima",
+       "dobar": "Spojiti vodiče upletanjem, omatanjem, vijcima, uticanjem, stezaljkama i konektorima te navesti primjene navedenih tehnika spajanja"
+      },
+      {
+       "ishod": "Spojiti vodiče postupkom lemljenja",
+       "dobar": "Spojiti vodiče postupkom lemljenja te opisati vrste lemljenja"
+      }
+     ]
+    },
+    {
+     "id": "spajanje-vodova-i-elektricne-instalacije-siu2",
+     "naziv": "Osnove električnih instalacija",
+     "csvet": 3,
+     "teme": [
+      "Vrste i elementi električnih instalacija",
+      "Propisi za električne instalacije",
+      "Grafički prikazi i sheme električnih instalacija",
+      "Izvođenje električnih instalacija",
+      "Ispitivanje električnih instalacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti elemente električnih instalacija",
+       "dobar": "Odrediti elemente električnih instalacija i objasniti primjene"
+      },
+      {
+       "ishod": "Izraditi grafičke prikaze i sheme električnih instalacija koristeći odgovarajući računalni program",
+       "dobar": "Izraditi grafičke prikaze i sheme električnih instalacija koristeći odgovarajući računalni program te ih objasniti"
+      },
+      {
+       "ishod": "Spojiti elemente električnih instalacija prema zadanim grafičkim prikazima i shemama u stvarnim uvjetima",
+       "dobar": "Spojiti elemente električnih instalacija prema zadanim grafičkim prikazima i shemama u stvarnim uvjetima te opisati primjenu propisa"
+      },
+      {
+       "ishod": "Provesti ispitivanja električnih instalacija nakon spajanja",
+       "dobar": "Provesti ispitivanja električnih instalacija periodično te objasniti rezultate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tehnicko-i-poslovno-upravljanje-i-komuniciranje",
+   "naziv": "Tehničko i poslovno upravljanje i komuniciranje",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "tehnicko-i-poslovno-upravljanje-i-komuniciranje-siu1",
+     "naziv": "Tehničko i poslovno upravljanje",
+     "csvet": 1,
+     "teme": [
+      "Društveno odgovorno ponašanje i održivi razvoj",
+      "Poslovne funkcije u organizaciji",
+      "Izrada tehničkih i poslovnih dokumenata"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati društveno odgovorno poslovanje i načela održivog razvoja",
+       "dobar": "Objasniti koncepte društveno odgovornog poslovanja i održivog razvoja, važnost i utjecaj na poslovanje i društvo,"
+      },
+      {
+       "ishod": "Razlikovati poslovne funkcije u organizaciji",
+       "dobar": "Razlikovati ključne poslovne funkcije unutar organizacije te objasniti kako se te funkcije međusobno povezuju"
+      },
+      {
+       "ishod": "Primijeniti programske alate za izradbu tehničkih i poslovnih dokumenata",
+       "dobar": "Koristiti odgovarajući programski alat za izradbu, formatiranje i uređivanje tehničkih i poslovnih dokumenata"
+      }
+     ]
+    },
+    {
+     "id": "tehnicko-i-poslovno-upravljanje-i-komuniciranje-siu2",
+     "naziv": "Poslovno i elektroničko komuniciranje",
+     "csvet": 2,
+     "teme": [
+      "Osnove poslovne komunikacije",
+      "Sredstva poslovne elektroničke komunikacije",
+      "Prezentiranje tehničkih i poslovnih dokumenata"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti sredstva djelotvorne poslovne komunikacije u obavljanju radnih zadataka",
+       "dobar": "Koristiti različite tehnike i alate za djelotvornu poslovnu komunikaciju u obavljanju radnih zadataka"
+      },
+      {
+       "ishod": "Primijeniti primjerenu metodu u poslovnom i elektroničkom okruženju",
+       "dobar": "Odabrati i primijeniti odgovarajuću metodu elektroničkog poslovnog komuniciranja"
+      },
+      {
+       "ishod": "Koristiti programske alate za poslovno i elektroničko komuniciranje",
+       "dobar": "Koristiti različite programske alate i aplikacije za poslovno i elektroničko komuniciranje za poboljšanje produktivnosti i suradnje:"
+      },
+      {
+       "ishod": "Prezentirati odabrane tehničke i poslovne dokumente poslovnim korisnicima",
+       "dobar": "Pripremiti i izvesti prezentacije tehničkih i poslovnih dokumenata poslovnim korisnicima koristeći odgovarajuće prezentacijske alate i tehnike"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "programiranje-i-mikroupravljaci",
+   "naziv": "Programiranje i mikroupravljači",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "programiranje-i-mikroupravljaci-siu1",
+     "naziv": "Osnove programiranja",
+     "csvet": 3,
+     "teme": [
+      "Osnovni pojedinačni tipovi podataka",
+      "Operatori i matematičke funkcije",
+      "Programske strukture"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Koristiti osnovne tipove podataka, matematičke, logičke i operatore usporedbe te ugrađene matematičke funkcije u linearnim problemima",
+       "dobar": "Primijeniti tipove podataka, matematičke, logičke i operatore usporedbe te ugrađene matematičke funkcije za rješavanje standardnih linearnih problema"
+      },
+      {
+       "ishod": "Izraditi algoritam i program u odabranome programskom jeziku rješavajući problem uporabom grananja",
+       "dobar": "Izraditi algoritme i programe u odabranome programskom jeziku za rješavanje problema srednje složenosti uporabom grananja"
+      },
+      {
+       "ishod": "Odrediti korake za rješavanje problema pomoću pseudokoda",
+       "dobar": "Odrediti i interpretirati korake za rješavanje problema pomoću pseudokoda"
+      },
+      {
+       "ishod": "Izraditi algoritam i program u odabranome programskom jeziku rješavajući problem uporabom petlje s određenim brojem ponavljanja",
+       "dobar": "Implementirati program u odabranome programskom jeziku rješavajući problem uporabom petlje s određenim brojem ponavljanja"
+      },
+      {
+       "ishod": "Izraditi algoritam i program u odabranome programskom jeziku rješavajući problem uporabom petlje s uvjetom na početku/kraju",
+       "dobar": "Izraditi algoritme i programe u odabranome programskom jeziku za rješavanje problema koji zahtijeva ponavljanje na temelju određenog uvjeta pokazujući sposobnost upravljanja tijekom programa i uvjetnog ponavljanja"
+      }
+     ]
+    },
+    {
+     "id": "programiranje-i-mikroupravljaci-siu2",
+     "naziv": "Uvod u mikroupravljače",
+     "csvet": 1,
+     "teme": [
+      "Konfiguranje mikroupravljača",
+      "Programiranje ini mikroupravljača: ix"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti građu i konfiguraciju mikroupravljača",
+       "dobar": "Razlikovati građu i konfiguraciju tri različita mikroupravljača"
+      },
+      {
+       "ishod": "Koristiti osnovnu programsku opremu mikroupravljača",
+       "dobar": "Koristiti napredniju programsku opremu mikroupravljača"
+      },
+      {
+       "ishod": "Programirati mikroupravljač za rješavanje osnovnih aritmetičkih i logičkih operacija u odabranome programskom jeziku",
+       "dobar": "Programirati mikroupravljač za rješavanje aritmetičkih i logičkih operacija u odabranome programskom jeziku"
+      }
+     ]
+    },
+    {
+     "id": "programiranje-i-mikroupravljaci-siu3",
+     "naziv": "Razvojno okruženje za mikroupravljače",
+     "csvet": 2,
+     "teme": [
+      "Razvojno okruženje mikroupravljača",
+      "Kombinacijske i sekvencijske funkcije",
+      "Prekidni načina rada"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati razvojna okruženja mikroupravljača",
+       "dobar": "Analizirati razvojna okruženja dva mikroupravljača"
+      },
+      {
+       "ishod": "Programirati mikroupravljač za rješavanje kombinacijskih i sekvencijskih funkcija u odabranom programskom jeziku",
+       "dobar": "Programirati mikroupravljač za rješavanje kombinacijskih, sekvencijskih i vremensko-brojačkih funkcija u odabranom programskom jeziku"
+      },
+      {
+       "ishod": "Interpretirati funkcije prekidnog načina rada",
+       "dobar": "Analizirati funkcije prekidnog načina rada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zastita-i-odrzavanje-elektricnih-instalacija",
+   "naziv": "Zaštita i održavanje električnih instalacija",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "zastita-i-odrzavanje-elektricnih-instalacija-siu1",
+     "naziv": "Zaštita električnih instalacija",
+     "csvet": 2,
+     "teme": [
+      "Mjere zaštite niskonaponskih instalacija",
+      "Zaštitni uređaji električnih instalacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti propise mjera zaštite niskonaponskih instalacija",
+       "dobar": "Navesti i analizirati propise mjera zaštite niskonaponskih instalacija"
+      },
+      {
+       "ishod": "Razlikovati zaštitne uređaje električnih instalacija",
+       "dobar": "Razlikovati zaštitne uređaje električnih instalacija"
+      },
+      {
+       "ishod": "Instalirati zaštitne uređaje električnih instalacija",
+       "dobar": "Instalirati zaštitne uređaje električnih instalacija"
+      },
+      {
+       "ishod": "Ispitati rad zaštitnih uređaja nakon spajanja",
+       "dobar": "Ispitati i analizirati rad zaštitnih uređaja električnih instalacija nakon spajanja"
+      }
+     ]
+    },
+    {
+     "id": "zastita-i-odrzavanje-elektricnih-instalacija-siu2",
+     "naziv": "Ispitivanje i održavanje električnih instalacija",
+     "csvet": 3,
+     "teme": [
+      "Ispitivanje električnih instalacija",
+      "Održavanje električnih instalacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ispitati ispravnost rada zaštite kod električne instalacije",
+       "dobar": "Ispitati ispravnost rada zaštite kod električne instalacije te komentirati rezultate ispitivanja"
+      },
+      {
+       "ishod": "Ustanoviti kvar na električnoj instalaciji",
+       "dobar": "Razlikovati i detektirati kvarove na električnoj instalaciji"
+      },
+      {
+       "ishod": "Otkloniti kvar ili smetnje u radu električne instalacije",
+       "dobar": "Otkloniti kvar ili smetnje u radu električne instalacije te izdvojiti neispravne elemente/komponente"
+      },
+      {
+       "ishod": "Provoditi preventivno održavanje električne instalacije",
+       "dobar": "Provoditi preventivno održavanje električne instalacije te voditi pisanu dokumentaciju"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "covjek-i-zdravlje",
+   "naziv": "Čovjek i zdravlje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "covjek-i-zdravlje-siu1",
+     "naziv": "Održavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Stanica",
+      "Organizam",
+      "Homeostaza",
+      "Energetske potrebe organizma u održavanju homeostaze"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu.",
+       "dobar": "Opisati uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu i energetskim potrebama organizma pri različitim aktivnostima."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili = postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu2",
+     "naziv": "Narušavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Narušavanje homeostaze",
+      "Utjecaj životnih navika na održavanje homeostaze",
+      "Prevencija bolesti i ozljeda, prva pomoć i samopomoć"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati poznate primjere utjecaja različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje te osnovne postupke pružanja prve pomoći i samopomoći",
+       "dobar": "Raspraviti o utjecaju različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje i važnost poznavanja osnovnih postupaka pružanja prve pomoći i samopomoći"
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili = postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu3",
+     "naziv": "Životni ciklus čovjeka",
+     "csvet": 1,
+     "teme": [],
+     "ishodi": [
+      {
+       "ishod": "Opisati uloge spolnog sustava u životnom ciklusu čovjeka.",
+       "dobar": "Objasniti uloge spolnog sustava u životnom ciklusu čovjeka."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili = postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu4",
+     "naziv": "Spolno zdravlje",
+     "csvet": 1,
+     "teme": [
+      "Planiranje obitelji.",
+      "Spolno prenosive bolesti i bolesti spolnog sustava",
+      "Očuvanje spolnog zdravlja i odgovorno spolno ponašanje",
+      "Suvremeni aspekti spolnosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati načine očuvanja spolnog zdravlja, metode planiranja obitelji te važnost izgradnje pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja.",
+       "dobar": "Povezati načine očuvanja spolnog zdravlja i metode planiranje obitelji s izgradnjom pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili = postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-mehanike-fluida",
+   "naziv": "Osnove mehanike fluida",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "osnove-mehanike-fluida-siu1",
+     "naziv": "Osnove mehanike fluida",
+     "csvet": 1,
+     "teme": [
+      "Statika fluida",
+      "Dinamika fluida"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti tlak, hidraulički tlak i Pascalov zakon",
+       "dobar": "Primijeniti tlak, hidraulički tlak i Pascalov zakon"
+      },
+      {
+       "ishod": "Opisati nastanak hidrostatičkog i atmosferskog tlaka",
+       "dobar": "Objasniti nastanak hidrostatičkog i atmosferskog tlaka na primjerima primjene"
+      },
+      {
+       "ishod": "Raspraviti uzgon te ravnotežu tijela uronjenog u fluid",
+       "dobar": "Primijeniti uzgon, ravnotežu tijela uronjenog u fluid i zakone statike fluida na primjerima"
+      },
+      {
+       "ishod": "Opisati protok za stacionarni tok fluida i jednadžbu kontinuiteta",
+       "dobar": "Primijeniti protok za stacionarni tok fluida i jednadžbu kontinuiteta"
+      },
+      {
+       "ishod": "Opisati statički i dinamički tlak te Bernuoullijevu jednadžbu",
+       "dobar": "Objasniti statički i dinamički tlak, na primjerima primjene Bernuoullijeve jednadžbe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-harmonijskih-titraja-i-valova",
+   "naziv": "Osnove harmonijskih titraja i valova",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "osnove-harmonijskih-titraja-i-valova-siu1",
+     "naziv": "Mehaničko titranje i valovi",
+     "csvet": 1,
+     "teme": [
+      "Hookeov zakon i elastična sila",
+      "Harmonijsko titranje",
+      "Nastanak i opis vala",
+      "Pojave pri valnom gibanju",
+      "Zvuk"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati elastičnost materijala",
+       "dobar": "Primijeniti Youngov modul elastičnosti materijala i Hookeov zakon"
+      },
+      {
+       "ishod": "Opisati harmonijsko titranje",
+       "dobar": "Analizirati harmonijsko titranje"
+      },
+      {
+       "ishod": "Kvalitativno opisati prisilno, prigušeno titranje i rezonanciju primjenom zakona očuvanja energije na harmonijsko titranje",
+       "dobar": "Primijeniti zakon očuvanja energije na harmonijsko titranje s kvalitativnim opisom prisilnog i prigušenog titranja te rezonancije"
+      },
+      {
+       "ishod": "Kvalitativno opisati nastanak, širenje i vrstu valova",
+       "dobar": "Objasniti nastanak, širenje i vrstu valova"
+      },
+      {
+       "ishod": "Navesti funkciju harmonijskog vala",
+       "dobar": "Analizirati funkciju harmonijskog vala"
+      },
+      {
+       "ishod": "Opisati pojave pri valnom gibanju te nastanak stojnog vala",
+       "dobar": "Objasniti pojave pri valnom gibanju te nastanak stojnog vala"
+      },
+      {
+       "ishod": "Opisati zvuk (frekventni raspon, intenzitet zvuka, razinu zvuka)",
+       "dobar": "Analizirati zvuk (frekventni raspon, intenzitet zvuka, razinu zvuka, zvučno onečišćenje)"
+      },
+      {
+       "ishod": "Opisati Dopplerov učinak",
+       "dobar": "Primijeniti Dopplerov učinak"
+      }
+     ]
+    },
+    {
+     "id": "osnove-harmonijskih-titraja-i-valova-siu2",
+     "naziv": "Elektromagnetsko titranje i valovi",
+     "csvet": 1,
+     "teme": [
+      "Elektromagnetski titraji - LC krug",
+      "Nastanak i rasprostiranje elektromagnetskih valova",
+      "Energijski spektar elektromagnetskog zračenja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati elektromagnetsko titranje",
+       "dobar": "Objasniti nastanak elektromagnetskih titraja"
+      },
+      {
+       "ishod": "Iskazati vlastitu frekvenciju LC kruga",
+       "dobar": "Primijeniti vlastitu frekvenciju LC kruga"
+      },
+      {
+       "ishod": "Navesti razlike između elektromagnetskog i mehaničkog vala",
+       "dobar": "Objasniti razlike između elektromagnetskog i mehaničkog vala"
+      },
+      {
+       "ishod": "Opisati izvore različitog elektromagnetskog zračenja",
+       "dobar": "Analizirati izvore različitog elektromagnetskog zračenja"
+      },
+      {
+       "ishod": "Opisati energijski spektar elektromagnetskog zračenja",
+       "dobar": "Analizirati energijski spektar elektromagnetskog zračenja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energetska-elektronika",
+   "naziv": "Energetska elektronika",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "energetska-elektronika-siu1",
+     "naziv": "Komponente energetske elektronike",
+     "csvet": 1,
+     "teme": [
+      "Komponente energetske elektronike",
+      "Elektroničke istosmjerne i izmjenične sklopke"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati osnovna svojstva pasivnih i aktivnih poluvodičkih komponenti energetske elektronike",
+       "dobar": "Opisati svojstva pasivnih i aktivnih poluvodičkih komponenti energetske elektronike"
+      },
+      {
+       "ishod": "Ispitati ispravnost pasivnih i aktivnih poluvodičkih komponenti energetske elektronike pomoću mjernog instrumenta",
+       "dobar": "Ispitati ispravnost pasivnih i aktivnih poluvodičkih komponenti energetske elektronike pomoću mjernog instrumenta i interpretirati rezultate"
+      }
+     ]
+    },
+    {
+     "id": "energetska-elektronika-siu2",
+     "naziv": "Ispravljači energetske elektronike",
+     "csvet": 2,
+     "teme": [
+      "Osnove ispravljačke tehnike",
+      "Ispravljački transformator",
+      "Jednofazni neupravljivi i upravljivi ispravljač",
+      "Trofazni neupravljivi i upravljivi ispravljač"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti energetski pretvarač s obzirom na valni oblik i ulogu u zadanom sustavu",
+       "dobar": "Odabrati i primijeniti energetski pretvarač s obzirom na valni oblik i ulogu u zadanom sustavu"
+      },
+      {
+       "ishod": "Analizirati način rada, svojstva i primjenu neupravljivih i upravljivih ispravljača napona u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati način rada, svojstva i primjenu neupravljivih i upravljivih ispravljača napona u simulacijskom programu i/ili u stvarnim uvjetima, dodatno istražujući njihove mogućnosti za integraciju obnovljivim izvorima energije"
+      },
+      {
+       "ishod": "Izvršiti mjerenja na neupravljivim i upravljivim ispravljačima napona u simulacijskom programu i/ili u stvarnim uvjetima te interpretirati rezultate",
+       "dobar": "Izvršiti mjerenja na neupravljivim i upravljivim ispravljačima napona u simulacijskom programu i/ili u stvarnim uvjetima te interpretirati rezultate"
+      },
+      {
+       "ishod": "Usporediti izvedbe neupravljivih i upravljivih trofaznih ispravljača napona",
+       "dobar": "Usporediti izvedbe neupravljivih i upravljivih trofaznih ispravljača napona s ciljem identificiranja ključnih prednosti i nedostataka svake vrste ispravljača"
+      }
+     ]
+    },
+    {
+     "id": "energetska-elektronika-siu3",
+     "naziv": "Izmjenjivači, istosmjerni i izmjenični pretvarači",
+     "csvet": 2,
+     "teme": [
+      "Izmjenjivači",
+      "Istosmjerni pretvarači",
+      "Izmjenični pretvarači",
+      "Primjena sklopova energetske elektronike"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati način rada, svojstva i primjenu izmjenjivača u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati način rada, svojstva i širu primjenu izmjenjivača u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Izvršiti mjerenja na izmjenjivačima u simulacijskom programu i/ili u stvarnim uvjetima te interpretirati rezultate",
+       "dobar": "Odabrati različite izmjenjivače i izvršiti mjerenja u simulacijskom programu i/ili u stvarnim uvjetima te precizno interpretirati rezultate"
+      },
+      {
+       "ishod": "Analizirati način rada, svojstva i primjenu istosmjernih i izmjeničnih pretvarača u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati način rada, svojstva i širu primjenu istosmjernih i izmjeničnih pretvarača u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Izvršiti mjerenja na istosmjernim i izmjeničnim pretvaračima u simulacijskom programu i/ili u stvarnim uvjetima te interpretirati rezultate",
+       "dobar": "Odabrati različite istosmjerne i izmjenične pretvarače i izvršiti mjerenja u simulacijskom programu i/ili u stvarnim uvjetima te interpretirati rezultate"
+      },
+      {
+       "ishod": "Primijeniti izmjenjivač u sustav za zadanu namjenu",
+       "dobar": "Primijeniti izmjenjivač u sustav za složeniju zadanu namjenu"
+      },
+      {
+       "ishod": "Primijeniti istosmjerni i izmjenični pretvarač u sustav za zadanu namjenu",
+       "dobar": "Primijeniti istosmjerni i izmjenični pretvarač u sustav za složeniju zadanu namjenu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-automatike-i-regulacije",
+   "naziv": "Osnove automatike i regulacije",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "osnove-automatike-i-regulacije-siu1",
+     "naziv": "Osnove automatike i regulacije",
+     "csvet": 2,
+     "teme": [
+      "Osnove automatike",
+      "Povratna veza",
+      "Regulacijski krug i regulatori"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati proces upravljanja i regulacije u automatiziranim sustavima",
+       "dobar": "Usporediti proces upravljanja i regulacije dva automatizirana sustava"
+      },
+      {
+       "ishod": "Primijeniti povratnu vezu u jednostavnom automatiziranom sustavu za zadanu namjenu u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Primijeniti povratnu vezu u automatiziranom sustavu za zadanu namjenu u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Primijeniti regulator s obzirom na zadanu namjenu",
+       "dobar": "Izabrati i primijeniti regulator s obzirom na zadanu namjenu"
+      },
+      {
+       "ishod": "Pustiti u rad jednostavni automatizirani sustav",
+       "dobar": "Pustiti u rad automatizirani sustav i uskladiti parametre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-optike",
+   "naziv": "Osnove optike",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "osnove-optike-siu1",
+     "naziv": "Geometrijska optika",
+     "csvet": 1,
+     "teme": [
+      "Zakoni geometrijske optike",
+      "Zrcala",
+      "Leće",
+      "Optički uređaji"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati refleksiju svjetlosti",
+       "dobar": "Odrediti položaj, narav i veličinu slike predmeta nastale odbijanjem svjetlosti na ravnom i sfernom zrcalu"
+      },
+      {
+       "ishod": "Opisati lom svjetlosti ravnim dioptrima",
+       "dobar": "Primijeniti zakon loma na ravne dioptre i objašnjenje disperzije svjetlosti"
+      },
+      {
+       "ishod": "Opisati lom svjetlosti pomoću leća",
+       "dobar": "Odrediti položaj, narav i veličinu slike predmeta nastale lomom svjetlosti kroz divergentnu i konvergentnu leću"
+      },
+      {
+       "ishod": "Opisati optičke instrumente",
+       "dobar": "Objasniti nastanak slike kod ljudskog oka, mikroskopa i teleskopa"
+      }
+     ]
+    },
+    {
+     "id": "osnove-optike-siu2",
+     "naziv": "Valna optika",
+     "csvet": 1,
+     "teme": [
+      "Interferencija svjetlosti",
+      "Ogib svjetlosti",
+      "Polarizacija svjetlosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati interferenciju svjetlosti",
+       "dobar": "Analizirati interferenciju na dvjema pukotinama"
+      },
+      {
+       "ishod": "Opisati ogib svjetlosti",
+       "dobar": "Istražiti ogib svjetlosti na pukotinama različitih širina i na optičkoj rešetci"
+      },
+      {
+       "ishod": "Opisati polarizaciju svjetlosti",
+       "dobar": "Primijeniti polarizaciju svjetlosti te Brewsterov zakon"
+      },
+      {
+       "ishod": "Opisati valnu prirodu svjetlosti",
+       "dobar": "Analizirati valna svojstva svjetlosti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjerljiva-svojstva-zvuka-i-svjetlosti",
+   "naziv": "Mjerljiva svojstva zvuka i svjetlosti",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "mjerljiva-svojstva-zvuka-i-svjetlosti-siu1",
+     "naziv": "Mjerljiva svojstva zvuka i svjetlosti",
+     "csvet": 1,
+     "teme": [
+      "Odabrana svojstva zvuka",
+      "Odabrana svojstva svjetlosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izmjeriti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, jakost i glasnoća zvuka)",
+       "dobar": "Odrediti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, jakost i glasnoća zvuka)"
+      },
+      {
+       "ishod": "Izmjeriti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, jakost svjetlosti, svjetlosni tok)",
+       "dobar": "Odrediti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, jakost svjetlosti, svjetlosni tok)"
+      },
+      {
+       "ishod": "Demonstrirati razlaganje i sastavljanje svjetlosti u boje kroz = pokuse",
+       "dobar": "Objasniti razlaganje i sastavljanje svjetlosti u boje kroz pokuse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-modernu-fiziku",
+   "naziv": "Uvod u modernu fiziku",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "uvod-u-modernu-fiziku-siu1",
+     "naziv": "Uvod u modernu fiziku",
+     "csvet": 1,
+     "teme": [
+      "Uvod u valno-čestičnu prirodu svjetlosti i tvari te kvantno-mehanički model atoma.",
+      "Uvod u atomsku jezgru, nuklearne reakcije i primjere primjene Specijalne teorije relativnosti",
+      "Uvod u ionizirajuća zračenja u okolišu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati Stephan-Boltzmannov i Wienov zakon za zračenje crnog tijela",
+       "dobar": "Primijeniti Stephan-Boltzmannov i Wienov zakon za zračenje crnog tijela"
+      },
+      {
+       "ishod": "Opisati fotoelektrični učinak",
+       "dobar": "Objasniti fotoelektrični učinak"
+      },
+      {
+       "ishod": "Opisati de Broglievu hipotezu i difrakciju elektrona, Bohrov i kvantno-mehanički model atoma te stimuliranu emisiju svjetlosti",
+       "dobar": "Objasniti de Broglievu hipotezu i difrakciju elektrona, Bohrov i kvantno-mehanički model atoma te stimuliranu emisiju svjetlosti"
+      },
+      {
+       "ishod": "Navesti temeljne karakteristike atomske jezgre i nuklearnih procesa, uključujući osnovne elemente primjene posljedica postulata specijalne teorije relativnosti",
+       "dobar": "Opisati temeljne karakteristike atomske jezgre i nuklearnih procesa, uključujući osnovne elemente primjene posljedica postulata specijalne teorije relativnosti"
+      },
+      {
+       "ishod": "Opisati karakteristike ionizirajućeg zračenja, njegove detekcije, utjecaja na žive organizme i zaštite te primjenu radioaktivnog zračenja u medicini i industriji",
+       "dobar": "Objasniti karakteristike ionizirajućeg zračenja, njegove detekcije, utjecaja na žive organizme i zaštite te primjenu radioaktivnog zračenja u medicini i industriji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poduzetnistvo-i-marketing",
+   "naziv": "Poduzetništvo i marketing",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "poduzetnistvo-i-marketing-siu1",
+     "naziv": "Poduzetništvo i financijska pismenost",
+     "csvet": 3,
+     "teme": [
+      "Poduzetništvo i poduzetnik",
+      "Poduzetništvo u praksi",
+      "Financijska pismenost",
+      "Planiranje poslovanja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti organiziranje i vođenje poduzeća",
+       "dobar": "Izabrati najvažnije organizacijske jedinice potrebne za osnivanje tvrtke"
+      },
+      {
+       "ishod": "Ustanoviti važnost financijske pismenosti u vlastitom i poslovnom okruženju",
+       "dobar": "Analizirati potrebe financijske pismenosti u vlastitom i poslovnom okruženju"
+      },
+      {
+       "ishod": "Koristiti programski alat za praćenje uspješnosti vlastitog poslovanja",
+       "dobar": "Koristiti programski alat za praćenje uspješnosti vlastitog poslovanja uz grafičku interpretaciju"
+      },
+      {
+       "ishod": "Razlikovati vrste poslovnih subjekata i osnovne propise za otvaranje poslovnog subjekta i poduzetničkog pothvata",
+       "dobar": "Identificirati različite vrste poslovnih subjekata i razlikovati osnovne propise za otvaranje svake vrste poslovnog subjekta poslovnog subjekta i poduzetničkog pothvata"
+      },
+      {
+       "ishod": "Razlikovati poslovnu ideju od start up inovacije",
+       "dobar": "Usporediti poslovnu ideju sa,start up“ inovacijom"
+      },
+      {
+       "ishod": "Kreirati poslovnu ideju, mogućnosti njezinog financiranja/realizacije i izraditi okvirni poslovni plan na temelju poslovne ideje",
+       "dobar": "Razviti poslovnu ideju, mogućnosti za njeno financiranje i realizaciju te izraditi poslovni plan koji uključuje ključne elemente"
+      }
+     ]
+    },
+    {
+     "id": "poduzetnistvo-i-marketing-siu2",
+     "naziv": "Primjena marketinga u malom poduzetništvu",
+     "csvet": 2,
+     "teme": [
+      "Pojam, razvoj i uloga marketinga",
+      "Marketinško istraživanje",
+      "Strategija marketinga",
+      "Marketinške funkcije promocija i oglašivački kanali"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti tržište i prema tome kreirati prikladnu marketinšku kampanju",
+       "dobar": "Učinkovito odraditi segmentaciju tržišta te prema tome kreirati prikladnu marketinšku kampanju"
+      },
+      {
+       "ishod": "Odabrati prikladnu promidžbenu poruku, odrediti misiju i viziju tvrtke te slogan kojim će se poslužiti u oglašivačkoj poruci",
+       "dobar": "Razlikovati prikladne metode promocije odabranog proizvoda/usluga poduzeća i promocijske kanale"
+      },
+      {
+       "ishod": "Primijeniti digitalne alate u provedbi digitalne marketinške kampanje malog poduzeća",
+       "dobar": "Izabrati i primijeniti odgovarajući digitalni alat za digitalnu marketinšku kampanju tvrtke"
+      },
+      {
+       "ishod": "Analizirati rezultate poslovanja nakon provedene odabrane marketinške kampanje",
+       "dobar": "Pratiti i analizirati rezultate poslovanja nakon provedene odabrane marketinške kampanje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-elektroenergetske-sustave-i-zastita",
+   "naziv": "Uvod u elektroenergetske sustave i zaštita",
+   "razred": 2,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "uvod-u-elektroenergetske-sustave-i-zastita-siu1",
+     "naziv": "Uvod u elektroenergetske sustave",
+     "csvet": 2,
+     "teme": [
+      "Uvodno o elektroenergetskom sustavu",
+      "Podsustavi elektroenergetskog sustava",
+      "Naponske razine elektroenergetskog sustava Republike Hrvatske",
+      "Jednopolne sheme elektroenergetskog sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati dijelove elektroenergetskog sustava",
+       "dobar": "Opisati i objasniti uloge podsustava elektroenergetskog sustava"
+      },
+      {
+       "ishod": "Razlikovati standardne nazivne napone mreža i postrojenja u RH",
+       "dobar": "Razlikovati i kategorizirati standardne nazivne napone mreža i postrojenja u RH"
+      },
+      {
+       "ishod": "Razlučiti električne i neelektrične veličine u elektroenergetskim sustavima",
+       "dobar": "Razlučiti i komentirati električne i neelektrične veličine u elektroenergetskim sustavima"
+      },
+      {
+       "ishod": "Analizirati rad elektroenergetskog sustava u stvarnom vremenu i prepoznati probleme",
+       "dobar": "Analizirati rad elektroenergetskog sustava u stvarnom vremenu, prepoznati probleme i ponuditi moguća rješenja"
+      },
+      {
+       "ishod": "Izraditi projekt jednostavnog elektroenergetskog sustava",
+       "dobar": "Izraditi projekt elektroenergetskog sustava"
+      },
+      {
+       "ishod": "Raspraviti o utjecaju elektroenergetskog sustava na okoliš i društvo",
+       "dobar": "Raspraviti o utjecaju elektroenergetskog sustava na okoliš i društvo i ponuditi moguća rješenja"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-elektroenergetske-sustave-i-zastita-siu2",
+     "naziv": "Zaštita u elektroenergetskim sustavima",
+     "csvet": 1,
+     "teme": [
+      "Selektivnost zaštite u elektroenergetskim sustavima",
+      "Relejna zaštita elemenata elektroenergetskog sustava",
+      "Termička zaštita elemenata elektroenergetskog sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlučiti selektivnost zaštite u elektroenergetskim sustavima",
+       "dobar": "Razlučiti selektivnost zaštite u elektroenergetskim sustavima te komentirati značaj iste"
+      },
+      {
+       "ishod": "Primijeniti distantne releje u svrhu zaštite",
+       "dobar": "Objasniti način rada distantnih releja te primijeniti distantne releje u svrhu zaštite"
+      },
+      {
+       "ishod": "Podesiti rad nadstrujnih i podnaponskih releja",
+       "dobar": "Opisati proradu i podesiti rad nadstrujnih i podnaponskih releja"
+      },
+      {
+       "ishod": "Ispitati ispravnost rada elemenata termičke zaštite",
+       "dobar": "Ispitati ispravnost rada elemenata termičke zaštite te iznijeti zaključak o ispravnosti iste"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elektroenergetski-sustavi-i-energija",
+   "naziv": "Elektroenergetski sustavi i energija",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 10,
+   "siu": [
+    {
+     "id": "elektroenergetski-sustavi-i-energija-siu1",
+     "naziv": "Elektrane",
+     "csvet": 3,
+     "teme": [
+      "Uloga i namjena elektrana",
+      "Vrste i podjela elektrana",
+      "Dnevni dijagram opterećenja",
+      "Vozni red elektrane"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati različite vrste generatora u elektranama i istražiti njihove specifične karakteristike",
+       "dobar": "Identificirati i klasificirati različite vrste generatora u elektranama te detaljno istražiti njihove karakteristike"
+      },
+      {
+       "ishod": "Analizirati utjecaj obnovljivih izvora energije na dizajn i rad elektrana",
+       "dobar": "Analizirati sveobuhvatni utjecaj obnovljivih izvora energije na dizajn, konstrukciju i operaciju elektrana"
+      },
+      {
+       "ishod": "Izraditi plan za optimizaciju energetske učinkovitosti elektrane uz korištenje različitih tehnologija",
+       "dobar": "Izraditi plan za optimizaciju energetske učinkovitosti elektrane kroz upotrebu raznovrsnih tehnologija i primjenu inovativnih strategija"
+      },
+      {
+       "ishod": "Istražiti metode za praćenje i upravljanje opterećenjem električne mreže kako bi se osigurala stabilnost i sigurnost napajanja",
+       "dobar": "Istražiti i evaluirati metode za praćenje i upravljanje opterećenjem električne mreže kako bi se osigurala stabilnost i sigurnost napajanja"
+      },
+      {
+       "ishod": "Analizirati i usporediti različite tehnologije za pohranu energije koje se koriste u elektranama",
+       "dobar": "Analizirati i usporediti različite tehnologije za pohranu energije koje se koriste u elektranama, istražujući njihove prednosti, nedostatke i moguće primjene"
+      }
+     ]
+    },
+    {
+     "id": "elektroenergetski-sustavi-i-energija-siu2",
+     "naziv": "Obnovljivi izvori energije u primjeni",
+     "csvet": 3,
+     "teme": [
+      "Sustavi obnovljivih izvora energije",
+      "Priključak obnovljivih izvora energije na elektroenergetski sustav",
+      "Utjecaj obnovljivih izvora energije na okoliš",
+      "Spajanje sustava obnovljivih izvora energije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razmotriti važeće zakonske propise i norme povezane s obnovljivim izvorima energije",
+       "dobar": "Razmotriti i komentirati važeće zakonske propise i norme povezane s obnovljivim izvorima energije"
+      },
+      {
+       "ishod": "Opisati sustave koji koriste obnovljive izvore energije",
+       "dobar": "Opisati sustave koji koriste obnovljive izvore energije te izdvojiti njihove karakteristike"
+      },
+      {
+       "ishod": "Objasniti način priključenja pojedinih sustava obnovljivih izvora energije na elektroenergetsku mrežu",
+       "dobar": "Objasniti način priključenja pojedinih sustava obnovljivih izvora energije na elektroenergetsku mrežu te komentirati redoslijed izvođenja radova"
+      },
+      {
+       "ishod": "Spojiti jednostavan sustav obnovljivih izvora energije za manji objekt prema tehničkoj dokumentaciji",
+       "dobar": "Spojiti sustav obnovljivih izvora energije za manji objekt prema tehničkoj dokumentaciji"
+      },
+      {
+       "ishod": "Analizirati utjecaj obnovljivih izvora energije na okoliš",
+       "dobar": "Analizirati i odrediti utjecaj obnovljivih izvora energije na okoliš"
+      }
+     ]
+    },
+    {
+     "id": "elektroenergetski-sustavi-i-energija-siu3",
+     "naziv": "Električni strojevi i uređaji",
+     "csvet": 4,
+     "teme": [
+      "Građa i princip rada električnih strojeva i uređaja",
+      "Izvedbe i namjene električnih strojeva i uređaja",
+      "Podešavanje brzine vrtnje električnih strojeva",
+      "Pokretanje električnih strojeva i uređaja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti načelo rada električnih uređaja",
+       "dobar": "Nabrojiti glavne zakonitosti i objasniti načelo rada električnih uređaja"
+      },
+      {
+       "ishod": "Razlikovati tehničke podatke električnih strojeva i uređaja",
+       "dobar": "Razlikovati i analizirati tehničke podatke električnih strojeva i uređaja"
+      },
+      {
+       "ishod": "Izraditi i interpretirati tehničku dokumentaciju za električne strojeve (upute za instalaciju, tehničke specifikacije i nacrti)",
+       "dobar": "Izraditi i interpretirati tehničku dokumentaciju za električne strojeve i uređaje (upute za instalaciju, tehničke specifikacije i nacrti)"
+      },
+      {
+       "ishod": "Nacrtati jednopolne i spojne sheme strujnih krugova električnih strojeva i uređaja",
+       "dobar": "Nacrtati i usporediti jednopolne i spojne sheme strujnih krugova električnih strojeva i uređaja"
+      },
+      {
+       "ishod": "Odrediti elemente za instalaciju električnih strojeva i uređaja",
+       "dobar": "Odrediti i komentirati odabrane elemente za instalaciju električnih Iki uređaja Ia i uređaja i"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elektricne-mreze",
+   "naziv": "Električne mreže",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "elektricne-mreze-siu1",
+     "naziv": "Elektroenergetske mreže",
+     "csvet": 2,
+     "teme": [
+      "Vrste i podjela elektroenergetskih mreža",
+      "Nadomjesni modeli elemenata elektroenergetskih mreža",
+      "Proračun tokova snaga",
+      "Kratki spoj u elektroenergetskim mrežama"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati naponske razine i namjene elektroenergetskih mreža",
+       "dobar": "Razlikovati naponske razine i namjene elektroenergetskih mreža"
+      },
+      {
+       "ishod": "Razlikovati jednopolne sheme elektroenergetskih mreža",
+       "dobar": "Razlikovati jednopolne sheme elektroenergetskih mreža te komentirati njihove značajke"
+      },
+      {
+       "ishod": "Prikazati nadomjesne modele elemenata elektroenergetskih mreža",
+       "dobar": "Prikazati i komentirati nadomjesne modele elemenata elektroenergetskih mreža"
+      },
+      {
+       "ishod": "Izvršiti proračune tijekova snaga elektroenergetskih mreža",
+       "dobar": "Izvršiti proračune tijekova snaga elektroenergetskih mreža te analizirati dobivene rezultate"
+      },
+      {
+       "ishod": "Protumačiti stanja kratkog spoja elektroenergetskih mreža",
+       "dobar": "Protumačiti stanja kratkog spoja elektroenergetskih mreža te objasniti električne prilike u mreži pri pojavi kvara"
+      }
+     ]
+    },
+    {
+     "id": "elektricne-mreze-siu2",
+     "naziv": "Osnove električnih rasklopnih postrojenja",
+     "csvet": 1,
+     "teme": [
+      "Klasifikacija električnih rasklopnih postrojenja",
+      "Primarna i sekundarna oprema rasklopnog postrojenja",
+      "Sustavi uzemljenja i zaštite u rasklopnom postrojenju"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti rad elemenata i komponenata električnih rasklopnih postrojenja",
+       "dobar": "Opisati rad i objasniti ulogu elemenata i komponenata električnih rasklopnih postrojenja"
+      },
+      {
+       "ishod": "Protumačiti sheme spoja električnih rasklopnih postrojenja =",
+       "dobar": "Protumačiti sheme spoja električnih rasklopnih postrojenja te razlikovati visokonaponska, srednjenaponska i niskonaponska električna rasklopna postrojenja"
+      },
+      {
+       "ishod": "Primijeniti zaštitu i tri zone sigurnosti u električnim rasklopnim postrojenjima",
+       "dobar": "Odrediti i primijeniti zaštitu i tri zone sigurnosti na modelu/realnoj situaciji električnog rasklopnog postrojenja"
+      }
+     ]
+    },
+    {
+     "id": "elektricne-mreze-siu3",
+     "naziv": "Niskonaponske mreže",
+     "csvet": 2,
+     "teme": [
+      "Postavljanje niskonaponskih mreža",
+      "Priključenje potrošača na niskonaponsku mrežu",
+      "Sklopni aparati niskog napona"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati sustav postavljanja niskonaponskih mreža",
+       "dobar": "Opisati sustav postavljanja niskonaponskih mreža te odrediti redoslijed postavljanja niskonaponskih mreža"
+      },
+      {
+       "ishod": "Odrediti karakteristike niskonaponskih razdjelnih sustava",
+       "dobar": "Odrediti i komentirati karakteristike niskonaponskih razdjelnih sustava"
+      },
+      {
+       "ishod": "Razlikovati načine rada sklopnih aparata niskog napona",
+       "dobar": "Razlikovati načine rada i podjelu sklopnih aparata niskog napona"
+      },
+      {
+       "ishod": "Izvršiti priključenje potrošača na niskonaponsku mrežu",
+       "dobar": "Objasniti načine i izvršiti priključenje potrošača na niskonaponsku mrežu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ispitivanje-i-odrzavanje-elektrana-i-elektricnih-mreza",
+   "naziv": "Ispitivanje i održavanje elektrana i električnih mreža",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 10,
+   "siu": [
+    {
+     "id": "ispitivanje-i-odrzavanje-elektrana-i-elektricnih-mreza-siu1",
+     "naziv": "Ispitivanje i održavanje elektrana",
+     "csvet": 5,
+     "teme": [
+      "Priključenje elektrane na mrežu elektroenergetskog sustava",
+      "Regulacija snage i frekvencije elektrane",
+      "Pogonska stanja generatora u elektrani"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati uvjete za priključak elektrane na elektroenergetsku mrežu",
+       "dobar": "Analizirati uvjete za priključak elektrane na elektroenergetsku mrežu i objasniti njihovu važnost"
+      },
+      {
+       "ishod": "Sudjelovati u priključenju elektrane na elektroenergetsku mrežu na modelu",
+       "dobar": "Sudjelovati u priključenju elektrane na elektroenergetsku mrežu na modelu te provjeriti kvalitetu izvedenih radnji"
+      },
+      {
+       "ishod": "Izvršiti regulaciju snage i frekvencije elektrane",
+       "dobar": "Izvršiti regulaciju snage i frekvencije elektrane i komentirati postupke regulacije"
+      },
+      {
+       "ishod": "Primijeniti zakon raspodjele opterećenja na generatore u elektrani",
+       "dobar": "Primijeniti i komentirati zakon raspodjele opterećenja na generatore u elektrani"
+      },
+      {
+       "ishod": "Održavati pogonsko stanje elektrane",
+       "dobar": "Održavati pogonsko stanje elektrane na modelu te voditi pisanu dokumentaciju održavanja"
+      }
+     ]
+    },
+    {
+     "id": "ispitivanje-i-odrzavanje-elektrana-i-elektricnih-mreza-siu2",
+     "naziv": "Ispitivanje i održavanje električnih mreža",
+     "csvet": 5,
+     "teme": [
+      "Praćenje rada električnih mreža",
+      "Klasifikacija kvarova električne mreže",
+      "Faktori pouzdanosti i sigurnosti električnih mreža",
+      "Uređaji besprekidnog napajanja (UPS uređaji)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Interpretirati karakteristične veličine za praćenje rada električnih mreža",
+       "dobar": "Navesti nazive i interpretirati karakteristične veličine za praćenje rada električnih mreža"
+      },
+      {
+       "ishod": "Utvrditi kvarove na elementima električnih mreža",
+       "dobar": "Utvrditi i klasificirati kvarove na elementima električnih mreža"
+      },
+      {
+       "ishod": "Odrediti pokazatelje pouzdanosti i stabilnosti električnih mreža",
+       "dobar": "Odrediti pokazatelje pouzdanosti i stabilnosti električnih mreža te komentirati njihove vrijednosti"
+      },
+      {
+       "ishod": "Prilagoditi parametre mreža za postizanje većeg stupnja pouzdanosti i stabilnosti",
+       "dobar": "Prilagoditi parametre mreža za postizanje većeg stupnja pouzdanosti i stabilnosti te objasniti promjene"
+      },
+      {
+       "ishod": "Primijeniti neprekidno napajanje potrošača u slučaju poremećaja u radu električnih mreža",
+       "dobar": "Primijeniti neprekidno napajanje potrošača u slučaju poremećaja u radu električnih mreža te analizirati rad postrojenja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "automatizacija-i-upravljanje-u-elektroenergetskih-sustavima",
+   "naziv": "Automatizacija i upravljanje u elektroenergetskih sustavima",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "automatizacija-i-upravljanje-u-elektroenergetskih-sustavima-siu1",
+     "naziv": "Automatizacija u elektroenergetskim sustavima",
+     "csvet": 2,
+     "teme": [
+      "Vrste vjetroelektrana",
+      "Automatsko upravljanje postrojenjem",
+      "Automatizacija sekundarnih sustava postrojenja",
+      "Pouzdanost i sigurnost automatiziranih sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Istražiti primjenu automatizacije u elektroenergetskim sustavima",
+       "dobar": "Istražiti i opisati primjenu automatizacije u elektroenergetskim sustavima"
+      },
+      {
+       "ishod": "Objasniti automatsko upravljanje postrojenjem i sekundarnim sustavima",
+       "dobar": "Objasniti automatsko upravljanje postrojenjem i sekundarnim sustavima te komentirati značajke"
+      },
+      {
+       "ishod": "Izvršiti parametrizaciju i konfiguriranje sustava elektroenergetskog postrojenja",
+       "dobar": "Izvršiti parametrizaciju i konfiguriranje sustava elektroenergetskog postrojenja Ima proračunom z potrebnih: parametara"
+      },
+      {
+       "ishod": "Primijeniti modele regulacije u svrhu poboljšanja brzine odziva i pouzdanosti sustava",
+       "dobar": "Primijeniti modele regulacije u svrhu poboljšanja brzine odziva i pouzdanosti sustava te protumačiti primjene istih"
+      },
+      {
+       "ishod": "Integrirati regulatore u strukturu elektroenergetskih sustava",
+       "dobar": "Integrirati regulatore u strukturu elektroenergetskih sustava te ispitati njihovu funkcionalnost"
+      }
+     ]
+    },
+    {
+     "id": "automatizacija-i-upravljanje-u-elektroenergetskih-sustavima-siu2",
+     "naziv": "Upravljanje u elektroenergetskim sustavima",
+     "csvet": 3,
+     "teme": [
+      "Podjele upravljanja elektroenergetskim sustavima",
+      "Stupnjevi automatizacije elektroenergetskog sustava",
+      "Programirljivi logički kontroleri",
+      "SCADA sustavi u automatizaciji"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Usporediti složene sustave automatskog upravljanja i regulacije",
+       "dobar": "Usporediti i komentirati složene sustave automatskog upravljanja i regulacije"
+      },
+      {
+       "ishod": "Primijeniti programirljivi logički kontroler za upravljanje elektroenergetskim sustavima",
+       "dobar": "Primijeniti programirljivi logički kontroler za upravljanje elektroenergetskim sustavima te analizirati ljestvičasti dijagram programiranja"
+      },
+      {
+       "ishod": "Opisati način rada SCADA sustava u elektroenergetskim sustavima",
+       "dobar": "Opisati način rada SCADA sustava u elektroenergetskim sustavima te istaknuti njegove karakteristike"
+      },
+      {
+       "ishod": "Programirati jednostavan SCADA sustav u elektroenergetskim sustavima",
+       "dobar": "Programirati jednostavan SCADA sustav u elektroenergetskim sustavima i objasniti njegovo upravljanje daljinski i/ili lokalno"
+      },
+      {
+       "ishod": "Pokrenuti SCADA sustav u elektroenergetskim sustavima",
+       "dobar": "Pokrenuti SCADA sustav u elektroenergetskim sustavima te ispitati njegovu funkcionalnost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pametni-sustavi-rasvjete",
+   "naziv": "Pametni sustavi rasvjete",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "pametni-sustavi-rasvjete-siu1",
+     "naziv": "Osnove električne rasvjete",
+     "csvet": 2,
+     "teme": [
+      "Standardi i zakoni u sustavu električne rasvjete",
+      "Rasvjetna tijela",
+      "Priprema rasvjetnih tijela za ugradnju"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Interpretirati zakonsku regulativu sustava električne rasvjete unutar objekata i/ili postrojenja",
+       "dobar": "Interpretirati zakonsku regulativu sustava električne rasvjete unutar objekata i postrojenja"
+      },
+      {
+       "ishod": "Razlikovati vrste i svojstva rasvjetnih tijela",
+       "dobar": "Razlikovati i analizirati vrste i svojstva rasvjetnih tijela"
+      },
+      {
+       "ishod": "Pripremiti rasvjetna tijela za ugradnju",
+       "dobar": "Pripremiti i ispitati ispravnost rasvjetna tijela za ugradnju"
+      }
+     ]
+    },
+    {
+     "id": "pametni-sustavi-rasvjete-siu2",
+     "naziv": "Pametni sustavi rasvjete",
+     "csvet": 3,
+     "teme": [
+      "Elementi pametnog sustava rasvjete",
+      "Simulacija sustava rasvjete",
+      "Postavljanje pametnih sustava rasvjete"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati elemente pametnog sustava rasvjete",
+       "dobar": "Razlikovati i objasniti elemente pametnog sustava rasvjete"
+      },
+      {
+       "ishod": "Integrirati parametre rasvjetnih tijela u plan,pametnih“ (IoT) instalacija krajnjem korisniku",
+       "dobar": "Odrediti i integrirati parametre rasvjetnih tijela u plan »pametnih“ (IloT) instalacija krajnjem korisniku"
+      },
+      {
+       "ishod": "Osmisliti simulaciju sustava rasvjete za konkretnu lokaciju uz izračun troška investicije",
+       "dobar": "Osmisliti simulaciju sustava rasvjete za dvije konkretne lokacije uz izračun troška investicije"
+      },
+      {
+       "ishod": "Spojiti sheme sustava rasvjete",
+       "dobar": "Spojiti sheme sustava rasvjete i ispitati način rada"
+      },
+      {
+       "ishod": "Postaviti pametni sustav rasvjete",
+       "dobar": "Postaviti pametni sustav rasvjete te ispitati njihovu funkcionalnost"
+      },
+      {
+       "ishod": "Upravljati pametnim sustavom rasvjete",
+       "dobar": "Upravljati pametnim sustavom rasvjete i navesti moguća poboljšanja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ucinkovitost-i-kontrola-elektricne-energije",
+   "naziv": "Učinkovitost i kontrola električne energije",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "ucinkovitost-i-kontrola-elektricne-energije-siu1",
+     "naziv": "Energetska učinkovitost",
+     "csvet": 2,
+     "teme": [
+      "Energetska učinkovitost objekta",
+      "Sustavi potrošnje električne energije objekta",
+      "Mjere povećanja energetske učinkovitosti objekta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati mjere povećanja energetske učinkovitosti sustava potrošnje električne energije u zgradama",
+       "dobar": "Opisati i prezentirati mjere povećanja energetske učinkovitosti sustava potrošnje električne energije u zgradama"
+      },
+      {
+       "ishod": "Analizirati sustave potrošnje električne energije zgrade u svrhu poboljšanja energetske učinkovitosti",
+       "dobar": "Analizirati sustave potrošnje električne energije zgrade u svrhu poboljšanja energetske učinkovitosti te iznijeti zaključke"
+      },
+      {
+       "ishod": "Izmjeriti električne veličine bitne za analizu potrošnje električne energije u zgradama",
+       "dobar": "Izmjeriti električne veličine bitne za analizu potrošnje električne energije u zgradama i komentirati dobivene vrijednosti"
+      },
+      {
+       "ishod": "Odrediti mjere povećanja energetske učinkovitosti sustava potrošnje električne energije određene zgrade",
+       "dobar": "Odrediti mjere povećanja energetske učinkovitosti sustava potrošnje električne energije određene zgrade te implementirati iste"
+      }
+     ]
+    },
+    {
+     "id": "ucinkovitost-i-kontrola-elektricne-energije-siu2",
+     "naziv": "Pomoćni izvori električne energije",
+     "csvet": 2,
+     "teme": [
+      "Vrste pomoćnih izvora električne energije",
+      "Sustavi pomoćnih izvora električne energije",
+      "Spremnici za pohranu električne energije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti ulogu i navesti vrste pomoćnih izvora električne energije",
+       "dobar": "Objasniti ulogu i razlikovati vrste pomoćnih izvora električne energije"
+      },
+      {
+       "ishod": "Spojiti i pokrenuti sustav baziran na pomoćnom izvoru električne energije",
+       "dobar": "Spojiti i pokrenuti sustav baziran na pomoćnom izvoru električne energije te analizirati njegovu funkcionalnost"
+      },
+      {
+       "ishod": "Utvrditi pojave vezane uz punjenje, pražnjenje i održavanje spremnika električne energije",
+       "dobar": "Utvrditi pojave vezane uz punjenje, pražnjenje i održavanje spremnika električne energije na različitim vrstama pomoćnih izvora energije te izvesti zaključak"
+      }
+     ]
+    },
+    {
+     "id": "ucinkovitost-i-kontrola-elektricne-energije-siu3",
+     "naziv": "Kontrola kvalitete električne energije",
+     "csvet": 2,
+     "teme": [
+      "Norme u opskrbi električnom energijom",
+      "Stabilnost u opskrbi električnom energijom",
+      "Protokoli kontrole i mjerenja električne energije",
+      "Metode utvrđivanja kvalitete električne energije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti zahtjeve za kvalitetu električne energije",
+       "dobar": "Tumačiti zahtjeve za kvalitetu električne energije"
+      },
+      {
+       "ishod": "Objasniti statičku i dinamičku stabilnost opskrbe električnom energijom",
+       "dobar": "Prezentirati statičku i dinamičku stabilnost opskrbe električnom energijom"
+      },
+      {
+       "ishod": "Razlikovati kriterije pouzdanosti i kvalitete električne energije",
+       "dobar": "Usporediti kriterije pouzdanosti i kvalitete električne energije"
+      },
+      {
+       "ishod": "Usporediti metode i načine određivanja kvalitete električne energije",
+       "dobar": "Analizirati metode i načine određivanja kvalitete električne energije"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "obnovljivi-izvori-energije-u-elektroenergetskom-sustavu",
+   "naziv": "Obnovljivi izvori energije u elektroenergetskom sustavu",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 9,
+   "siu": [
+    {
+     "id": "obnovljivi-izvori-energije-u-elektroenergetskom-sustavu-siu1",
+     "naziv": "Instalacija sustava sunčeve energije",
+     "csvet": 3,
+     "teme": [
+      "Dijelovi sustava sunčeve energije",
+      "Priključenje sustava sunčeve energije",
+      "Puštanje u rad sustava sunčeve energije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ugraditi sustav sunčeve energije na ravnom i/ili kosom krovu uz nadzor",
+       "dobar": "Ugraditi sustav sunčeve energije na ravnom i/ili kosom krovu uz nadzor i interpretaciju tehničke dokumentacije"
+      },
+      {
+       "ishod": "Povezati elemente sustava sunčeve energije",
+       "dobar": "Povezati elemente sustava sunčeve energije i provjeriti ispravnost spojeva"
+      },
+      {
+       "ishod": "Spojiti sustav sunčeve energije na novi ili postojeći sustav",
+       "dobar": "Spojiti sustav sunčeve energije na novi ili postojeći sustav"
+      },
+      {
+       "ishod": "Sudjelovati u puštanju sustava sunčeve energije u rad",
+       "dobar": "Sudjelovati u puštanju sustava sunčeve energije u rad te ispitati ispravnost rada sustava"
+      }
+     ]
+    },
+    {
+     "id": "obnovljivi-izvori-energije-u-elektroenergetskom-sustavu-siu2",
+     "naziv": "Priključenje obnovljivih izvora energije u elektroenergetski sustav",
+     "csvet": 3,
+     "teme": [
+      "Tehnički zahtjevi za priključenje obnovljivih izvora energije",
+      "Priključivanje obnovljivih izvora energije na elektroenergetsku mrežu",
+      "Utjecaj priključenja obnovljivih izvora energije na električne parametre elektroenergetske mreže",
+      "Pouzdanost mreže za različite vrste priključenih obnovljivih izvora energije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Istražiti tehničke zahtjeve za priključenje obnovljivih izvora energije u elektroenergetsku mrežu",
+       "dobar": "Istražiti i komentirati tehničke zahtjeve za priključenje obnovljivih izvora energije na elektroenergetsku mrežu"
+      },
+      {
+       "ishod": "Sudjelovati u priključivanju jednostavnog sustava obnovljivih izvora energije u elektroenergetsku mrežu (pod nadzorom)",
+       "dobar": "Sudjelovati u priključivanju sustava obnovljivih izvora energije u elektroenergetsku mrežu (pod nadzorom)"
+      },
+      {
+       "ishod": "Procijeniti utjecaj priključenja obnovljivih izvora energije na električne parametre elektroenergetske mreže",
+       "dobar": "Procijeniti utjecaj priključenja obnovljivih izvora energije na električne parametre elektroenergetske mreže te komentirati zaključak"
+      },
+      {
+       "ishod": "Usporediti pouzdanost opskrbe mreže za različite vrste priključenih obnovljivih izvora energije",
+       "dobar": "Usporediti pouzdanost opskrbe mreže za različite vrste priključenih obnovljivih izvora energije te analizirati dobivene rezultate"
+      }
+     ]
+    },
+    {
+     "id": "obnovljivi-izvori-energije-u-elektroenergetskom-sustavu-siu3",
+     "naziv": "Upravljanje obnovljivim izvorima energije",
+     "csvet": 3,
+     "teme": [
+      "Sinkronizacija obnovljivih izvora energije na elektroenergetske sustave",
+      "Električni parametri obnovljivih izvora energije",
+      "Režimi rada obnovljivih izvora energije",
+      "Utjecaj obnovljivih izvora energije na elektroenergetsku mrežu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Provesti sinkronizaciju obnovljivih izvora energije na elektroenergetske sustave",
+       "dobar": "Prilagoditi parametre i provesti sinkronizaciju obnovljivih izvora energije na elektroenergetske sustave"
+      },
+      {
+       "ishod": "Povezati utjecaj promjena ulaznih energija na električne parametre obnovljivih izvora energije",
+       "dobar": "Povezati utjecaj promjena ulaznih energija na električne parametre obnovljivih izvora energije te komentirati zapažanja"
+      },
+      {
+       "ishod": "Ustanoviti režime rada obnovljivih izvora energije",
+       "dobar": "Ustanoviti i razlikovati režime rada obnovljivih izvora energije"
+      },
+      {
+       "ishod": "Prilagoditi električne parametre obnovljivih izvora energije mrežnim zahtjevima",
+       "dobar": "Prilagoditi i opisati električne parametre obnovljivih izvora energije mrežnim zahtjevima"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iot-i-sustavi-pametnih-instalacija",
+   "naziv": "IoT i sustavi pametnih instalacija",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 9,
+   "siu": [
+    {
+     "id": "iot-i-sustavi-pametnih-instalacija-siu1",
+     "naziv": "Senzori i aktuatori",
+     "csvet": 2,
+     "teme": [
+      "Senzori",
+      "Aktuatori",
+      "Povezivanje senzora i aktuatora na procesorsku jedinicu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati karakteristike senzora za projektni zadatak (mjerni raspon, radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati karakteristike senzora za projektni zadatak (mjerni raspon, radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Odabrati aktuatore za projektni zadatak (radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati aktuatore za projektni zadatak (radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka",
+       "dobar": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka i analizirati dobivene rezultate"
+      },
+      {
+       "ishod": "Kalibrirati senzore i aktuatore prema projektnom zadatku",
+       "dobar": "Kalibrirati senzore i aktuatore prema projektnom zadatku i analizirati dobivene rezultate"
+      }
+     ]
+    },
+    {
+     "id": "iot-i-sustavi-pametnih-instalacija-siu2",
+     "naziv": "Internet stvari (IoT)",
+     "csvet": 3,
+     "teme": [
+      "Arhitektura Interneta stvari",
+      "Komunikacijski protokoli IoT uređaji IoT sustav alarmiranja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti arhitekturu Interneta stvari (IoT) i njegove značajke",
+       "dobar": "Usporediti arhitekture i značajke Interneta stvari"
+      },
+      {
+       "ishod": "Opisati interakciju između sklopovske i programske potpore u IoT uređajima na primjerima",
+       "dobar": "Razlikovati načine interakcije između sklopovske i programske potpore u IoT uređajima na primjerima"
+      },
+      {
+       "ishod": "Odabrati komunikacijski protokol IoT sustava s obzirom na zadanu namjenu",
+       "dobar": "Primijeniti komunikacijske protokole IoT sustava s obzirom na zadanu namjenu"
+      },
+      {
+       "ishod": "Upravljati IoT uređajem na zadanom primjeru iz projektnog zadatka",
+       "dobar": "Upravljati IoT uređajem na zadanom primjeru iz projektnog zadatka s dodatnim funkcionalnostima"
+      },
+      {
+       "ishod": "Izraditi sustav alarmiranja IoT uređaja",
+       "dobar": "Povezati sustave alarmiranja IoT uređaja"
+      }
+     ]
+    },
+    {
+     "id": "iot-i-sustavi-pametnih-instalacija-siu3",
+     "naziv": "Sustavi pametnih instalacija i upravljanje",
+     "csvet": 4,
+     "teme": [
+      "Dizajniranje sustava pametnih instalacija",
+      "Programiranje u sustavu pametnih instalacija",
+      "Upravljanje sustavom pametnih instalacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati prednosti pametnih instalacija u odnosu na klasične (tradicionalne) instalacije",
+       "dobar": "Analizirati prednosti pametnih instalacija u odnosu na klasične (tradicionalne) instalacije"
+      },
+      {
+       "ishod": "Razlikovati mrežne topologije i komunikacijske modele različitih sustava pametnih instalacija",
+       "dobar": "Razlikovati i odrediti mrežne topologije i komunikacijske modele različitih sustava pametnih instalacija"
+      },
+      {
+       "ishod": "Odrediti osnovne tehničke parametre i komponente potrebne za dizajniranje sustava pametne instalacije",
+       "dobar": "Odrediti tehničke parametre i komponente potrebne za dizajniranje sustava pametne instalacije"
+      },
+      {
+       "ishod": "Postaviti podsustave u sustavu pametnih instalacija",
+       "dobar": "Postaviti podsustave u sustavu pametnih instalacija te komentirati značajke"
+      },
+      {
+       "ishod": "Programirati rad podsustava u sustavu pametnih instalacija",
+       "dobar": "Programirati rad podsustava u sustavu pametnih instalacija te analizirati rad"
+      },
+      {
+       "ishod": "Upravljati radom sustava pametnih instalacija",
+       "dobar": "Upravljati radom sustava pametnih instalacija te ispitati njihovu funkcionalnost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "posebna-elektroenergetska-postrojenja",
+   "naziv": "Posebna elektroenergetska postrojenja",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Elektroenergetika",
+   "csvet": 9,
+   "siu": [
+    {
+     "id": "posebna-elektroenergetska-postrojenja-siu1",
+     "naziv": "Elektroenergetske instalacije",
+     "csvet": 2,
+     "teme": [
+      "Uvod u elektroenergetske instalacije",
+      "Podjela elektroenergetskih instalacija prema mjestu primjene",
+      "Elementi elektroenergetskih instalacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti vrste elektroenergetskih instalacija prema mjestu primjene",
+       "dobar": "Objasniti vrste elektroenergetskih instalacija prema mjestu primjene te komentirati značajke pojedine izvedbe"
+      },
+      {
+       "ishod": "Razlikovati elemente elektroenergetskih instalacija za električnu rasvjetu, elektromotorni pogon, elektrotermičke potrošače i elektrokemijske uređaje",
+       "dobar": "Razlikovati elemente elektroenergetskih instalacija za električnu rasvjetu, elektromotorni pogon, elektrotermičke potrošače i elektrokemijske uređaje"
+      },
+      {
+       "ishod": "Postaviti elektroenergetsku instalaciju",
+       "dobar": "Postaviti elektroenergetsku instalaciju i utvrditi njezinu funkcionalnost:"
+      }
+     ]
+    },
+    {
+     "id": "posebna-elektroenergetska-postrojenja-siu2",
+     "naziv": "Kogeneracijski sustavi",
+     "csvet": 3,
+     "teme": [
+      "Rad kogeneracijskog procesa",
+      "Dijelovi kogeneracijskih sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Definirati kogeneracijski sustav",
+       "dobar": "Definirati kogeneracijski sustav i istaknuti njegovu ulogu"
+      },
+      {
+       "ishod": "Opisati kogeneracijski proces",
+       "dobar": "Opisati kogeneracijski proces i opisati njegove značajke"
+      },
+      {
+       "ishod": "Raščlaniti kogeneracijske sustave",
+       "dobar": "Raščlaniti kogeneracijske sustave i analizirati ulogu pojedinog dijela"
+      },
+      {
+       "ishod": "Izraditi projektni rad na temu kogeneracijskog sustava",
+       "dobar": "Izraditi projektni rad na temu kogeneracijskog sustava te ga izložiti"
+      }
+     ]
+    },
+    {
+     "id": "posebna-elektroenergetska-postrojenja-siu3",
+     "naziv": "Industrijska elektroenergetska postrojenja",
+     "csvet": 2,
+     "teme": [
+      "Osnovni elementi industrijskih energetskih postrojenja",
+      "Sustavi za nadzor i monitoring industrijskih energetskih postrojenja",
+      "Ispitivanja uređaja i opreme u industrijskim elektroenergetskim postrojenjima",
+      "Uzroci i načini otklanjanja kvarova u industrijskim elektroenergetskim postrojenjima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati strukturu industrijskog elektroenergetskog postrojenja i izdvojiti osnovne dijelove",
+       "dobar": "Razlikovati i opisati strukturu industrijskog elektroenergetskog postrojenja i izdvojiti osnovne dijelove"
+      },
+      {
+       "ishod": "Izdvojiti osnovne dijelove industrijskog elektroenergetskog postrojenja",
+       "dobar": "Izdvojiti dijelove industrijskog elektroenergetskog postrojenja"
+      },
+      {
+       "ishod": "Analizirati elektroenergetski i upravljački sustav industrijskog elektroenergetskog postrojenja",
+       "dobar": "Analizirati elektroenergetski i upravljački sustav industrijskog elektroenergetskog postrojenja i usporediti ga sa sličnim"
+      },
+      {
+       "ishod": "Istražiti utjecaj kvarova u industrijskom elektroenergetskom postrojenju",
+       "dobar": "Istražiti utjecaj kvarova u industrijskom elektroenergetskom postrojenju i predložiti rješenje"
+      }
+     ]
+    },
+    {
+     "id": "posebna-elektroenergetska-postrojenja-siu4",
+     "naziv": "Specijalna elektroenergetska postrojenja",
+     "csvet": 2,
+     "teme": [
+      "Vrste specijalnih elektroenergetskih postrojenja",
+      "Postrojenja za električnu vuču",
+      "Specijalna elektroenergetska postrojenja",
+      "Elektroenergetski sustavi na brodovima",
+      "Mjerenja i upravljanje specijalnim elektroenergetskim postrojenjima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati strukturu i dijelove specijalnih elektroenergetskih postrojenja (željezničkih, rudarskih, brodskih i privremenih)",
+       "dobar": "Razlikovati i opisati strukturu i dijelove specijalnih elektroenergetskih postrojenja (željezničkih, rudarskih, brodskih i privremenih)"
+      },
+      {
+       "ishod": "Izdvojiti osnovne dijelove specijalnih elektroenergetskih postrojenja",
+       "dobar": "Izdvojiti dijelove specijalnih elektroenergetskih postrojenja"
+      },
+      {
+       "ishod": "Analizirati elektroenergetski sustav specijalnih elektroenergetskih postrojenja",
+       "dobar": "Analizirati elektroenergetski sustav specijalnih elektroenergetskih postrojenja i usporediti ga sa sličnim"
+      },
+      {
+       "ishod": "Opisati upravljački sustav specijalnih elektroenergetskih postrojenja",
+       "dobar": "Opisati upravljački sustav specijalnih elektroenergetskih postrojenja i navesti elemente"
+      },
+      {
+       "ishod": "Istražiti utjecaj kvarova u specijalnom energetskom postrojenju",
+       "dobar": "Istražiti utjecaj kvarova u specijalnom energetskom postrojenju i predložiti rješenje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-elektricne-strojeve",
+   "naziv": "Uvod u električne strojeve",
+   "razred": 2,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "uvod-u-elektricne-strojeve-siu1",
+     "naziv": "Uvod u električne strojeve",
+     "csvet": 3,
+     "teme": [
+      "Konstrukcija i načelo rada električnih strojeva",
+      "Mjerenje električnih i neelektričnih veličina električnih strojeva u različitim režimima rada.",
+      "Regulacija napona i frekvencije generatora.",
+      "Pokretanje i regulacija brzine vrtnje elektromotora.",
+      "Spajanje energetskih i upravljačkih strujnih krugova elektromotora"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi i interpretirati tehničku dokumentaciju za električne strojeve (upute za instalaciju, tehničke specifikacije i nacrti) =",
+       "dobar": "Izraditi i interpretirati tehničku dokumentaciju za električne strojeve (upute za instalaciju, tehničke specifikacije i nacrti)"
+      },
+      {
+       "ishod": "Razlikovati tehničke podatke električnih strojeva",
+       "dobar": "Objasniti i analizirati podatke na natpisnoj pločici stroja"
+      },
+      {
+       "ishod": "Nacrtati jednopolne i spojne sheme strujnih krugova električnih strojeva",
+       "dobar": "Osmisliti i nacrtati jednopolne i spojne sheme energetskih i upravljačkih strujnih krugova za upravljanje elektromotorima"
+      },
+      {
+       "ishod": "Izvesti spajanje električnih strojeva na električnu mrežu",
+       "dobar": "Odabrati elemente spajanja i prema shemi povezati ih na mrežu."
+      },
+      {
+       "ishod": "Izmjeriti električne i neelektrične veličine na električnom stroju",
+       "dobar": "Izmjeriti i interpretirati rezultate mjerenja na električnom stroju"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ispitivanje-i-zastita-elektricnih-strojeva",
+   "naziv": "Ispitivanje i zaštita električnih strojeva",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 13,
+   "siu": [
+    {
+     "id": "ispitivanje-i-zastita-elektricnih-strojeva-siu1",
+     "naziv": "Ispitivanje transformatora",
+     "csvet": 2,
+     "teme": [
+      "Građa i vrste transformatora",
+      "Pokus praznog hoda i kratkog spoja transformatora",
+      "Grupe spoja trofaznih transformatora",
+      "Ispitivanje transformatora"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti građu i načelo rada jednofaznog i trofaznog transformatora",
+       "dobar": "Razlikovati i objasniti ulogu pojedinih konstrukcijskih elemenata jednofaznog i trofaznog transformatora"
+      },
+      {
+       "ishod": "Izvesti spajanje jednofaznog i trofaznog transformatora prema zadanim shemama",
+       "dobar": "Izvesti spajanje i analizirati rezultate mjerenja jednofaznih i trofaznih transformator prema zadanim shemama"
+      },
+      {
+       "ishod": "Odabrati odgovarajuće mjerne uređaje i izmjeriti karakteristične veličine transformatora u različitim pogonskim stanjima",
+       "dobar": "Analizirati izmjerene karakteristične veličine transformatora u različitim pogonskim stanjima"
+      },
+      {
+       "ishod": "Ispitati ispravnost i prema potrebi provesti otklanjanje kvara transformatora",
+       "dobar": "Ispitati ispravnost i prema potrebi otkloniti kvar transformatora te objasniti postupak otklanjanja kvara"
+      }
+     ]
+    },
+    {
+     "id": "ispitivanje-i-zastita-elektricnih-strojeva-siu2",
+     "naziv": "Ispitivanje generatora",
+     "csvet": 2,
+     "teme": [
+      "Načelo rada sinkronog generatora",
+      "Ispitivanje GANI generatora"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti načelo rada sinkronog generatora",
+       "dobar": "Razlikovati i objasniti ulogu pojedinih konstrukcijskih elemenata sinkronog generatora"
+      },
+      {
+       "ishod": "Provesti priključenje i pokretanje sinkronog generatora",
+       "dobar": "Provesti priključenje i pokretanje sinkronog generatora prema zadanoj shemi"
+      },
+      {
+       "ishod": "Odabrati odgovarajuće mjerne uređaje i izmjeriti karakteristične veličine u različitim pogonskim stanjima sinkronog generatora",
+       "dobar": "Analizirati izmjerene karakteristične veličine u različitim pogonskim stanjima sinkronog generatora"
+      },
+      {
+       "ishod": "Utvrditi ispravnost i prema potrebi provesti otklanjanje kvara sinkronog generatora",
+       "dobar": "Ispitati ispravnost i prema potrebi provesti otklanjanje kvara sinkronog generatora te objasniti postupke otklanjanja kvara"
+      }
+     ]
+    },
+    {
+     "id": "ispitivanje-i-zastita-elektricnih-strojeva-siu3",
+     "naziv": "Ispitivanje elektromotora",
+     "csvet": 3,
+     "teme": [
+      "Načelo rada elektromotora",
+      "Ispitivanje elektromotora"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati Pp vrste elektromotora",
+       "dobar": "Razlikovati i objasniti ulogu pojedinih konstrukcijskih elemenata elektromotora"
+      },
+      {
+       "ishod": "Objasniti načelo rada različitih vrsta elektromotora",
+       "dobar": "Objasniti razliku između električnih strojeva i uređaja"
+      },
+      {
+       "ishod": "Odabrati odgovarajuće mjerne uređaje i izmjeriti karakteristične veličine u različitim pogonskim stanjima elektromotora",
+       "dobar": "Interpretirati izmjerene karakteristične veličine u različitim pogonskim stanjima elektromotora"
+      },
+      {
+       "ishod": "Provesti priključenje, pokretanje i promjenu smjera vrtnje elektromotora",
+       "dobar": "Priključiti prema zadanoj shemi, pokrenuti i promijeniti smjer vrtnje elektromotora uz objašnjenje"
+      },
+      {
+       "ishod": "Utvrditi ispravnost i prema potrebi otkloniti kvar elektromotora",
+       "dobar": "Utvrditi ispravnost i prema potrebi otkloniti kvar elektromotora u različitim pogonskim stanjima elektromotora te objasniti postupke otklanjanja kvara"
+      }
+     ]
+    },
+    {
+     "id": "ispitivanje-i-zastita-elektricnih-strojeva-siu4",
+     "naziv": "Ispitivanje električnih instalacija u elektromotornim pogonima",
+     "csvet": 2,
+     "teme": [
+      "Ispitivanje u električnih instalacija u elektromotornim pogonima",
+      "Vrste kvarova električnih IZniki instalacija Mi"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati odgovarajuće mjerne uređaje i alate za ispitivanje električnih instalacija u elektromotornim pogonima",
+       "dobar": "Objasniti ulogu odabranih mjernih uređaja i alate za ispitivanje električnih instalacija u elektromotornim: pogonima"
+      },
+      {
+       "ishod": "Izmjeriti osnovne električne veličine u električnim instalacijama",
+       "dobar": "Interpretirati izmjerene karakteristične veličine prilikom ispitivanja električnih instalacija"
+      },
+      {
+       "ishod": "Rukovati mjernim uređajima i alatima za ispitivanje električnih instalacija",
+       "dobar": "Rukovati mjernim uređajima i alatima za ispitivanje električnih instalacija u različitim pogonskim stanjima"
+      },
+      {
+       "ishod": "Utvrditi ispravnost i prema potrebi provesti otklanjanje kvara električne instalacije",
+       "dobar": "Utvrditi ispravnosti prema potrebi provesti otklanjanje kvara električne instalacije i interpretirati postupak"
+      }
+     ]
+    },
+    {
+     "id": "ispitivanje-i-zastita-elektricnih-strojeva-siu5",
+     "naziv": "Spajanje električnih instalacija u elektromotornim pogonima",
+     "csvet": 2,
+     "teme": [
+      "orenične instalacije u elektromotornim pogonima pajanje električnih instalacija u elektromotornim pogonima i"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati odgovarajuće alate i pribor za spajanje električnih instalacija u elektromotornim pogonima",
+       "dobar": "Odabrati i rukovati alatom i priborom za spajanje električnih instalacija u elektromotornim pogonima na siguran način"
+      },
+      {
+       "ishod": "Analizirati električne sheme za spajanje električne instalacije",
+       "dobar": "Analizirati električne sheme za spajanje električne instalacije"
+      },
+      {
+       "ishod": "Provesti spajanje elemenata električnih instalacija prema zadanoj električnoj shemi",
+       "dobar": "Provesti spajanje i ispitivanje elemenata električnih instalacija prema zadanoj električnoj shemi"
+      }
+     ]
+    },
+    {
+     "id": "ispitivanje-i-zastita-elektricnih-strojeva-siu6",
+     "naziv": "Zaštita sustava elektromotornih pogona",
+     "csvet": 2,
+     "teme": [
+      "Zaštita sustava elektromotornih pogona",
+      "Ugradnja zaštitnog sustava i ispitivanje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prepoznati zaštitne elemente i očitati njihove tehničke karakteristike",
+       "dobar": "Nabrojiti i opisati zaštitne elemente i očitati njihove tehničke karakteristike"
+      },
+      {
+       "ishod": "Nacrtati shemu jednostavne instalacije s pripadajućim zaštitnim elementima",
+       "dobar": "Nacrtati i objasniti shemu jednostavne instalacije s pripadajućim zaštitnim elementima"
+      },
+      {
+       "ishod": "Ispitati provedbu tražene zaštite električnog uređaja ili električne instalacije (nulovanje i uzemljene)",
+       "dobar": "Ispitati provedbu tražene zaštite električnog uređaja ili električne instalacije (nulovanje i uzemljene) i interpretirati rezultate"
+      },
+      {
+       "ishod": "Provesti zaštitu zadanog uređaja ili instalacije i ispitati funkcionalnost zaštite",
+       "dobar": "Provesti zaštitu zadanog uređaja ili instalacije i ispitati funkcionalnost zaštite te interpretirati rezultate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "programiranje-automatiziranih-sustava",
+   "naziv": "Programiranje automatiziranih sustava",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "programiranje-automatiziranih-sustava-siu1",
+     "naziv": "Osnove programiranja u programskom jeziku Python",
+     "csvet": 3,
+     "teme": [
+      "Python razvojno okruženje",
+      "Tipovi podataka i osnovne naredbe",
+      "Operatori i matematičke funkcije",
+      "Programske strukture",
+      "Funkcije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izabrati i koristiti jedno od razvojnih okruženja za programski jezik Python",
+       "dobar": "Podesiti postavke jednog od razvojnih okruženja za programski jezik Python"
+      },
+      {
+       "ishod": "Odabrati i primijeniti varijable, ključne riječi te osnovne tipove podatka u programskom jeziku Python za izradu programa",
+       "dobar": "Odabrati i primijeniti varijable, ključne riječi te osnovne tipove podatka u programskom jeziku Python za izradu programa i objasniti postupak"
+      },
+      {
+       "ishod": "Izabrati i upotrijebiti kolekcije podataka u programskom jeziku Python",
+       "dobar": "Objasniti i upotrijebiti kolekcije podataka u programskom jeziku Python"
+      },
+      {
+       "ishod": "Razlikovati tipove grešaka u programskom jeziku Python",
+       "dobar": "Interpretirati tipove grešaka u programskom jeziku Python"
+      },
+      {
+       "ishod": "Pronaći i otkloniti uzroke nastanka grešaka u programskom kodu",
+       "dobar": "Analizirati uzroke nastanka grešaka u programskom kodu"
+      },
+      {
+       "ishod": "Procijeniti situacije kada je primjereno koristiti određeni mehanizam kontrole toka izvršavanja programskog koda u programskom jeziku Python",
+       "dobar": "Testirati i analizirati mehanizme kontrole toka izvršavanja programskog koda u programskom jeziku Python"
+      },
+      {
+       "ishod": "Objasniti prednosti i nedostatke primjene potprograma (funkcija) u programskom jeziku Python",
+       "dobar": "Analizirati primjenu potprograma (funkcija) u programskom jeziku Python"
+      },
+      {
+       "ishod": "Odabrati i primijeniti ugrađene potprograme (funkcije) u programskom jeziku Python",
+       "dobar": "Testirati načine primjene potprograma (funkcija) u programskom jeziku Python i interpretirati rezultate"
+      }
+     ]
+    },
+    {
+     "id": "programiranje-automatiziranih-sustava-siu2",
+     "naziv": "Osnove programiranja PLC-a",
+     "csvet": 2,
+     "teme": [
+      "Građa PLC-a",
+      "Princip rada PLC-a (ciklus)",
+      "Grafički programski jezici za PLC",
+      "Logičke kombinirane naredbe za PLC",
+      "Vremenski sklopovi i brojila u programiranju PLC-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti elemente, programske jezike i princip rada (ciklus) PLC-a",
+       "dobar": "Opisati ulogu pojedinog elementa unutar građe PLC-a i principa rada PLC-a kroz primjer procesa u industriji"
+      },
+      {
+       "ishod": "Kreirati program za PLC u tehnici grafičkog programiranja",
+       "dobar": "Izraditi složeniji program za upravljanje u tehnici grafičkog programiranja"
+      },
+      {
+       "ishod": "Primijeniti logičke kombinirane naredbe u problemskim zadacima",
+       "dobar": "Izraditi složeniji program za upravljanja koristeći logičke naredbe"
+      },
+      {
+       "ishod": "Koristiti i ispitati softverski simulacijski program za PLC uređaj",
+       "dobar": "Ispitati ispravnost spojeva i programa za upravljanje na zadanom upravljačkom modulu s PLC-om"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-elektroenergetskih-sustava-i-obnovljivi-izvori-energi",
+   "naziv": "Osnove elektroenergetskih sustava i obnovljivi izvori energije",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "osnove-elektroenergetskih-sustava-i-obnovljivi-izvori-energi-siu1",
+     "naziv": "Osnove elektroenergetskih sustava",
+     "csvet": 2,
+     "teme": [
+      "Elektroenergetski sustav",
+      "Vrste elektrana",
+      "Osnovni dijelovi elektrana"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati dijelove elektroenergetskog sustava",
+       "dobar": "Objasniti ulogu pojedinih dijelova elektroenergetskog sustava"
+      },
+      {
+       "ishod": "Razlikovati standardne nazivne napone mreža i postrojenja u RH",
+       "dobar": "Opisati primjenu standardnih nazivnih napona mreža i postrojenja u RH"
+      },
+      {
+       "ishod": "Objasniti vrste i podjelu elektrana",
+       "dobar": "Obrazložiti ulogu pojedinih elektrana u elektroenergetskom sustavu"
+      },
+      {
+       "ishod": "Analizirati obilježja i značajke elektrana",
+       "dobar": "Nabrojiti i opisati pojedine značajke i dijelove elektrana"
+      }
+     ]
+    },
+    {
+     "id": "osnove-elektroenergetskih-sustava-i-obnovljivi-izvori-energi-siu2",
+     "naziv": "Obnovljivi izvori energije u primjeni",
+     "csvet": 3,
+     "teme": [
+      "Sustavi obnovljivih izvora energije",
+      "Priključak obnovljivih izvora energije na elektroenergetski sustav",
+      "Utjecaj obnovljivih izvora energije na okoliš",
+      "Spajanje sustava obnovljivih izvora energije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razmotriti važeće zakonske propise i norme povezane s obnovljivim izvorima energije",
+       "dobar": "Razmotriti i komentirati važeće zakonske propise i norme povezane s obnovljivim izvorima energije"
+      },
+      {
+       "ishod": "Opisati sustave koji koriste obnovljive izvore energije",
+       "dobar": "Opisati sustave koji koriste obnovljive izvore energije te izdvojiti njihove karakteristike"
+      },
+      {
+       "ishod": "Objasniti način priključenja pojedinih sustava obnovljivih izvora energije na elektroenergetsku mrežu",
+       "dobar": "Objasniti način priključenja pojedinih sustava obnovljivih izvora energije na elektroenergetsku mrežu te komentirati redoslijed izvođenja radova"
+      },
+      {
+       "ishod": "Spojiti jednostavan sustav obnovljivih izvora energije za manji objekt prema tehničkoj dokumentaciji",
+       "dobar": "Spojiti sustav obnovljivih izvora energije za manji objekt prema tehničkoj dokumentaciji"
+      },
+      {
+       "ishod": "Analizirati utjecaj obnovljivih izvora energije na okoliš",
+       "dobar": "Analizirati i odrediti utjecaj obnovljivih izvora energije na okoliš"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "razvodni-i-upravljacki-ormari",
+   "naziv": "Razvodni i upravljački ormari",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "razvodni-i-upravljacki-ormari-siu1",
+     "naziv": "Spajanje razvodnih i upravljačkih ormara",
+     "csvet": 2,
+     "teme": [
+      "Namjena i primjena razvodnih i upravljačkih ormara",
+      "Alati i pribor za spajanje razvodnih i upravljačkih ormara",
+      "Oprema razvodnih i upravljačkih ormara",
+      "Električne sheme i spajanje razvodnih i upravljačkih ormara"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati odgovarajuće alate i pribor za spajanje razvodnih i = upravljačkih ormara",
+       "dobar": "Odabrati odgovarajući alat i pribor za spajanje razvodnih i upravljačkih ormara i objasniti primjenu alata i pribora"
+      },
+      {
+       "ishod": "Samostalno rukovati alatima i priborom za spajanje razvodnih i upravljačkih ormara",
+       "dobar": "Samostalno rukovati alatima i priborom i objasniti rukovanje zahtjevnijim alatima i priborom"
+      },
+      {
+       "ishod": "Objasniti razliku između razvodnih i upravljačkih ormara",
+       "dobar": "Objasniti razliku između razvodnih i upravljačkih ormara i konkretnim primjernom objasniti primjenu jednih i drugih"
+      },
+      {
+       "ishod": "Izvesti spajanje elemenata upravljačkog i razvodnog ormara prema zadanoj električnoj shemi",
+       "dobar": "Prema zadanoj električnoj shemi spojiti elemente upravljačkog i/ili razvodnog ormara i objasniti postupke spajanja ormara i opremu ormara"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "odrzavanje-automatiziranih-sustava",
+   "naziv": "Održavanje automatiziranih sustava",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 9,
+   "siu": [
+    {
+     "id": "odrzavanje-automatiziranih-sustava-siu1",
+     "naziv": "Implementacija sustava za automatsko upravljanje elektromotornih pogona",
+     "csvet": 3,
+     "teme": [
+      "Elementi sustava za automatsko upravljanje",
+      "Upravljački program sustava za automatsko upravljanje",
+      "Spajanje, pokretanje i ispitivanje sustava za automatsko upravljanje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati odgovarajuće elemente za rad sustava za automatsko upravljanje",
+       "dobar": "Usporediti odgovarajuće elemente za rad sustava za automatsko upravljanje"
+      },
+      {
+       "ishod": "Koristiti simulaciju na računalu za upravljački program za automatsko upravljanje prema odabranim elementima",
+       "dobar": "Poboljšati zadani simulacijski program za automatsko upravljanje prema odabranim elementima"
+      },
+      {
+       "ishod": "Izvesti spajanje odabranih elemenata i provesti pokretanje sustava za automatsko upravljanje",
+       "dobar": "Izvesti spajanje odabranih elemenata, provesti pokretanje i uskladiti rad sustava za automatsko upravljanje"
+      },
+      {
+       "ishod": "Odabrati mjerne uređaje za ispitivanje sustava za automatsko upravljanje",
+       "dobar": "Odabrati i objasniti korištenje mjernih uređaja za ispitivanje sustava za automatsko upravljanje"
+      },
+      {
+       "ishod": "Rukovati odabranim mjernim uređajima za ispitivanje sustava za automatsko upravljanje",
+       "dobar": "Rukovati i protumačiti primjenu odabranih mjernih uređaja za ispitivanje sustava za automatsko upravljanje"
+      }
+     ]
+    },
+    {
+     "id": "odrzavanje-automatiziranih-sustava-siu2",
+     "naziv": "Održavanje upravljačkog ormara elektromotornog pogona",
+     "csvet": 3,
+     "teme": [
+      "Preventivno održavanje upravljačkog ormara",
+      "Evidencija održavanja upravljačkog ormara",
+      "Kvarovi upravljačkog ormara",
+      "Ispitivanje ispravnosti i otklanjanje kvarova upravljačkog ormara"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti preventivno održavanje upravljačkih ormara",
+       "dobar": "Primijeniti i obrazložiti preventivno održavanje upravljačkih ormara"
+      },
+      {
+       "ishod": "Voditi evidenciju održavanja upravljačkih ormara",
+       "dobar": "Voditi preglednu evidenciju održavanja upravljačkih ormara u digitalnom obliku"
+      },
+      {
+       "ishod": "Predvidjeti moguće kvarove i osigurati zamjenske dijelove upravljačkog ormara",
+       "dobar": "Predvidjeti moguće kvarove, osigurati zamjenske dijelove upravljačkog ormara i voditi evidenciju stanja zaliha zamjenskih dijelova"
+      },
+      {
+       "ishod": "Otkriti i provesti otklanjanje eventualnog kvara upravljačkog ormara",
+       "dobar": "Otkriti i provesti otklanjanje eventualnog kvara upravljačkog ormara i interpretirati uzroke kvara"
+      }
+     ]
+    },
+    {
+     "id": "odrzavanje-automatiziranih-sustava-siu3",
+     "naziv": "Održavanje sustava za automatsko upravljanje elektromotornih pogona",
+     "csvet": 3,
+     "teme": [
+      "Metode održavanja sustava za automatsko upravljanje elektromotornih pogona",
+      "Evidencija održavanja sustava za automatsko upravljanje elektromotornih pogona",
+      "Mjerni uređaji za održavanje sustava za automatsko upravljanje elektromotornih pogona",
+      "Ispitivanje ispravnosti i otklanjanje kvarova sustava za automatsko upravljanje elektromotornih pogona"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti metode održavanja sustava za automatsko upravljanje prema zadanim propisima od strane proizvođača",
+       "dobar": "Primijeniti i obrazložiti metode održavanja sustava za automatsko upravljanje prema zadanim propisima od strane proizvođača"
+      },
+      {
+       "ishod": "Voditi evidenciju održavanja sustava za automatsko upravljanje",
+       "dobar": "Voditi preglednu evidenciju održavanja sustava za automatsko upravljanje u digitalnom obliku"
+      },
+      {
+       "ishod": "Odabrati i koristiti mjerne uređaje za održavanje sustava za automatsko upravljanje",
+       "dobar": "Odabrati, koristiti i protumačiti primjenu mjernih uređaja za održavanje sustava za automatsko upravljanje"
+      },
+      {
+       "ishod": "Ispitati ispravnost i provesti otklanjanje eventualnog kvara sustava za automatsko upravljanje",
+       "dobar": "Ispitati ispravnost i provesti otklanjanje eventualnog kvara sustava za automatsko upravljanje i interpretirati uzroke kvara"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "senzori-i-aktuatori",
+   "naziv": "Senzori i aktuatori",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "senzori-i-aktuatori-siu1",
+     "naziv": "Senzori i aktuatori",
+     "csvet": 2,
+     "teme": [
+      "Senzori",
+      "Aktuatori",
+      "Povezivanje senzora i aktuatora na procesorsku jedinicu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati karakteristike senzora za projektni zadatak (mjerni raspon, radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati karakteristike senzora za projektni zadatak (mjerni raspon, radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Odabrati aktuatore za projektni zadatak (radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati aktuatore za projektni zadatak (radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka",
+       "dobar": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka i analizirati dobivene rezultate"
+      },
+      {
+       "ishod": "Kalibrirati senzore i aktuatore prema projektnom zadatku",
+       "dobar": "Kalibrirati senzore i aktuatore prema projektnom zadatku i analizirati dobivene rezultate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "upravljanje-elektromotornim-pogonom",
+   "naziv": "Upravljanje elektromotornim pogonom",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "upravljanje-elektromotornim-pogonom-siu1",
+     "naziv": "Primjena PLC-a u elektromotornom pogonu",
+     "csvet": 3,
+     "teme": [
+      "Primjena industrijskih računala (PLC)",
+      "Ulazne i izlazne jedinice industrijskog računala",
+      "Programiranje industrijskih računala (PLC)",
+      "Primjena industrijskih računala u elektromotornom pogonu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati odgovarajuće senzore za automatizaciju procesa",
+       "dobar": "Odabrati i opisati ulogu odgovarajućih senzora za automatizaciju procesa"
+      },
+      {
+       "ishod": "Spojiti izvršne elemente prema izrađenoj dokumentaciji",
+       "dobar": "Spojiti i testirati izvršne elemente prema izrađenoj dokumentaciji"
+      },
+      {
+       "ishod": "Primijeniti osnovna načela industrijskih računala (PLC)",
+       "dobar": "Objasniti i primijeniti osnovna načela industrijskih računala (PLC)"
+      },
+      {
+       "ishod": "Kreirati jednostavne upravljačke sklopove korištenjem logičkih funkcija, dijagrama kretanja uz upotrebu računala",
+       "dobar": "Kreirati i testirati jednostavne upravljačke sklopove korištenjem logičkih funkcija, dijagrama kretanja uz upotrebu računala"
+      },
+      {
+       "ishod": "Ispitati funkcionalnost spojnih elemenata",
+       "dobar": "Ispitati funkcionalnost spojnih elemenata i interpretirati rezultate"
+      }
+     ]
+    },
+    {
+     "id": "upravljanje-elektromotornim-pogonom-siu2",
+     "naziv": "Primjena energetske elektronike u elektromotornom pogonu",
+     "csvet": 3,
+     "teme": [
+      "Primjena energetske elektronike",
+      "Primjena sklopova energetske elektronike u elektromotornom pogonu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati djelovanje aktivnih i pasivnih energetskih komponenata u energetskim pretvaračima",
+       "dobar": "Opisati djelovanje aktivnih i pasivnih energetskih komponenata u energetskim pretvaračima"
+      },
+      {
+       "ishod": "Primijeniti uređaje i sklopove energetske elektronike za upravljanje smjera energije",
+       "dobar": "Ugraditi i testirati uređaje i sklopove energetske elektronike za upravljanje smjera energije"
+      },
+      {
+       "ishod": "Provesti pokretanje elektromotora pomoću frekvencijskog pretvarača",
+       "dobar": "Provesti pokretanje elektromotora pomoću frekvencijskog pretvarača i objasniti postupak"
+      },
+      {
+       "ishod": "Primijeniti odgovarajuće parametre pretvarača za regulaciju brzine vrtnje elektromotora",
+       "dobar": "Primijeniti odgovarajuće parametre pretvarača za regulaciju brzine vrtnje elektromotora i interpretirati rezultate"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-robotiku",
+   "naziv": "Uvod u robotiku",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "uvod-u-robotiku-siu1",
+     "naziv": "Osnove robotike",
+     "csvet": 2,
+     "teme": [
+      "Osnovni dijelovi robotskog sustava",
+      "Vrste robota",
+      "Programski kod i programiranje robota",
+      "Upravljanje robotskim sustavima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Usporediti vrste napajanja robota ovisno o dijelovima robota",
+       "dobar": "Objasniti vrste napajanja robota ovisno o dijelovima robota"
+      },
+      {
+       "ishod": "Spojiti motore robota s upravljačkom jedinicom",
+       "dobar": "Spojiti i testirati motore robota s upravljačkom jedinicom"
+      },
+      {
+       "ishod": "Primijeniti načine upravljanja robota",
+       "dobar": "Testirati i analizirati načine upravljanja robota"
+      },
+      {
+       "ishod": "Opisati osnovne dijelove robota",
+       "dobar": "Objasniti ulogu osnovnih dijelova robota"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arhitektura-iot-sustava",
+   "naziv": "Arhitektura IoT sustava",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "arhitektura-iot-sustava-siu1",
+     "naziv": "Arhitektura IoT sustava",
+     "csvet": 2,
+     "teme": [
+      "Osnovna arhitektura IoT sustava.",
+      "ESP 32 mikrokontrolerska pločica.",
+      "Osjetnici i izvršnici unutar IoT sustava.",
+      "Projektni zadatak"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti arhitekturu Interneta stvari (IloT) i njegove značajke",
+       "dobar": "Objasniti arhitekturu Interneta stvari (IoT) i prezentirati značajke ahitekture Interneta stvari"
+      },
+      {
+       "ishod": "Opisati interakciju interneta, softvera i hardvera u IoT uređajima",
+       "dobar": "Opisati međusobnu povezanosti način korištenja i povezivanja interneta, softvera i hardvera u IoT uređajima"
+      },
+      {
+       "ishod": "Razlikovati komunikacijske protokole IoT sustava, (Bluetooth and BLE, MQTT, Wi-Fi, Zigbee).",
+       "dobar": "Opisati komunikacijske protokole IoT sustava, (Bluetooth and BLE, MQTT, Wi-Fi, Zigbee)"
+      },
+      {
+       "ishod": "Upravljati IoT uređajem na konkretnom primjeru iz projektnog zadatka",
+       "dobar": "Upravljati IloT uređajem i objasniti način upravljanja na konkretnom primjeru iz projektnog zadatka"
+      },
+      {
+       "ishod": "Izraditi sustav upravljanja na daljinu pomoću IoT uređaja",
+       "dobar": "Izraditi sustav i analizirati karakteristike sustava upravljanja na daljinu pomoću IoT uređaja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iot-sustavi-u-primjeni",
+   "naziv": "IoT sustavi u primjeni",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "iot-sustavi-u-primjeni-siu1",
+     "naziv": "Korisnička sučelja IoT sustava",
+     "csvet": 2,
+     "teme": [
+      "Korisnička sučelja",
+      "Analiza podataka",
+      "Izrada korisničkog sučelja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati vizualna korisnička sučelja te povezati zaslon osjetljiv na dodir s upravljačkom jedinicom",
+       "dobar": "Analizirati vizualna korisnička sučelja i povezati zaslon osjetljiv na dodir s upravljačkom jedinicom"
+      },
+      {
+       "ishod": "Primijeniti korisničko sučelje ovisno o problematici projektnog zadatka",
+       "dobar": "Primijeniti dva korisnička sučelja za definirani projektni zadatak"
+      },
+      {
+       "ishod": "Analizirati prikupljene podatke sa senzora putem zaslona osjetljivog na dodir i/ili IoT aplikacije na računalu",
+       "dobar": "Analizirati prikupljene podatke sa senzora putem zaslona osjetljivog na dodir i dvije IoT aplikacije na računalu"
+      },
+      {
+       "ishod": "Izraditi govorno sučelje za upravljanje rasvjetom prema predlošku projektnog zadatka",
+       "dobar": "Izraditi govorno sučelje za upravljanje sa više krugova rasvjete prema predlošku projektnog zadatka"
+      }
+     ]
+    },
+    {
+     "id": "iot-sustavi-u-primjeni-siu2",
+     "naziv": "Automatizirani IoT sustav",
+     "csvet": 2,
+     "teme": [
+      "Automatizirani IoT sustav",
+      "Scenariji i obavijesti automatiziranog IoT sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Programirati 8 automatizirani sustav na li platformi Interneta stvari prema projektnom zadatku",
+       "dobar": "Analizirati programski kod automatiziranog sustava putem platforme Interneta stvari ii i predložiti iki moguće A nadogradnje; sustava"
+      },
+      {
+       "ishod": "Izraditi scenarije pomoću korisničkog sučelja prema projektnom zadatku",
+       "dobar": "Povezati scenarije koristeći notifikacije putem korisničkog sučelja prema projektnom zadatku"
+      },
+      {
+       "ishod": "Spojiti automatizirani sustav prema projektnom zadatku",
+       "dobar": "Spojiti automatizirani sustav prema projektnom zadatku i analizirati dijelove automatiziranog sustava prema projektnom zadatku"
+      }
+     ]
+    },
+    {
+     "id": "iot-sustavi-u-primjeni-siu3",
+     "naziv": "Primjena IoT sustava",
+     "csvet": 3,
+     "teme": [
+      "Mikroupravljači otvorenog koda",
+      "Aplikacije za izradu shema IoT sustava",
+      "ESP 32 Web server kod",
+      "Povezivanje mikroupravljača, izvršnika i osjetnika u IoT sustav"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Osmisliti IoT sustav uz primjenu mikroupravljača otvorenog koda",
+       "dobar": "Prezentirati ideju IloT sustava zasnovanog na platformi mikroupraljvača otvorenog koda"
+      },
+      {
+       "ishod": "Izraditi tehničku dokumentaciju IoT sustava",
+       "dobar": "Predstaviti tehničku dokumentaciju IoT sustava"
+      },
+      {
+       "ishod": "Kreirati IoT sustav uz primjenu mikroupravljača otvorenog koda",
+       "dobar": "Kreirati funkcionalan IoT sustav uz primjenu mikroupravljača otvorenog koda"
+      },
+      {
+       "ishod": "Ispitiati rad IoT sustava",
+       "dobar": "Izvršiti ispitivanje rada IoT sustava"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "robotski-sustavi",
+   "naziv": "Robotski sustavi",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Električni strojevi s primijenjenim računarstvom",
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "robotski-sustavi-siu1",
+     "naziv": "Programiranje i upravljanje robotskim sustavima",
+     "csvet": 3,
+     "teme": [
+      "Programi za robotske simulacije",
+      "Programiranje i testiranje robotske simulacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati mogućnosti i principe rada programskih paketa za simulaciju rada robota",
+       "dobar": "Objasniti naredbe i funkcije sučelja programskog paketa za simulaciju rada robota"
+      },
+      {
+       "ishod": "Provjeriti funkcionalnost robota putem konzole ili privjeska za upravljanje robotom",
+       "dobar": "Testirati funkcionalnost robota putem konzole ili privjeska za upravljanje robota"
+      },
+      {
+       "ishod": "Programirati robota za jednostavan zadatak i pokrenuti simulaciju",
+       "dobar": "Programirati i podesiti robota za jednostavan zadatak i testirati simulaciju"
+      },
+      {
+       "ishod": "Provjeriti rezultate simulacije rada robota u odnosu na definirani zadatak",
+       "dobar": "Interpretirati rezultate simulacije rada robota u odnosu na definirani zadatak"
+      }
+     ]
+    },
+    {
+     "id": "robotski-sustavi-siu2",
+     "naziv": "Mobilna robotika",
+     "csvet": 2,
+     "teme": [
+      "Mobilni robotika",
+      "Sustavi navigacije mobilnih robota",
+      "Programiranje mobilnih robota"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti i opisati osnovne sustave mobilnog robota",
+       "dobar": "Objasniti osnovne sustave mobilnog robota"
+      },
+      {
+       "ishod": "Protumačiti konstrukciju i kinematiku mobilnih robota",
+       "dobar": "Analizirati konstrukciju i kinematiku mobilnih robota"
+      },
+      {
+       "ishod": "Izvesti navigaciju pomoću IC, UZV i LIDAR senzora",
+       "dobar": "Programirati i testirati navigaciju pomoću IC, UZV i LIDAR senzora"
+      },
+      {
+       "ishod": "Programirati GPS sustav i kretanje po određenoj putanji",
+       "dobar": "Programirati i kalibrirati GPS sustav i kretanje po određenoj nutanii"
+      },
+      {
+       "ishod": "Programirati jednostavnu autonomnu misiju",
+       "dobar": "Programirati i testirati jednostavnu autonomnu misiju"
+      }
+     ]
+    },
+    {
+     "id": "robotski-sustavi-siu3",
+     "naziv": "Primjena robotskih sustava",
+     "csvet": 2,
+     "teme": [
+      "Mikroupravljači otvorenog koda",
+      "Programiranje mikroupravljača",
+      "Robotski sustavi na bazi mikroupravljača otvorenog koda"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi tehničku dokumentaciju robotskog sustava",
+       "dobar": "Izraditi tehničku dokumentaciju robotskog sustava prema važećim normama"
+      },
+      {
+       "ishod": "Osmisliti robotski sustav uz primjenu mikroupravljača otvorenog koda",
+       "dobar": "Osmisliti i izraditi program robotskog sustava uz primjenu mikroupravljača otvorenog koda"
+      },
+      {
+       "ishod": "Kreirati robotski sustav uz primjenu ikroupravljača otvorenog koda",
+       "dobar": "Kreirati misiju robotskog sustava uz primjenu mikroupravljača otvorenog koda"
+      },
+      {
+       "ishod": "Ispitati rad robotskog sustava",
+       "dobar": "Ispitati rad robotskog sustava i interpretirati rezultate"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

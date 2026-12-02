@@ -1,0 +1,3491 @@
+{
+ "id": "tehnicar-za-3d-tehnologije",
+ "naziv": "Tehničar za 3D tehnologije / tehničarka za 3D tehnologije",
+ "sifra_kvalifikacije": "011226",
+ "sektor": "Strojarstvo, brodogradnja i metalurgija",
+ "izvor": "Strukovni kurikul za stjecanje kvalifikacije, NN 55/2025",
+ "napomena": "Podaci izvučeni OCR-om iz Narodnih novina; ishod = ishod učenja, dobar = ishod na razini usvojenosti »dobar«.",
+ "moduli": [
+  {
+   "id": "zastita-na-radu-zastita-od-pozara",
+   "naziv": "Zaštita na radu | zaštita od požara",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "zastita-na-radu-zastita-od-pozara-siu1",
+     "naziv": "Zaštita na radu i zaštita od požara",
+     "csvet": 1,
+     "teme": [
+      "Uloga i značenje zaštite na radu",
+      "Osobna zaštitna sredstva",
+      "Prva pomoć",
+      "Radni prostor i okolina",
+      "Znakovi sigurnosti",
+      "Opasnost od požara i eksplozije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati mjere zaštite na radu i zaštite od požara prema određenim proizvodnim procesima",
+       "dobar": "kategorizirati mjere zaštite na radu i zaštite od požara prema određenim proizvodnim procesima"
+      },
+      {
+       "ishod": "koristiti zaštitnu opremu za rad na siguran način primjenj rimjenjivati mjere J zaštite u slučaju Ju P povrede",
+       "dobar": "izabrati zaštitnu opremu za rad na siguran način ovisno o izvorima opasnosti u radnom okruženju primjenjivati mjere zaštite u slučaju povrede i propisanu proceduru na radnom mjestu:"
+      },
+      {
+       "ishod": "opisati znakove sigurnosti u radnom prostoru",
+       "dobar": "razlikovati znakove sigurnosti u radnom prostoru"
+      },
+      {
+       "ishod": "primjenjivati mjere zaštite na radu",
+       "dobar": "predvidjeti mjere zaštite na radu s obzirom na izvore opasnosti. na radnom mjestu i"
+      },
+      {
+       "ishod": "pravilno postupiti u slučaju požara",
+       "dobar": "pravilno rukovati aparatom za gašenje požara"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "graficko-komuniciranje",
+   "naziv": "Grafičko komuniciranje",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "graficko-komuniciranje-siu1",
+     "naziv": "Norme u tehničkom crtanju",
+     "csvet": 1,
+     "teme": [
+      "Vrste crta u tehničkom crtanju",
+      "Mjerila i formati papira",
+      "Zaglavlja i sastavnice",
+      "Tehničko pismo",
+      "Kotiranje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "primijeniti vrste crta",
+       "dobar": "primijeniti vrste crta prema normama tehničkog crtanja u predočavanju jednostavnog predmeta"
+      },
+      {
+       "ishod": "primijeniti mjerilo u predočavanju predmeta",
+       "dobar": "nacrtati predmet u odgovarajućem mjerilu"
+      },
+      {
+       "ishod": "nabrojiti veličine papira i kako se dobivaju",
+       "dobar": "odabrati format papira za crtanje predmeta"
+      },
+      {
+       "ishod": "protumačiti sadržaj elemenata u zaglavlju i sastavnici",
+       "dobar": "nacrtati i ispuniti zaglavlje i sastavnicu"
+      },
+      {
+       "ishod": "primijeniti tehničko pismo",
+       "dobar": "koristiti tehničko pismo za pisanje slova, brojeva i oznaka na tehničkim crtežima"
+      },
+      {
+       "ishod": "primijeniti osnovna pravila kotiranja",
+       "dobar": "kotirati dimenzije strojnog dijela prema pravilima tehničkog crtanja"
+      },
+      {
+       "ishod": "protumačiti ravnine koordinatnog sustava i međusobni odnos",
+       "dobar": "nacrtati projekcije predmeta u ravninama koordinatnog sustava"
+      }
+     ]
+    },
+    {
+     "id": "graficko-komuniciranje-siu2",
+     "naziv": "Geometrijske konstrukcije i tehničke krivulje",
+     "csvet": 1,
+     "teme": [
+      "Osnovni geometrijski oblici",
+      "Konstrukcija kružnih prijelaza",
+      "Konstrukcija pravilnih višekutnika",
+      "Konstrukcija tehničkih krivulja",
+      "Konstrukcija elipse"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati osnovne geometrijske oblike i konstrukcije",
+       "dobar": "primijeniti osnovne geometrijske oblike i konstrukcije kod crtanja strojnih dijelova"
+      },
+      {
+       "ishod": "konstruirati pravilne višekutnike",
+       "dobar": "primijeniti konstrukciju pravilnih višekutnika pri crtanju strojnih dijelova"
+      },
+      {
+       "ishod": "konstruirati kružne prijelaze",
+       "dobar": "nacrtati kružne prijelaze prema zadanim uvjetima na strojnim ini dijelovima 3:"
+      },
+      {
+       "ishod": "razlikovati tehničke krivulje prema nastanku",
+       "dobar": "nacrtati tehničke krivulje (arhimedovu spiralu, evolventu, zavojnicu) ili"
+      },
+      {
+       "ishod": "konstruirati elipsu prema parametrima",
+       "dobar": "primijeniti konstrukciju elipse pri crtanju strojnih dijelova"
+      }
+     ]
+    },
+    {
+     "id": "graficko-komuniciranje-siu3",
+     "naziv": "Projiciranje predmeta, presjeci i prodori",
+     "csvet": 1,
+     "teme": [
+      "Projiciranje u tehničkom crtanju",
+      "Presjeci i njihov prikaz",
+      "Prodori tijela",
+      "Prostorni prikaz tijela"
+     ],
+     "ishodi": [
+      {
+       "ishod": "prikazati lik i tijelo u ravninama projekcije",
+       "dobar": "nacrtati projekcije geometrijskog lika ili tijela prema europskom načinu projiciranja"
+      },
+      {
+       "ishod": "prikazati presječnu krivulju tijela presječenog ravninom u ravnini projekcije",
+       "dobar": "nacrtati presječnu krivulju tijela presječenog ravninom u ravnini projekcije"
+      },
+      {
+       "ishod": "predočiti prodornu krivulju dvaju tijela u prodoru u ravnini projekcije",
+       "dobar": "prikazati prodornu krivulju dvaju tijela u prodoru u ravnini projekcije za slučaj prodora dvaju valjka čije se osi sijeku pod pravim kutom, a radijusi baza su jednaki"
+      },
+      {
+       "ishod": "razlikovati vrste presjeka prema primjeni",
+       "dobar": "usporediti vrste presjeka prema primjeni"
+      },
+      {
+       "ishod": "nacrtati predmet u presjeku",
+       "dobar": "nacrtati predmet u punom i polovičnom presjeku (npr. prirubnicu)"
+      },
+      {
+       "ishod": "predočiti predmet u prostoru iz projekcije presjeka na crtežu",
+       "dobar": "nacrtati prostorni prikaz predmeta na osnovu projekcije nresieka"
+      },
+      {
+       "ishod": "nacrtati strojni dio u pojednostavljenom predočenju",
+       "dobar": "nacrtati strojni dio u prostornom prikazu u izometriji"
+      },
+      {
+       "ishod": "protumačiti vrste i namjenu prostornog predočavanja",
+       "dobar": "ustanoviti sličnost/razliku između vrsta prostornog predočavanja x;"
+      }
+     ]
+    },
+    {
+     "id": "graficko-komuniciranje-siu4",
+     "naziv": "Hrapavost površine i tolerancije",
+     "csvet": 1,
+     "teme": [
+      "Hrapavost površine",
+      "Tolerancije dužinskih mjera",
+      "Dosjedi",
+      "Sustavi dosjeda",
+      "Tolerancije oblika i položaja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati profile hrapavosti",
+       "dobar": "objasniti profile hrapavosti"
+      },
+      {
+       "ishod": "označiti hrapavost površine prema obradi",
+       "dobar": "označiti hrapavost obrađene površine prema normama tehničkog crtanja na radioničkom crtežu strojnog dijela"
+      },
+      {
+       "ishod": "izabrati obradu prema postupku izrade geometrijskog oblika dijela",
+       "dobar": "prilagoditi obradu strojnog dijela postupku izrade geometrijskog oblika tijela"
+      },
+      {
+       "ishod": "razlikovati tolerancije prema namjeni",
+       "dobar": "primijeniti tolerancije na radioničkom crtežu strojnog dijela"
+      },
+      {
+       "ishod": "uočiti tolerancije slobodnih mjera razlikovati dosjede prema nastanku i namjeni",
+       "dobar": "komentirati slobodne mjere i njihove tolerancije na radioničkom crtežu strojnog dijela usporediti vrste dosjeda prikazanih na radioničkom crtežu strojnih dijelova"
+      },
+      {
+       "ishod": "izabrati i označiti tolerancije dosjeda provrta i osovine",
+       "dobar": "izabrati i označiti tolerancije dosjeda provrta i osovine za labavi dosjed remenice koja se navlači na vratilo i osigurava klinom"
+      },
+      {
+       "ishod": "razlikovati tolerancije oblika i položaja",
+       "dobar": "razlikovati tolerancije oblika i položaja na radioničkom crtežu strojnog dijela"
+      },
+      {
+       "ishod": "označiti tolerancije oblika i položaja",
+       "dobar": "primijeniti tolerancije oblika i položaja na radioničkom crtežu strojnog dijela"
+      }
+     ]
+    },
+    {
+     "id": "graficko-komuniciranje-siu5",
+     "naziv": "Izrada skica, crteža i shema",
+     "csvet": 1,
+     "teme": [
+      "Skiciranje strojnih dijelova",
+      "Sastavni crteži",
+      "Radionički crteži",
+      "Simboli u shematskom prikazu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "crtati detalje iz sastavnog crteža",
+       "dobar": "nacrtati potrebne detalje (pozicije) iz sastavnog crteža"
+      },
+      {
+       "ishod": "razlikovati simbole prema području primjene",
+       "dobar": "primijeniti simbole pri crtanju shematskog crteža strojnog sklopa"
+      },
+      {
+       "ishod": "prepoznati simbol na shematskom crtežu",
+       "dobar": "razlikovati simbole na shematskom crtežu"
+      },
+      {
+       "ishod": "izraditi skice jednostavnih strojarskih dijelova",
+       "dobar": "nacrtati projekcijske i prostorne skice jednostavnih strojnih dijelova"
+      },
+      {
+       "ishod": "nacrtati jednostavni radionički crtež",
+       "dobar": "nacrtati i urediti jednostavni radionički crtež prema normama tehničkog crtanja"
+      },
+      {
+       "ishod": "čitati radionički crtež",
+       "dobar": "protumačiti sadržaj sastavnice, analizirati kote, uočiti i analizirati zahtjeve za točnost mjera (tolerancije) i kvalitetu obrade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "digitalno-crtanje-i-oblikovanje",
+   "naziv": "Digitalno crtanje i oblikovanje",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "digitalno-crtanje-i-oblikovanje-siu1",
+     "naziv": "Crtanje u ravnini pomoću računala",
+     "csvet": 2,
+     "teme": [
+      "Naredbe CAD programa za crtanje u ravnini",
+      "Crtanje geometrijskih likova",
+      "Crtanje strojnih dijelova",
+      "Ispis i pohrana crteža"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati sučelje CAD programa",
+       "dobar": "koristiti radno sučelje CAD programa"
+      },
+      {
+       "ishod": "definirati parametre crtanja",
+       "dobar": "primijeniti parametre crtanja pri izradi tehničkog crteža"
+      },
+      {
+       "ishod": "razlikovati naredbe CAD programa",
+       "dobar": "primijeniti potrebne naredbe CAD programa"
+      },
+      {
+       "ishod": "primijeniti norme tehničkog crtanja na računalu",
+       "dobar": "primijeniti norme tehničkog crtanja na računalu prilikom izrade radioničkih crteža"
+      },
+      {
+       "ishod": "nacrtati osnovne elemente nacrtati složeni geometrijski lik",
+       "dobar": "nacrtati radionički crtež jednostavnih strojnih dijelova nacrtati radionički crtež složenih strojnih dijelova"
+      },
+      {
+       "ishod": "pripremiti i ispisati crtež iz CAD programa",
+       "dobar": "izvesti nacrtani crtež iz CAD programa u PDF formati ispisatiga"
+      }
+     ]
+    },
+    {
+     "id": "digitalno-crtanje-i-oblikovanje-siu2",
+     "naziv": "Crtanje u prostoru pomoću računala",
+     "csvet": 2,
+     "teme": [
+      "Naredbe CAD programa za 3D modeliranje",
+      "Izrada 3D modela strojnih dijelova",
+      "Izrada radioničkog crteža na temelju 3D modela"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati naredbe CAD programa za konstruiranje u prostoru",
+       "dobar": "primijeniti potrebne naredbe CAD programa za 3D modeliranje"
+      },
+      {
+       "ishod": "izraditi 3D model iz radioničkog crteža",
+       "dobar": "izraditi 3D model strojnog dijela na temelju radioničkog crteža u predviđenom vremenu"
+      },
+      {
+       "ishod": "izraditi radionički crtež na temelju 3D modela",
+       "dobar": "izraditi i urediti radionički crtež strojnog dijela prema normama tehničkog crtanja na temelju njegova 3D modela"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Protumačiti prostorni izgled strojnog dijela na temelju dobivenoga radioničkog crteža",
+       "dobar": "Protumačiti prostorni izgled strojnog dijela na temelju dobivenoga radioničkog crteža uz veću podršku nastavnika"
+      },
+      {
+       "ishod": "Nacrtati profil dijela u 2D prikazu (sketch)",
+       "dobar": "Nacrtati profil dijela u 2D prikazu (sketch) uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izraditi osnovni 3D oblik strojnog dijela",
+       "dobar": "Izraditi osnovni 3D oblik strojnog dijela uz podršku nastavnika"
+      },
+      {
+       "ishod": "Oblikovati džepove i provrte",
+       "dobar": "Oblikovati džepove i provrte uz podršku nastavnika"
+      },
+      {
+       "ishod": "Oblikovati provrt s navojem",
+       "dobar": "Oblikovati provrt s navojem uz podršku nastavnika"
+      },
+      {
+       "ishod": "Spremiti izrađeni 3D model",
+       "dobar": "Spremiti izrađeni 3D model uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izraditi radionički crtež izrađenog 3D modela",
+       "dobar": "Izraditi radionički crtež izrađenog 3D modela uz podršku nastavnika"
+      }
+     ]
+    },
+    {
+     "id": "digitalno-crtanje-i-oblikovanje-siu3",
+     "naziv": "Digitalno kiparstvo",
+     "csvet": 2,
+     "teme": [
+      "Forme i oblici",
+      "Estetski i praktični principi digitalnog kiparenja",
+      "Izrada 3D modela pomoću programa za digitalno kiparstvo",
+      "Priprema 3D modela za namjenu (animacija, 3D ispis)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati naredbe programa za digitalno kiparstvo",
+       "dobar": "koristiti radno sučelje programa za digitalno kiparstvo"
+      },
+      {
+       "ishod": "prepoznati važnosti omjera (proporcija) u vrstama i oblicima kod digitalnog kiparenja",
+       "dobar": "primijeniti pravilne proporcije u vrstama i oblicima kod digitalnog kiparenja"
+      },
+      {
+       "ishod": "opisati estetske i praktične principe digitalnog kiparenja",
+       "dobar": "in estetske i praktične principe pri digitalnom"
+      },
+      {
+       "ishod": "oblikovati 3D model pomoću programa za digitalno kiparstvo",
+       "dobar": "prilagoditi 3D model pomoću programa za digitalno kiparstvo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tehnicka-mehanika",
+   "naziv": "Tehnička mehanika",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "tehnicka-mehanika-siu1",
+     "naziv": "Statika u primjeni",
+     "csvet": 2,
+     "teme": [
+      "Ravninski sustavi sila",
+      "Težišta",
+      "Statička stabilnost",
+      "Puni ravni nosači",
+      "Rešetkasti nosači",
+      "Prostorni sustav sila"
+     ],
+     "ishodi": [
+      {
+       "ishod": "analizirati ravninske sustave sila",
+       "dobar": "proračunati analitički i odrediti grafički rezultantu ravninskog sustava sila"
+      },
+      {
+       "ishod": "grafički i analitički odrediti težište",
+       "dobar": "grafički i analitički odrediti težište sastavljenih površina"
+      },
+      {
+       "ishod": "provjeriti statičku stabilnost",
+       "dobar": "preispitati statičku stabilnost tijela"
+      },
+      {
+       "ishod": "usporediti nosače prema izvedbi i opterećenju",
+       "dobar": "ustanoviti sličnost/razliku raznih izvedbi i opterećenja nosača"
+      },
+      {
+       "ishod": "izračunati reakcije u osloncima punih nosača",
+       "dobar": "odrediti grafički i analitički reakcije u osloncima punih nosača"
+      },
+      {
+       "ishod": "izračunati sile u štapovima i reakcije u osloncima rešetkastih nosača analizirati prostorni sustav sila",
+       "dobar": "proračunati sile u štapovima i reakcije u osloncima složenijih rešetkastih nosača proračunati rezultantu prostornog sustava sila"
+      },
+      {
+       "ishod": "razlikovati vrste ravnoteže",
+       "dobar": "komentirati vrste ravnoteže"
+      }
+     ]
+    },
+    {
+     "id": "tehnicka-mehanika-siu2",
+     "naziv": "Kinematika",
+     "csvet": 2,
+     "teme": [
+      "Vrste gibanja",
+      "Elementi gibanja (brzina, ubrzanje, put, vrijeme)",
+      "Kinematika krutog tijela",
+      "Kinematika mehanizama"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti osnovne kinematičke pojmove",
+       "dobar": "usporediti osnovne kinematičke pojmove"
+      },
+      {
+       "ishod": "protumačiti vrste gibanja",
+       "dobar": "usporediti različite vrste gibanja"
+      },
+      {
+       "ishod": "izračunati brzinu, ubrzanje, put, vrijeme",
+       "dobar": "analizirati utjecaj pojedinih veličina na izračun brzine, ubrzanja,: puta i: vremena"
+      },
+      {
+       "ishod": "protumačiti kinematiku krutog tijela",
+       "dobar": "komentirati kinematiku krutog tijela na primjeru iz prakse"
+      },
+      {
+       "ishod": "izračunati broj okretaja, kutnu brzinu i zakretni kut",
+       "dobar": "analizirati međusobnu ovisnost izračunatih veličina broja okretaja, kutne brzine i zakretnog kuta"
+      },
+      {
+       "ishod": "protumačiti kinematiku mehanizama (zglobno-polužnog, krivulinos. zunpčaničkos)",
+       "dobar": "usporediti kinematiku mehanizama na primjeru iz prakse"
+      },
+      {
+       "ishod": "analizirati vrste gibanja tijela",
+       "dobar": "ustanoviti sličnosti i razlike pojedinih vrsta gibanja"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Prepoznati vrstu gibanja",
+       "dobar": "Prepoznati vrstu gibanja uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati relativnu kutnu brzinu točke €",
+       "dobar": "Izračunati relativnu kutnu brzinu točke C uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati relativnu obodnu brzinu točke €",
+       "dobar": "Izračunati relativnu obodnu brzinu točke C uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati prijenosnu kutnu brzine točke Cp",
+       "dobar": "Izračunati prijenosnu kutnu brzine točke € uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati prijenosnu obodnu brzinu točke €",
+       "dobar": "Izračunati prijenosnu obodnu brzinu točke C uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati apsolutnu brzinu točke €",
+       "dobar": "Izračunati apsolutnu brzinu točke € uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati relativno i prijenosno ubrzanja točke C",
+       "dobar": "Izračunati relativno i prijenosno ubrzanja točke € uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati Koriolisovo ubrzanje točke €",
+       "dobar": "Izračunati Koriolisovo ubrzanje točke C uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati apsolutno ubrzanje točke €",
+       "dobar": "Izračunati apsolutno ubrzanje točke C uz podršku nastavnika"
+      }
+     ]
+    },
+    {
+     "id": "tehnicka-mehanika-siu3",
+     "naziv": "Dinamika",
+     "csvet": 1,
+     "teme": [
+      "Dinamika čestice",
+      "Impuls sile i veličina gibanja",
+      "Mehanička energija",
+      "Dinamika krutog tijela"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti aksiome dinamike",
+       "dobar": "povezati aksiome dinamike na primjeru iz prakse"
+      },
+      {
+       "ishod": "primijeniti osnovne zadatke dinamike (izračunati djelovanje sile, odrediti gibanje i ubrzanje)",
+       "dobar": "proračunati tražene veličine u problemskim zadatcima dinamike"
+      },
+      {
+       "ishod": "protumačiti dinamiku krutog tijela",
+       "dobar": "komentirati dinamiku krutog tijela na primjeru"
+      },
+      {
+       "ishod": "izračunati rad i snagu",
+       "dobar": "analizirati međusobnu ovisnost izračunatih veličina rada i snage na primjeru imi"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Izračunati masu i težinu",
+       "dobar": "Izračunati masu i težinu uz podršku z nastavnika:"
+      },
+      {
+       "ishod": "Izračunati dinamički moment inercije",
+       "dobar": "Izračunati dinamički moment inercije uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati obodnu silu",
+       "dobar": "Izračunati obodnu silu uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati kinetičku energiju i mehanički rad",
+       "dobar": "Izračunati kinetičku energiju i mehanički rad uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati snagu",
+       "dobar": "Izračunati snagu uz podršku nastavnika:"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tehnicki-materijali",
+   "naziv": "Tehnički materijali",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "tehnicki-materijali-siu1",
+     "naziv": "Struktura materijala i njezin utjecaj na svojstva",
+     "csvet": 1,
+     "teme": [
+      "Vrste i podjela tehničkih materijala",
+      "Svojstva tehničkih materijala",
+      "Osnove metalografije i kristalografije",
+      "Slitine",
+      "Odrednice za izbor tehničkih materijala s obzirom na strukturu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "navesti podjelu tehničkih materijala",
+       "dobar": "razlikovati metale, nemetale, sinterirane materijale, keramike, kompozite i pjene kao vrste tehničkih materijala"
+      },
+      {
+       "ishod": "opisati strukturu i kristalografiju metala",
+       "dobar": "komentirati metale prema unutrašnjoj građi i vrsti kristalnih rešetki"
+      },
+      {
+       "ishod": "opisati strukturu slitina",
+       "dobar": "identificirati slitine s obzirom na mehanizam nastanka i unutrašnju strukturu"
+      },
+      {
+       "ishod": "interpretirati utjecaj strukture na svojstva tehničkih materijala",
+       "dobar": "povezati strukturu materijala s njihovim svojstvima i primjenom u praksi"
+      }
+     ]
+    },
+    {
+     "id": "tehnicki-materijali-siu2",
+     "naziv": "Svojstva materijala i postupci njihova ispitivanja",
+     "csvet": 1,
+     "teme": [
+      "Vrste tehničkih materijala",
+      "Mehanička svojstva tehničkih materijala",
+      "Tehnološka svojstva tehničkih materijala",
+      "Utjecaj mikrostrukture i kemijskog sastava na svojstva materijala",
+      "Metode nerazornih ispitivanja tehničkih materijala"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati:: svojstva: tehničkih xi materijala 3",
+       "dobar": "razlikovati lik i mehanička, mehanička, tehnološka, tehnološka, fizikalna fizikalna i i kemijska kemijsk: svojstva j materijala"
+      },
+      {
+       "ishod": "protumačiti i izvesti postupke ispitivanja mehaničkih svojstava materijala",
+       "dobar": "provesti postupke ispitivanja materijala: čvrstoće na vlak i tlak, savijanje, torziju, smik, izvijanje, dinamičku izdržljivost, udarnu radnju loma i tvrdoće te komentirati rezultate ispitivanja"
+      },
+      {
+       "ishod": "protumačiti postupke ispitivanja tehnoloških svojstava materijala",
+       "dobar": "provesti postupke ispitivanja žice i limenih traka na previjanje, različitih materijala na savijanje te komentirati rezultate ispitivanja"
+      },
+      {
+       "ishod": "protumačiti ispitivanje mikrostrukture i kemijskog sastava materijala",
+       "dobar": "razlikovati ispitivanje mikrostrukture (mikroskopom) i kemijskog sastava materijala (iskrenjem, spektralna analiza)"
+      },
+      {
+       "ishod": "analizirati postupke nerazornih metoda ispitivanja unutarnjih pogrešaka materijala",
+       "dobar": "identificirati greške u strukturi materijala jednom od metoda bez razaranja"
+      }
+     ]
+    },
+    {
+     "id": "tehnicki-materijali-siu3",
+     "naziv": "Čelici i čelični ljevovi",
+     "csvet": 1,
+     "teme": [
+      "Proizvodnja sirovog željeza i čelika",
+      "Podjela čelika",
+      "Preradba sirovog željeza u ljevove",
+      "Označavanje i odabir čelika prema HRN i EN"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati proizvodnju sirovog željeza i čelika",
+       "dobar": "komentirati proizvodnju sirovog željeza i čelika različitim postupcima"
+      },
+      {
+       "ishod": "navesti podjelu i primjenu čelika",
+       "dobar": "kategorizirati čelike s obzirom na kemijski sastav, način proizvodnje i primjenu"
+      },
+      {
+       "ishod": "odrediti vrstu čelika prema standardnoj oznaci (HRN, ISO, EN)",
+       "dobar": "identificirati vrstu čelika prema standardnoj oznaci (HRN, ISO, EN)"
+      },
+      {
+       "ishod": "navesti vrste željeznih ljevova i njihovu primjenu",
+       "dobar": "klasificirati vrste željeznih ljevova s obzirom na kemijski sastav i primjenu u praksi"
+      },
+      {
+       "ishod": "odabrati čelik i lijev prema zadanim uvjetima",
+       "dobar": "izdvojiti vrstu čelika i/ili lijeva s obzirom na zahtjeve za praktičnu primjenu"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Opisati proizvodnju sirovog željeza i čelika",
+       "dobar": "Opisati proizvodnju sirovog željeza i čelika uz podršku nastavnika i članova tima"
+      },
+      {
+       "ishod": "Navesti podjelu i primjenu čelika",
+       "dobar": "Navesti podjelu i primjenu čelika uz pomoć primjera"
+      },
+      {
+       "ishod": "Odrediti vrstu čelika prema standardnoj oznaci (HRN, ISO, EN)",
+       "dobar": "Odrediti vrstu čelika prema standardnoj oznaci (HRN, ISO, EN) uz pisanu uputu"
+      },
+      {
+       "ishod": "Navesti vrste željeznih ljevova i njihovu primjenu",
+       "dobar": "Navesti vrste željeznih ljevova i njihovu primjenu uz pisanu uputu"
+      },
+      {
+       "ishod": "Odabrati čelik i lijev prema zadanim uvjetima",
+       "dobar": "Odabrati čelik i lijev prema zadanim uvjetima uz podršku nastavnika"
+      }
+     ]
+    },
+    {
+     "id": "tehnicki-materijali-siu4",
+     "naziv": "Obojeni metali",
+     "csvet": 1,
+     "teme": [
+      "Vrste i podjela obojenih metala",
+      "Primjena obojenih metala",
+      "Označavanje i odabir obojenih metala prema HRN i EN"
+     ],
+     "ishodi": [
+      {
+       "ishod": "navesti podjelu obojenih metala",
+       "dobar": "razlikovati vrste obojenih metala"
+      },
+      {
+       "ishod": "navesti primjenu obojenih metala i njihovih legura",
+       "dobar": "kategorizirati obojene metale obzirom na kemijski sastav, način proizvodnje i primjenu"
+      },
+      {
+       "ishod": "odrediti vrstu legure obojenog materijala prema standardnoj oznaci (HRN, ISO, EN)",
+       "dobar": "identificirati vrstu legure obojenog metala prema standardnoj oznaci"
+      },
+      {
+       "ishod": "odabrati obojeni metal i/ili leguru obojenog metala prema zadanim uvjetima (namjeni)",
+       "dobar": "izdvojiti vrstu obojenog metala obzirom na zahtjeve za praktičnu primjenu"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Navesti podjelu obojenih metala",
+       "dobar": "Navesti podjelu obojenih metala uz podršku nastavnika i članova tima"
+      },
+      {
+       "ishod": "Navesti primjenu obojenih metala i njihovih legura",
+       "dobar": "Navesti primjenu obojenih metala i njihovih legura uz pomoć primjera"
+      },
+      {
+       "ishod": "Odrediti vrstu legure obojenog materijala prema standardnoj oznaci (HRN, ISO, EN)",
+       "dobar": "Odrediti vrstu legure obojenog materijala prema standardnoj oznaci = (HRN, ISO, EN) uz pisanu uputu"
+      },
+      {
+       "ishod": "Odabrati obojeni metal i/ili leguru – obojenog metala prema zadanim uvjetima (namjeni)",
+       "dobar": "Odabrati obojeni metal i/ili leguru obojenog metala prema zadanim uvjetima (namjeni) uz pisanu uputu"
+      }
+     ]
+    },
+    {
+     "id": "tehnicki-materijali-siu5",
+     "naziv": "Nemetali i ostali tehnički materijali",
+     "csvet": 1,
+     "teme": [
+      "Polimeri i njihova svojstva",
+      "Sinterirani materijali",
+      "Svojstva kompozita i pjena",
+      "Keramika, staklo, drvo i abrazivi kao tehnički materijali",
+      "Odabir tehničkog materijala obzirom na namjenu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "navesti: postupke dobivanja IGARA i podjelu: polimernih i: materijala i",
+       "dobar": "identificirati vrste polimernih materijala s obzirom na postupak dobivanja"
+      },
+      {
+       "ishod": "analizirati svojstva i primjenu polimernih materijala",
+       "dobar": "izabrati polimerni materijal prema namjeni"
+      },
+      {
+       "ishod": "protumačiti postupak dobivanja i primjenu sinteriranih materijala",
+       "dobar": "razlikovati sinterirane materijale s obzirom na postupak dobivanja"
+      },
+      {
+       "ishod": "analizirati svojstva, podjelu i primjenu kompozita i pjena",
+       "dobar": "razlikovati kompozite i pjene prema svojstvima i primjeni"
+      },
+      {
+       "ishod": "protumačiti svojstva i primjenu ostalih tehničkih materijala, keramike, drva, stakla, abraziva",
+       "dobar": "usporediti svojstva i primjenu keramike, drva, stakla, abraziva"
+      },
+      {
+       "ishod": "izabrati materijal prema namjeni",
+       "dobar": "izabrati i sortirati tehnički materijal s obzirom na namjenu"
+      }
+     ]
+    },
+    {
+     "id": "tehnicki-materijali-siu6",
+     "naziv": "Osnove toplinskih obrada",
+     "csvet": 1,
+     "teme": [
+      "Žarenje",
+      "Kaljenje",
+      "Popuštanje i poboljšavanje",
+      "Termokemijske toplinske obrade",
+      "Odabir toplinske obrade s obzirom na tehnološke zahtjeve"
+     ],
+     "ishodi": [
+      {
+       "ishod": "analizirati postupke toplinske obrade s ciljem promjene strukture materijala",
+       "dobar": "razlikovati postupke toplinske obrade s ciljem promjene strukture materijala"
+      },
+      {
+       "ishod": "analizirati postupke toplinske obrade s ciljem promjene kemijskog sastava materijala (termokemijske obrade)",
+       "dobar": "razlikovati postupke termokemijske obrade materijala"
+      },
+      {
+       "ishod": "analizirati postupke površinskih kaljenja",
+       "dobar": "komentirati zakaljivost i prokaljivost materijala"
+      },
+      {
+       "ishod": "odabrati odgovarajući postupak toplinske obrade",
+       "dobar": "povezati postupak toplinske obrade s tehnološkim zahtjevom"
+      },
+      {
+       "ishod": "protumačiti princip i cilj toplinske obrade",
+       "dobar": "komentirati način i svrhu toplinske obrade na primjeru iz prakse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-dizajniranja-3d-proizvoda",
+   "naziv": "Osnove dizajniranja 3D proizvoda",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "osnove-dizajniranja-3d-proizvoda-siu1",
+     "naziv": "Dizajniranje 3D proizvoda",
+     "csvet": 4,
+     "teme": [
+      "Dizajniranje 3D proizvoda",
+      "Radno okruženje programskog alata za kreiranje 3D modela",
+      "Kreiranje 3D proizvoda"
+     ],
+     "ishodi": [
+      {
+       "ishod": "upotrijebiti estetske i praktične principe 3D dizajna u ideji i izvedbi",
+       "dobar": "osmisliti i oblikovati 3D objekt iz različitih projekcija"
+      },
+      {
+       "ishod": "istražiti postojeće resurse u svrhu dobivanja konkretnog 3D sadržaja",
+       "dobar": "ustanoviti sličnost postojećih proizvoda s dizajnom novog proizvoda"
+      },
+      {
+       "ishod": "opisati slijed nastajanja 3D sadržaja",
+       "dobar": "kreirati 3D sadržaj prema zadanim uvjetima"
+      },
+      {
+       "ishod": "odabrati teksturu materijala s obzirom na konačnu primjenu",
+       "dobar": "primijeniti odgovarajuću skupinu tekstura prema zadanom primjeru"
+      },
+      {
+       "ishod": "predložiti rješenje izrade 3D modela",
+       "dobar": "prezentirati rješenje izrade 3D modela"
+      },
+      {
+       "ishod": "izraditi tehničku dokumentaciju 3D proizvoda",
+       "dobar": "pripremiti i urediti tehničku dokumentaciju 3D proizvoda"
+      },
+      {
+       "ishod": "Osmišljavam dizajn nepreklopnog i preklopnog retrovizora koji zadovoljava postavljene zahtjeve",
+       "dobar": ""
+      },
+      {
+       "ishod": "Uspoređujem postojeće slične proizvode s dizajnom osmišljenih retrovizora",
+       "dobar": ""
+      },
+      {
+       "ishod": "Odabirem metodu modeliranja i primjenjujem odgovarajuće teksture",
+       "dobar": ""
+      },
+      {
+       "ishod": "Kreiram 3D modele retrovizora",
+       "dobar": ""
+      },
+      {
+       "ishod": "Pripremam tehničku dokumentaciju kreiranih modela retrovizora",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "precizna-mjerenja",
+   "naziv": "Precizna mjerenja",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "precizna-mjerenja-siu1",
+     "naziv": "Mjerenja u strojarstvu",
+     "csvet": 2,
+     "teme": [
+      "Mjerne veličine i jedinice",
+      "Greške mjerenja",
+      "Precizna mjerila",
+      "Nedužinska mjerenja u strojarstvu",
+      "Tolerancijska mjerila"
+     ],
+     "ishodi": [
+      {
+       "ishod": "koristiti mjerne jedinice ISO sustava protumačiti vrste i nastanak grešaka mjerenja",
+       "dobar": "sortirati mjerne jedinice ISO sustava u osnovne i izvedene analizirati vrste i nastanak grešaka mjerenja"
+      },
+      {
+       "ishod": "razlikovati precizna mjerila",
+       "dobar": "ustanoviti sličnost/razliku između pojedinih preciznih mjerila ovisno o mogućnostima i zahtjevu tehničke dokumentacije"
+      },
+      {
+       "ishod": "odabrati precizno mjerilo prema zahtjevima",
+       "dobar": "odabrati i upotrijebiti precizno mjerilo prema zahtjevima"
+      },
+      {
+       "ishod": "razlikovati nedužinska mjerenja u strojarstvu",
+       "dobar": "provesti nedužinska mjerenja u strojarstvu"
+      },
+      {
+       "ishod": "rukovati preciznim mjerilima",
+       "dobar": "koristiti precizna mjerila na propisan način"
+      },
+      {
+       "ishod": "izvoditi strojarska mjerenja preciznim mjerilima",
+       "dobar": "provesti strojarska mjerenja preciznim mjerilima i analizirati rezultate mjerenja"
+      },
+      {
+       "ishod": "izvoditi kontrolu tolerancijskim mjerilima",
+       "dobar": "provesti kontrolu tolerancijskim mjerilima i komentirati rezultate kontrole"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Mjeriti pomičnim mjerilom",
+       "dobar": "Mjeriti pomičnim mjerilom uz podršku nastavnika i"
+      },
+      {
+       "ishod": "Mjeriti mikrometrom",
+       "dobar": "Mjeriti mikrometrom uz podršku nastavnika:"
+      },
+      {
+       "ishod": "Skicirati strojni dio i kotirati prema rezultatima mjerenja",
+       "dobar": "Skicirati strojni dio i kotirati prema rezultatima mjerenja uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati apsolutnu pogrešku mjerenja",
+       "dobar": "Izračunati apsolutnu pogrešku mjerenja uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izračunati relativnu pogrešku mjerenja",
+       "dobar": "Izračunati relativnu pogrešku mjerenja uz podršku nastavnika"
+      },
+      {
+       "ishod": "Provesti kontrolu provrta uz pomoć tolerancijskog mjerila",
+       "dobar": "Provesti kontrolu provrta uz pomoć tolerancijskog mjerila uz podršku nastavnika"
+      },
+      {
+       "ishod": "Mjeriti broj okretaja centrifugalnim tahometrom",
+       "dobar": "Mjeriti broj okretaja centrifugalnim tahometrom uz podršku nastavnika"
+      }
+     ]
+    },
+    {
+     "id": "precizna-mjerenja-siu2",
+     "naziv": "Tehnike mjerenja",
+     "csvet": 2,
+     "teme": [
+      "Mjerni sustavi",
+      "Dužinska mjerenja",
+      "Kontrola oblika i položaja",
+      "Mjerenje osnovnih električnih veličina"
+     ],
+     "ishodi": [
+      {
+       "ishod": "koristiti mjerne sustave",
+       "dobar": "primijeniti mjerne sustave prema zahtjevima"
+      },
+      {
+       "ishod": "samostalno rukovati mjerilima",
+       "dobar": "koristiti mjerila na ispravan način"
+      },
+      {
+       "ishod": "odabrati precizno mjerilo prema postavljenim zahtjevima",
+       "dobar": "odabrati i upotrijebiti precizno mjerilo prema postavljenim zahtjevima"
+      },
+      {
+       "ishod": "uočiti moguće greške pri mjerenju",
+       "dobar": "protumačiti vrste i uzroke mogućih grešaka pri mjerenju"
+      },
+      {
+       "ishod": "mjeriti osnovne električne veličine",
+       "dobar": "provesti mjerenje osnovnih električnih veličina i napraviti mjerni izvještaj"
+      },
+      {
+       "ishod": "kalibrirati mjerilo",
+       "dobar": "provesti kalibriranje mjerila u zadanim mjernim uvjetima i napisati izvještaj"
+      },
+      {
+       "ishod": "održavati i pravilno zbrinuti mjerilo",
+       "dobar": "primijeniti ispravan način održavanja mjerila i njegova zbrinjavanja na ekološki prihvatljiv način"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "racunalno-sklopovlje",
+   "naziv": "Računalno sklopovlje",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "racunalno-sklopovlje-siu1",
+     "naziv": "Računalne tehnologije i sustavi",
+     "csvet": 3,
+     "teme": [
+      "Načela rada računala",
+      "Sklopovlje računala (hardver)",
+      "Programska podrška (softver)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati značajke i standarde kućišta računala te navesti standarde napajanja",
+       "dobar": "opisati značajke i standarde kućišta računala te navesti standarde napajanja, proizvođače i usporediti cijene"
+      },
+      {
+       "ishod": "razlikovati značajke i vrste RAM memorije te značajke uređaja za trajnu pohranu podataka",
+       "dobar": "razlikovati značajke i vrste RAM memorije, princip rada memorije te uređaje za pohranu podataka (USB,SSD,HDD)"
+      },
+      {
+       "ishod": "usporediti serijski i paralelni prijenos podataka",
+       "dobar": "usporediti serijski i paralelni prijenos podataka te navesti 5 priključaka za serijski i 5 za paralelni prijenos podataka"
+      },
+      {
+       "ishod": "objasniti značajke ulaznih i izlaznih uređaja računala",
+       "dobar": "objasniti značajke ulaznih i izlaznih uređaja računala i nabrojati 5 ulaznih i izlaznih uređaja"
+      },
+      {
+       "ishod": "protumačiti višejezgrene procesore i višeprocesorske sustave",
+       "dobar": "protumačiti višejezgrene procesore i višeprocesorske sustave i opisati tehnologiju proizvodnje procesora"
+      },
+      {
+       "ishod": "primijeniti programsku potporu za analizu rada računala",
+       "dobar": "primijeniti programsku potporu za analizu rada računala i interpretirati rezultate mjerenje"
+      },
+      {
+       "ishod": "instalirati operacijski sustav",
+       "dobar": "instalirati operacijski sustav i prateće aplikacije (Office, Adobe Reader, Chrome, 7-Zip)"
+      },
+      {
+       "ishod": "razlikovati komponente matične ploče osobnog računala",
+       "dobar": "razlikovati komponente matične ploče osobnog računala i objasniti princip rada matične ploče"
+      },
+      {
+       "ishod": "sastaviti sklopovske komponente osobnog računala",
+       "dobar": "sastaviti i testirati sklopovske komponente osobnog računala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poslovno-komuniciranje",
+   "naziv": "Poslovno komuniciranje",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "poslovno-komuniciranje-siu1",
+     "naziv": "Informacijsko-komunikacijske tehnologije",
+     "csvet": 2,
+     "teme": [
+      "Operacijski sustav i aplikacije",
+      "Program za zaštitu od zlonamjernih prijetnji",
+      "Program za tablično ix računanje x:",
+      "Program za izradu prezentacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "primijeniti osnovne korisničke programe operacijskog sustava za organiziranje mapa i datoteka, izradu crteža i obradu fotografija",
+       "dobar": "primijeniti osnovne i složenije korisničke programe operacijskog sustava za organiziranje mapa i datoteka, izradu crteža i obradu fotografija"
+      },
+      {
+       "ishod": "razlikovati zlonamjerne programe i prijetnje za računalni sustav",
+       "dobar": "razlikovati zlonamjerne programe i prijetnje za računalni sustav te ukloniti zlonamjerni program"
+      },
+      {
+       "ishod": "urediti tekst, tablicu, sliku uporabom uredske aplikacije za obradu teksta prema zadanim parametrima",
+       "dobar": "pripremiti tekst, tablicu, sliku uporabom uredske aplikacije za obradu teksta prema zadanim parametrima"
+      },
+      {
+       "ishod": "oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji za jednostavni tablični proračun",
+       "dobar": "oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji primjenjujući složeni korisnički tablični proračun"
+      },
+      {
+       "ishod": "napisati formule i osnovne funkcije u uredskoj aplikaciji za jednostavni tablični proračun",
+       "dobar": "napisati formule i funkcije u uredskoj aplikaciji primjenom složenoga korisničkog tabličnog proračuna"
+      },
+      {
+       "ishod": "primijeniti dizajn jednog ili više slajdova u uredskoj aplikaciji za izradu prezentacija prema zadanim uvjetima",
+       "dobar": "primijeniti dizajn 20 slajdova u uredskoj aplikaciji za izradu prezentacija prema zadanim uvjetima"
+      }
+     ]
+    },
+    {
+     "id": "poslovno-komuniciranje-siu2",
+     "naziv": "Komunikacija u timu",
+     "csvet": 1,
+     "teme": [
+      "Obilježja pisanih poslovnih komunikacija",
+      "Pisane poslovne komunikacije u fazi uspostavljanja kupoprodajnog posla – upit, ponuda",
+      "Operativne poslovne komunikacije i dokumentacija - narudžba, faktura, ugovor, plaćanje",
+      "Negativne poslovne komunikacije – teškoće u poslovanju - opomena, otklon, opoziv, reklamacija",
+      "Specijalne poslovne komunikacije – poziv na poslovni postupak, zapisnik",
+      "Dokumentacija povezana sa zapošljavanjem - molba za posao, životopis"
+     ],
+     "ishodi": [
+      {
+       "ishod": "objasniti važnost pravilne i učinkovite komunikacije i njene štetne učinke u slučaju izostanka pravilne komunikacije",
+       "dobar": "analizirati komunikacijske izazove koji se javljaju tijekom timskih aktivnosti"
+      },
+      {
+       "ishod": "primijeniti učinkovite komunikacijske vještine u interakciji sa suradnicima i nadređenima tijekom dodijeljenog zadatka",
+       "dobar": "primijeniti različite aspekte učinkovite komunikacije, uključujući aktivno slušanje, postavljanje relevantnih pitanja i jasno izražavanje ideja i informacija tijekom interakcije s kolegama i nadređenima"
+      },
+      {
+       "ishod": "objasniti važnost timskog rada i njegove učinke na rad",
+       "dobar": "poticati članove tima na zajednički rad radi postizanja ciljeva"
+      },
+      {
+       "ishod": "primijeniti timski rad tijekom dodijeljenog zadatka",
+       "dobar": "sudjelovati u timskim aktivnostima, doprinoseći postizanju ciljeva tima svojim doprinosom, suradnjom s kolegama i pridržavanjem timskih normi i pravila"
+      },
+      {
+       "ishod": "uputiti jasno i precizno članove tima u vezi s radnim zadatcima",
+       "dobar": "dati precizne smjernice, rokove i očekivanja kako bi se olakšalo razumijevanje i izvedba zadataka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "primjenjeno-oblikovanje-i-animiranje",
+   "naziv": "Primjenjeno oblikovanje i animiranje",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "primjenjeno-oblikovanje-i-animiranje-siu1",
+     "naziv": "Oblikovanje 3D proizvoda i priprema za animaciju",
+     "csvet": 3,
+     "teme": [
+      "Osmišljavanje i analiza proizvoda",
+      "Oblikovanje 3D modela proizvoda"
+     ],
+     "ishodi": [
+      {
+       "ishod": "oblikovati konačni 3D model u skladu s optimalnim načinom za njegovu konkretnu uporabu",
+       "dobar": "izraditi konačni 3D model u skladu s optimalnim načinom za njegovu konkretnu uporabu"
+      },
+      {
+       "ishod": "odabrati i koristiti odgovarajući 3D softver u skladu s konačnom ulogom 3D proizvoda",
+       "dobar": "koristiti metode i alate 3D softvera pri izradi 3D modela proizvoda"
+      },
+      {
+       "ishod": "oblikovati animaciju u tehničkom okviru krajnjih potreba i ograničenja zadane 3D kamere",
+       "dobar": "izraditi animaciju u skladu sa zadanim uvjetima i ograničenjima"
+      },
+      {
+       "ishod": "Osmišljavam dizajn kuhala za vodu koji zadovoljava postavljene zahtjeve.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izrađujem 3D modele elemenata kuhala za vodu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Razmještam elektroničke komponente unutar kućišta kuhala za vodu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Spajam sve elemente 3D modela kuhala za vodu u funkcionalnu cjelinu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Pripremam izrađen 3D model za korištene u programima za animaciju.",
+       "dobar": ""
+      }
+     ]
+    },
+    {
+     "id": "primjenjeno-oblikovanje-i-animiranje-siu2",
+     "naziv": "Osnove animacije",
+     "csvet": 3,
+     "teme": [
+      "Osnovni elementi i tehnike animacije",
+      "Izrada animacija. 1"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti zahtjeve kupca prilikom izrade animacije",
+       "dobar": "raščlaniti zahtjeve kupca u manje elemente animacije"
+      },
+      {
+       "ishod": "koristiti radno sučelje programa za animaciju",
+       "dobar": "primijeniti naredbe i metode programa za izradu animacija"
+      },
+      {
+       "ishod": "upotrijebiti tehničke principe potrebne za animaciju",
+       "dobar": "razlikovati tehnike kreiranja i vrstu animacije"
+      },
+      {
+       "ishod": "kreirati animaciju zadanog modela",
+       "dobar": "kreirati scenarij, razraditi scenu i likove animacije"
+      },
+      {
+       "ishod": "Analiziram zahtjev kupca te predlažem izmjene ili poboljšanja.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Raščlanjujem ideju animacije na sastavne elemente.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Kreiram likove potrebne za animaciju.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Razrađujem scenu i scenarij animacije.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Odabirem odgovarajuće tehničke principe pri izradi.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Predstavljam gotovu animaciju.",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anatomija-3d-modela",
+   "naziv": "Anatomija 3D modela",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "anatomija-3d-modela-siu1",
+     "naziv": "Specifikacije 3D modela",
+     "csvet": 4,
+     "teme": [
+      "Visoko poligonalno (High poly) modeliranje",
+      "Retopologija",
+      "Nisko poligonalno (Low poly) modeliranje",
+      "UV mapiranje",
+      "Teksturiranje i bojanje",
+      "Izrada animacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "odabrati broj poligona u modelu ovisno o ciljanoj platformi",
+       "dobar": "povezati broj poligona u modelu ovisno o ciljanoj platformi"
+      },
+      {
+       "ishod": "odabrati veličinu, tip i broj tekstura modela ovisno o ciljanoj platformi utvrditi potrebu za kreiranjem animacije prilikom planiranja modela",
+       "dobar": "povezati veličinu, tip i broj tekstura ovisno o ciljanoj platformi odabrati animaciju prilikom planiranja modela"
+      },
+      {
+       "ishod": "izabrati tip animacije (skeletalna, objektna, proceduralna) ovisno o svojstvima modela",
+       "dobar": "povezati tip animacije (skeletalna, objektna, proceduralna) ovisno o svojstvima modela"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ugradnja-armature-u-3d-model",
+   "naziv": "Ugradnja armature u 3D model",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "ugradnja-armature-u-3d-model-siu1",
+     "naziv": "Ugradnja sustava u 3D model za potrebe animacije",
+     "csvet": 4,
+     "teme": [
+      "Kreiranje kostura",
+      "Povezivanje kostura s 3D modelom",
+      "Izrada animacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "koristiti radno sučelje programa za ugradnju sustava u 3D model za potrebe animacije",
+       "dobar": "odabrati radno sučelje programa za ugradnju sustava u 3D model za potrebe animacije"
+      },
+      {
+       "ishod": "odabrati kosti koje predstavljaju kostur modela",
+       "dobar": "izdvojiti kosti koje predstavljaju kostur modela"
+      },
+      {
+       "ishod": "Opisati upravljač i učinke svakog dijela kretanja modela",
+       "dobar": "napraviti upravljač za svaki dio kretanja modela"
+      },
+      {
+       "ishod": "upotrijebiti sustav za uvjetovano kretanje modela",
+       "dobar": "prezentirati sustav za uvjetovano kretanje modela na jednostavnom primjeru"
+      },
+      {
+       "ishod": "protumačiti gibanje pojedinih dijelova na osnovu njihove funkcije izrađenog 3D modela",
+       "dobar": "prezentirati gibanje pojedinih dijelova na osnovu njihove funkcije izrađenog 3D modela"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "odrzavanje-3d-uredaja",
+   "naziv": "Održavanje 3D uređaja",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "odrzavanje-3d-uredaja-siu1",
+     "naziv": "Dijagnostika i održavanje 3D uređaja",
+     "csvet": 4,
+     "teme": [
+      "Osnove dijagnostike i održavanja",
+      "Preventivno održavanje 3D uređaja",
+      "Korektivno održavanje 3D uređaja (simptomi i otklanjanje kvarova)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "primijeniti postupke propisane od proizvođača za testiranje ispravnosti 3D uređaja",
+       "dobar": "analizirati rezultate dobivene postupcima testiranja ispravnosti 3D uređaja"
+      },
+      {
+       "ishod": "koristiti programske alate, uređaje i opremu potrebnu za otkrivanje i uklanjanje kvarova na 3D uređajima",
+       "dobar": "odabrati i samostalno koristiti programske alate, uređaje i opremu potrebnu za otkrivanje i uklanjanje kvarova na 3D uređajima"
+      },
+      {
+       "ishod": "utvrditi potrebne servisne postupke s obzirom na dijagnosticirani kvar na 3D uređajima",
+       "dobar": "preispitati moguće servisne postupke s obzirom na dijagnosticirani kvar na 3D uređajima"
+      },
+      {
+       "ishod": "otkriti jednostavne mehaničke i programske kvarove na 3D uređajima",
+       "dobar": "identificirati uzroke i ukloniti jednostavne mehaničke i programske kvarove na 3D uređajima"
+      },
+      {
+       "ishod": "provoditi postupke preventivnog održavanja 3D uređaja",
+       "dobar": "planirati i provoditi postupke preventivnog održavanja 3D uređaja"
+      },
+      {
+       "ishod": "izabrati odgovarajuće elemente ili sklopove prilikom otklanjanja kvarova i zamijeniti dijelove na 3D uređajima",
+       "dobar": "izabrati odgovarajuće elemente ili sklopove prilikom otklanjanja kvarova i zamijeniti dijelove na 3D uređajima s obzirom na dostupnost na tržištu"
+      },
+      {
+       "ishod": "razlikovati sastavne elemente 3D uređaja",
+       "dobar": "analizirati sastavne elemente 3D uređaja te ustanoviti sličnosti i razlike među različitim 3D uređajima"
+      },
+      {
+       "ishod": "povezati elemente 3D uređaja u funkcionalnu cjelinu",
+       "dobar": "povezati i prilagoditi elemente 3D uređaja u funkcionalnu cjelinu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elektrotehnika-i-elektronika",
+   "naziv": "Elektrotehnika i elektronika",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "elektrotehnika-i-elektronika-siu1",
+     "naziv": "Elektrotehničke osnove",
+     "csvet": 3,
+     "teme": [
+      "Osnovne električne veličine",
+      "Krugovi istosmjerne struje",
+      "Elektromagnetizam",
+      "Mjerenje napona, struje i otpora"
+     ],
+     "ishodi": [
+      {
+       "ishod": "objasniti vrste i osnovne veličine električne struje (strujni krug, jakost, napon, otpor)",
+       "dobar": "protumačiti vrste i osnovne veličine električne struje (strujni krug, jakost, napon, otpor)"
+      },
+      {
+       "ishod": "izračunati osnovne veličine električne struje (strujni krug, jakost, napon, otpor)",
+       "dobar": "izračunati osnovne veličine električne struje (strujni krug, jakost, napon, otpor) s manjim pogreškama u proračunu"
+      },
+      {
+       "ishod": "primijeniti osnovne zakone elektrotehnike (Ohmov, Kirchhoffovi)",
+       "dobar": "primijeniti osnovne zakone elektrotehnike pri proračunu struje, napona i otpora u električnim mrežama"
+      },
+      {
+       "ishod": "objasniti elektromagnetsku indukciju",
+       "dobar": "protumačiti elektromagnetsku indukciju"
+      },
+      {
+       "ishod": "koristiti mjerne instrumente za mjerenje istosmjernih i izmjeničnih veličina",
+       "dobar": "odabrati i koristiti mjerne instrumente za mjerenje istosmjernih i izmjeničnih veličina"
+      },
+      {
+       "ishod": "Povezuje strujni krug s mjernim instrumentima i trošilima.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Mjeri napon i struju.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izračunava snagu trošila.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Proračunava vrijeme napajanja trošila akumulatorom.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Povezati strujni krug s mjernim instrumentima i trošilima",
+       "dobar": "Objasniti način spajanja mjernih instrumenata i trošila uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izmjeriti Ki napon i: struju:",
+       "dobar": "Odabrati postavke mjernih instrumenata uz pomoć priručnika"
+      },
+      {
+       "ishod": "Izračunati snagu trošila",
+       "dobar": "Izračunati snagu trošila uz podršku nastavnika:"
+      },
+      {
+       "ishod": "Proračunati vrijeme napajanja trošila akumulatorom",
+       "dobar": "Proračunati vrijeme napajanja trošila akumulatorom uz podršku nastavnika"
+      }
+     ]
+    },
+    {
+     "id": "elektrotehnika-i-elektronika-siu2",
+     "naziv": "Elektroničke osnove",
+     "csvet": 1,
+     "teme": [
+      "Sklopovi s diodama",
+      "Osnovni sklopovi s bipolarnim tranzistorima",
+      "Osnovni sklopovi s unipolarnim tranzistorima",
+      "Multivibratori"
+     ],
+     "ishodi": [
+      {
+       "ishod": "objasniti rad PN diode i osnovnih diodnih sklopova u analognoj i impulsnoj elektronici",
+       "dobar": "protumačiti rad PN diode i osnovnih diodnih sklopova u analognoj i impulsnoj elektronici"
+      },
+      {
+       "ishod": "opisati načelo rada bipolarnog i unipolarnog tranzistora",
+       "dobar": "razlikovati načelo rada bipolarnog i unipolarnog tranzistora"
+      },
+      {
+       "ishod": "objasniti načelo rada tranzistorske sklopke",
+       "dobar": "protumačiti načelo rada tranzistorske sklopke"
+      },
+      {
+       "ishod": "opisati svojstva multivibratora i njihovu primjenu",
+       "dobar": "razlikovati svojstva multivibratora i njihovu primjenu"
+      },
+      {
+       "ishod": "Osmišljava izvedbu logičkog sklopa I (AND) uz pomoć dvaju bipolarna tranzistora.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izabire odgovarajući tranzistor.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izračunava vrijednosti otpora i struja u sklopu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Kreira simulaciju i provjerava rad sklopa u računalnom programu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izvodi spajanje sklopa na eksperimentalnoj pločici.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Mjeri vrijednost izlaznog napona ovisno o kombinacijama napona na ulazu sklopa.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Osmisliti izvedbu logičkog sklopa I (AND) uz pomoć dvaju bipolarnih tranzistora",
+       "dobar": "Opisati princip rada logičkog sklopa I (AND) prema gotovoj shemi sklopa uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izabrati odgovarajući tranzistor",
+       "dobar": "Objasniti parametre tranzistora uz pomoć priručnika"
+      },
+      {
+       "ishod": "Izračunati vrijednosti otpora i struja u sklopu",
+       "dobar": "Usporediti vrijednosti otpora i struja u sklopu uz podršku nastavnika"
+      },
+      {
+       "ishod": "Kreirati simulaciju i provjeriti rad sklopa u računalnom programu",
+       "dobar": "Povezati sklop u računalnom programu uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izvesti spajanje sklopa na eksperimentalnoj pločici",
+       "dobar": "Odabrati elemente potrebne za spajanje sklopa uz pomoć priručnika"
+      },
+      {
+       "ishod": "Mjeriti vrijednost izlaznog napona ovisno o kombinacijama napona na ulazu sklopa",
+       "dobar": "Odabrati i spojiti instrument za mjerenje vrijednosti napona uz podršku nastavnika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "strojni-elementi",
+   "naziv": "Strojni elementi",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "strojni-elementi-siu1",
+     "naziv": "Osnove elemenata strojeva",
+     "csvet": 2,
+     "teme": [
+      "ISO sustav tolerancija (dimenzija i oblika)",
+      "Vrste elemenata strojeva",
+      "Rastavljivi spojevi",
+      "Nerastavljivi spojevi",
+      "Izrada i analiza strojarske konstrukcije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "navesti podjelu elemenata strojeva razlikovati elemente strojeva za nerastavljive spojeve",
+       "dobar": "razlikovati elemente strojeva i njihovu primjenu odabrati elemente za nerastavljive spojeve za zadani primjer"
+      },
+      {
+       "ishod": "razlikovati elemente strojeva za rastavljive spojeve",
+       "dobar": "odabrati elemente za rastavljive spojeve za zadani primjer"
+      },
+      {
+       "ishod": "opisati primjenu osovina, vratila, ležajeva i spojki",
+       "dobar": "analizirati primjenu osovina, vratila, ležajeva i spojki na primjerima u praksi"
+      },
+      {
+       "ishod": "razlikovati elemente i uređaje za podmazivanje, protok i brtvljenje",
+       "dobar": "odabrati elemente i uređaje za podmazivanje, protok i brtvljenje za zadani primjer"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Odrediti odstupanje od nazivne mjere i tolerancijsko polje",
+       "dobar": "Opisati način određivanja gornje i donje nazivne mjere te tolerancijskog polja za nazivnu vrijednost"
+      },
+      {
+       "ishod": "Razlikovati vrste strojnih elemenata",
+       "dobar": "Razlikovati osnovne vrste elemenata prema crtežu"
+      },
+      {
+       "ishod": "Opisati način i korake ostvarivanja rastavljivog i/ili nerastavljivog strojnog sklopa",
+       "dobar": "Opisati način i korake ostvarivanja strojnog sklopa (konstrukcije) na temelju primjera"
+      },
+      {
+       "ishod": "Izabrati elemente i izraditi proračun strojnih elemenata prema tehničkom crtežu",
+       "dobar": "Izabrati strojne elemenata prema tehničkom crteža uz podršku nastavnika i učenika iz tima kojemu pripada (kada se radi o timskom načinu rada)"
+      },
+      {
+       "ishod": "Spojiti strojne elemente u funkcionalnu cjelinu",
+       "dobar": "Spojiti strojne elemente u funkcionalnu cjelinu uz podršku nastavnika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tehnoloski-procesi-na-klasicnim-strojevima",
+   "naziv": "Tehnološki procesi na klasičnim strojevima",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "tehnoloski-procesi-na-klasicnim-strojevima-siu1",
+     "naziv": "Konvencionalni alatni strojevi",
+     "csvet": 1,
+     "teme": [
+      "Vrste konvencionalnih alatnih strojeva",
+      "Dijelovi konvencionalnih alatnih strojeva i njihova uloga",
+      "Stezanje predmeta obrade i reznog alata",
+      "Izrada predmeta obrade na konvencionalnom alatnom stroju"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati konvencionalne alatne strojeve s obzirom na tehnologiju obrade (pile, tokarilice, glodalice, bušilice, blanjalice, brusilice, strojeve za izradu zupčanika i dr.)",
+       "dobar": "identificirati dijelove pojedine vrste konvencionalnoga alatnog stroja"
+      },
+      {
+       "ishod": "protumačiti karakteristike i način rada alatnog stroja opisati funkciju mehaničkih sklopova alatnih strojeva",
+       "dobar": "komentirati namjenu alatnog stroja i razlikovati vrste gibanja pokretnih dijelova stroja razlikovati mehaničke sklopove (noseće, vodeće i pogonske elemente) alatnog stroja i objasniti njihovu ulogu u procesu obrade"
+      },
+      {
+       "ishod": "protumačiti načine stezanja predmeta obrade",
+       "dobar": "predložiti steznu napravu i način stezanja predmeta obrade s obzirom na oblik i dimenzije istoga te vrstu obrade koju je potrebno primijeniti"
+      },
+      {
+       "ishod": "protumačiti načine stezanja alata",
+       "dobar": "predložiti način stezanja alata obzirom na materijal i vrstu obrade koju je potrebno primijeniti"
+      },
+      {
+       "ishod": "primijeniti odabrani alatni stroj i pribor u radnom procesu",
+       "dobar": "primijeniti određenu vrstu stroja, alata, režime rada, način stezanja alata i predmeta obrade s obzirom na materijal predmeta obrade i zahtijevanu kvalitetu površine"
+      }
+     ]
+    },
+    {
+     "id": "tehnoloski-procesi-na-klasicnim-strojevima-siu2",
+     "naziv": "Razrada tehnoloških procesa za konvencionalne strojeve",
+     "csvet": 2,
+     "teme": [
+      "Elementi tehnološkog i proizvodnog procesa",
+      "Stezni, rezni i mjerni alati za rad na konvencionalnim strojevima",
+      "Režimi obrade na konvencionalnim strojevima",
+      "Kalkulacija vremena izrade i troškova proizvodnje",
+      "Tehnološka dokumentacija",
+      "Razrada tehnoloških procesa",
+      "Izrada predmeta na konvencionalnim strojevima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati proizvodni i tehnološki proces",
+       "dobar": "razlikovati karakteristike proizvodnog i tehnološkog procesa."
+      },
+      {
+       "ishod": "definirati elemente tehnološkog procesa",
+       "dobar": "povezati elemente tehnološkog procesa u smislenu cjelinu."
+      },
+      {
+       "ishod": "izabrati potrebne alate (stezne, rezne, mjerne)",
+       "dobar": "izabrati stezne, rezne i mjerne alate s obzirom na oblik i materijal predmeta obrade"
+      },
+      {
+       "ishod": "protumačiti i odabrati parametre (režime) obrade",
+       "dobar": "analizirati materijal predmeta obrade i kvalitetu obradu koju je potrebno postići te odrediti parametre obrade"
+      },
+      {
+       "ishod": "izraditi kalkulaciju troškova proizvodnje",
+       "dobar": "proračunati kalkulaciju troškova proizvodnje obzirom na vrstu proizvodnog: procesa"
+      },
+      {
+       "ishod": "izračunati vremena izrade",
+       "dobar": "proračunati ukupno vrijeme izrade s obzirom na ukupan broj operacija 3 u proizvodnom i procesu"
+      },
+      {
+       "ishod": "izraditi tehnološku dokumentaciju",
+       "dobar": "izraditi određene dokumente (plan stezanja, plan alata i operacijski list) tehnološke dokumentacije potrebne za proizvodni proces"
+      },
+      {
+       "ishod": "koristiti kataloge alata i strojeva",
+       "dobar": "analizirati podatke iz kataloga i alata te odabrati određene alate za proizvodni proces jednostavnog strojnog dijela"
+      },
+      {
+       "ishod": "razraditi tehnološki proces prema radioničkom crtežu za izradu predmeta na klasičnim strojevima",
+       "dobar": "analizirati radionički crtež te izračunati režime rada i vrijeme izrade predmeta na klasičnom stroju (bušilici)"
+      },
+      {
+       "ishod": "izraditi jednostavni predmet prema razrađenom tehnološkom procesu",
+       "dobar": "stegnuti predmet obrade na radni stol bušilice i alat u steznu glavu te prema planiranom tehnološkom procesu i izvršiti određene radne operacije na predmetu obrade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aditivne-tehnologije",
+   "naziv": "Aditivne tehnologije",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "aditivne-tehnologije-siu1",
+     "naziv": "Lijevanje i aditivne tehnologije",
+     "csvet": 4,
+     "teme": [
+      "Lijevanje u jednokratne kalupe",
+      "Lijevanje u višekratne kalupe",
+      "Specijalni postupci lijevanja",
+      "Podjela aditivnih tehnologija",
+      "Faze nastajanja 3D predmeta",
+      "Ispis 3D predmeta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti osnove metalurgije lijevanja",
+       "dobar": "identificirati osnovne komponente uljevnog sustava i korake postupka lijevanja"
+      },
+      {
+       "ishod": "analizirati sličnosti i razlike postupaka lijevanja u pješčane kalupe i lijevanja u metalne kalupe",
+       "dobar": "usporediti prednosti i nedostatke postupaka lijevanja u pješčane i metalne kalupe"
+      },
+      {
+       "ishod": "opisati specijalne postupke lijevanja",
+       "dobar": "razlikovati specijalne postupke lijevanja i opisati njihove karakteristike"
+      },
+      {
+       "ishod": "protumačiti princip aditivnih tehnologija",
+       "dobar": "razlikovati subtraktivnu (skida se materijal) od aditivne (dodaje se materijal) tehnologije"
+      },
+      {
+       "ishod": "opisati postupak i korake 3D ispisa predmeta",
+       "dobar": "opisati postupak ispisa 3D predmeta jednom od metoda aditivne tehnologije"
+      },
+      {
+       "ishod": "ispisati 3D jednostavni model",
+       "dobar": "izraditi jednostavni 3D model"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skeniranje-i-ispis-3d-modela",
+   "naziv": "Skeniranje i ispis 3D modela",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "skeniranje-i-ispis-3d-modela-siu1",
+     "naziv": "3D skeniranje korištenjem 3D skenera",
+     "csvet": 2,
+     "teme": [
+      "3D skeneri",
+      "Proces 3D skeniranja i obrade"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati tipove 3D skenera",
+       "dobar": "analizirati prednosti i nedostatke pojedinih 3D skenera"
+      },
+      {
+       "ishod": "pripremiti model/objekt za 3D skeniranje",
+       "dobar": "procijeniti mogućnost skeniranja određenog objekta s obzirom na boju i vrstu površine"
+      },
+      {
+       "ishod": "izraditi 3D snimak modela/objekta",
+       "dobar": "koristiti 3D skener za dobivanje 3D snimke modela"
+      },
+      {
+       "ishod": "analizirati dobivene rezultate 3D skeniranja",
+       "dobar": "procijeniti potrebne postupke optimizacije dobivenog modela"
+      },
+      {
+       "ishod": "pripremiti 3D model za korištenje u drugim programima",
+       "dobar": "izvesti dobiveni 3D model u odgovarajućem formatu"
+      }
+     ]
+    },
+    {
+     "id": "skeniranje-i-ispis-3d-modela-siu2",
+     "naziv": "Ispis 3D modela",
+     "csvet": 3,
+     "teme": [
+      "3D printeri i parametri ispisa",
+      "Rukovanje 3D printerom",
+      "Dorada ispisanih modela"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati format 3D crteža od formata za 3D ispis",
+       "dobar": "objasniti značajke formata za 3D ispis"
+      },
+      {
+       "ishod": "koristiti softver za ispis 3D modela",
+       "dobar": "analizirati utjecaj parametara softvera za ispis 3D modela na kvalitetu ispisa"
+      },
+      {
+       "ishod": "analizirati utjecaj položaja 3D modela u programu na kvalitetu ispisa",
+       "dobar": "prilagoditi orijentaciju modela u programu s obzirom na kvalitetu ispisa"
+      },
+      {
+       "ishod": "rukovati uređajem za 3D ispis",
+       "dobar": "pripremiti uređaj za 3D ispis"
+      },
+      {
+       "ishod": "izabrati pravilne postupke dorade ispisanog proizvoda u svrhu njegovog završetka, ovisno o tehničkim svojstvima materijala",
+       "dobar": "primijeniti pravilne postupke dorade ispisanog proizvoda"
+      },
+      {
+       "ishod": "pravilno odabrati materijal i tehnologiju izrade",
+       "dobar": "prilagoditi parametre softvera za ispis 3D modela odabranom materijalu 3"
+      }
+     ]
+    },
+    {
+     "id": "skeniranje-i-ispis-3d-modela-siu3",
+     "naziv": "Očuvanje okoliša u području 3D tehnologija",
+     "csvet": 2,
+     "teme": [
+      "Zaštita okoliša"
+     ],
+     "ishodi": [
+      {
+       "ishod": "interpretirati važeće propise o zaštiti okoliša",
+       "dobar": "primijeniti važeće propise o zaštiti okoliša"
+      },
+      {
+       "ishod": "analizirati otpad prema važećoj klasifikaciji",
+       "dobar": "razvrstati otpad prema važećoj klasifikaciji"
+      },
+      {
+       "ishod": "identificirati posebne vrste otpada",
+       "dobar": "zbrinuti posebne vrste otpada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "izrada-3d-modela",
+   "naziv": "Izrada 3D modela",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "izrada-3d-modela-siu1",
+     "naziv": "Pripremanje radnog mjesta u području 3D tehnologija",
+     "csvet": 2,
+     "teme": [
+      "Materijali u aditivnim i CNC tehnologijama",
+      "Specifikacije uređaja u aditivnim i CNC tehnologijama",
+      "Prilagodba modela i uređaja u programskim alatima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "prilagoditi radno mjesto, alate, pribore, naprave i uređaje prema traženom proizvodu",
+       "dobar": "pripremiti radno mjesto, alate, pribore, naprave i uređaje prema traženom proizvodu"
+      },
+      {
+       "ishod": "odabrati materijale potrebne za provedbu radnih zadataka na_ radnom mjestu, ovisno o načinu proizvodnje",
+       "dobar": "pripremiti materijale potrebne za provedbu radnih zadataka na radnom mjestu, ovisno o načinu proizvodnje"
+      },
+      {
+       "ishod": "razmotriti radne postupke (priprema modela, datoteka, softwarea, podešavanje parametara stroja) prema radnim uputama",
+       "dobar": "provesti radne postupke (priprema modela, datoteka, softwarea, podešavanje parametara stroja) prema radnim uputama"
+      },
+      {
+       "ishod": "provjeriti ispravnost opreme, alata, materijala i zaštitne opreme",
+       "dobar": "utvrditi ispravnost opreme, alata, materijala i zaštitne opreme"
+      },
+      {
+       "ishod": "Odabire odgovarajući filament, 3D printer i alate.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Priprema 3D printer.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izvodi model proizvoda u odgovarajući format.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Prilagođava parametre izrade.",
+       "dobar": ""
+      }
+     ]
+    },
+    {
+     "id": "izrada-3d-modela-siu2",
+     "naziv": "Praktična izrada 3D modela",
+     "csvet": 3,
+     "teme": [
+      "Realizacija projekta",
+      "Vođenje tehničke dokumentacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "istražiti informacije o projektnom zadatku za zadani 3D proizvod/model",
+       "dobar": "analizirati informacije o projektnom zadatku za zadani 3D proizvod/model"
+      },
+      {
+       "ishod": "analizirati mogućnosti realizacije projektnog zadatka za zadani 3D proizvod/model",
+       "dobar": "procijeniti mogućnosti realizacije projektnog zadatka za zadani 3D proizvod/model"
+      },
+      {
+       "ishod": "definirati faze realizacije projektnog zadatka za zadani 3D proizvod/model",
+       "dobar": "isplanirati faze realizacije projektnog zadatka za zadani 3D proizvod/model"
+      },
+      {
+       "ishod": "odabrati potreban materijal za izradbu projekta za zadani 3D proizvod/model napraviti projektni zadatak za zadani 3D proizvod/model",
+       "dobar": "pripremiti potreban materijal za izradu projekta za zadani 3D proizvod/model napraviti i spojiti komponente u cjelinu u svrhu dobivanja konačnog rezultata projektnog zadatka."
+      },
+      {
+       "ishod": "prikupiti i dokumentirati sav materijal o projektnom zadatku za zadani 3D proizvod/model",
+       "dobar": "organizirati sav materijal o projektnom zadatku za zadani 3D proizvod/model"
+      },
+      {
+       "ishod": "analizirati izrađeni projekt za zadani 3D proizvod/model",
+       "dobar": "prezentirati izrađeni projekt za zadani 3D proizvod/model"
+      },
+      {
+       "ishod": "Analiziram projektni zadatak.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Planiram realizaciju projektnog zadatka.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Dizajniram vijak, maticu i viličasto-okasti ključ.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Pripremam materijal za izradu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Pravim vijak, maticu i viličasto-okasti ključ odabranom tehnologijom.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Sastavljam projektnu dokumentaciju.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Prezentiram projekt.",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dizajn-proizvoda-pomocu-racunala",
+   "naziv": "Dizajn proizvoda pomoću računala",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "dizajn-proizvoda-pomocu-racunala-siu1",
+     "naziv": "3D modeliranje pomoću CAD programa",
+     "csvet": 3,
+     "teme": [
+      "Osnovne naredbe za crtanje profila",
+      "3D modeliranje",
+      "Sastavljanje dijelova u sklopove i proizvode",
+      "Dizajn mehanizama i njihova simulacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "koristiti CAD program za 3D modeliranje prema standardima tehničkog crtanja",
+       "dobar": "primijeniti CAD program za 3D modeliranje strojnih dijelova prema standardima tehničkog crtanja"
+      },
+      {
+       "ishod": "izraditi 3D modele dijelova pomoću CAD programa za 3D oblikovanje",
+       "dobar": "kreirati 3D modele dijelova pomoću CAD programa za 3D oblikovanje prema postavljenim uvjetima"
+      },
+      {
+       "ishod": "oblikovati modele podsklopova i sklopova, odnosno proizvoda u 3D prikazu",
+       "dobar": "povezati 3D modele dijelova u podsklopove i sklopove odnosno proizvode"
+      },
+      {
+       "ishod": "primijeniti materijale na 3D dijelovima",
+       "dobar": "odabrati vrstu materijala za pojedine dijelove iz kataloga materijala 3D programa"
+      },
+      {
+       "ishod": "prepoznati standardne dijelove u podsklopu, sklopu odnosno proizvodu",
+       "dobar": "primijeniti standardne dijelove pri oblikovanju podsklopova, sklopova i proizvoda"
+      },
+      {
+       "ishod": "izraditi simulaciju gibanja dijelova u sklopu odnosno proizvodu pomoću CAD programa za 3D modeliranje",
+       "dobar": "provesti simulaciju gibanja dijelova u sklopu odnosno proizvodu pomoću CAD programa za 3D modeliranje obzirom na funkciju dijelova"
+      }
+     ]
+    },
+    {
+     "id": "dizajn-proizvoda-pomocu-racunala-siu2",
+     "naziv": "Povezivanje sastavnih sekvenci u gotov 3D proizvod",
+     "csvet": 2,
+     "teme": [
+      "Niskopoligonalni 3Dmodeli",
+      "UV mape",
+      "Teksturiranje 3D modela",
+      "Animacija 3D modela"
+     ],
+     "ishodi": [
+      {
+       "ishod": "oblikovati pojedine sekvence 3D proizvoda",
+       "dobar": "kreirati pojedine sekvence 3D proizvoda ovisno o načinu nastajanja istih"
+      },
+      {
+       "ishod": "povezati pojedine sekvence 3D proizvoda prilagoditi pristup povezivanja pojedinih sekvenci 3D proizvoda algoritmu nastajanja 3D proizvoda",
+       "dobar": "povezati pojedine sekvence 3D proizvoda ovisno o strukturi konačnog 3D proizvoda procijeniti valjanost načina povezivanja pojedinih sekvenci 3D proizvoda"
+      },
+      {
+       "ishod": "odbaciti nepotrebne korake u procesu izgradnje 3D sadržaja koristeći potrebne funkcije 3D programa",
+       "dobar": "provesti optimizaciju izrađenog 3D modela uz pomoć 3D programa"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Oblikovati niskopoligonalni 3D model robota",
+       "dobar": "Oblikovati niskopoligonalni 3D model robota uz podršku nastavnika"
+      },
+      {
+       "ishod": "Razviti UV mape",
+       "dobar": "Razviti UV mape uz podršku nastavnika"
+      },
+      {
+       "ishod": "Teksturirati 3D model",
+       "dobar": "Teksturirati 3D model uz podršku nastavnika:"
+      },
+      {
+       "ishod": "Definirati odnose dijelova 3D modela bitnih za animaciju",
+       "dobar": "Definirati odnose dijelova 3D modela bitnih za animaciju uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izrada animacije ruku",
+       "dobar": "Izrada animacije ruku uz podršku nastavnika"
+      },
+      {
+       "ishod": "Izrada animacije glave",
+       "dobar": "Izrada animacije glave uz podršku nastavnika;"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "konstrukcije",
+   "naziv": "Konstrukcije",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "konstrukcije-siu1",
+     "naziv": "Konstruiranje sklopova strojarskih konstrukcija",
+     "csvet": null,
+     "teme": [
+      "Osnove konstruiranja",
+      "Tolerancije i dosjedi",
+      "Oblikovanje strojnih dijelova pomoću računala",
+      "3D modeliranje strojnih dijelova i sklopova pomoću računala",
+      "Simulacija rada sklopova pomoću računala"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti kriterije i načela konstruiranja",
+       "dobar": "primijeniti kriterije i načela konstruiranja pri oblikovanju strojnih AN dijelova"
+      },
+      {
+       "ishod": "primijeniti norme i standardne brojeve",
+       "dobar": "odabrati potrebne norme i standardne brojeve ovisno o zahtjevima"
+      },
+      {
+       "ishod": "primijeniti tolerancije i dosjede na strojarske konstrukcije",
+       "dobar": "odabrati potrebne dosjede i tolerancije u strojarskim konstrukcijama 3 ovisno: o namjeni Ia"
+      },
+      {
+       "ishod": "osmisliti jednostavne strojne elemente i sklopove koristeći postojeće kataloški normirane strojne elemente",
+       "dobar": "osmisliti jednostavne strojne elemente i sklopove za prijenos snage i gibanja"
+      },
+      {
+       "ishod": "konstruirati jednostavne strojne elemente i sklopove korištenjem računala",
+       "dobar": "konstruirati jednostavne strojne elemente i sklopove pomoću računala prema postavljenim uvjetima"
+      },
+      {
+       "ishod": "oblikovati 3D model strojnog sklopa pomoću računala",
+       "dobar": "oblikovati 3D model strojnog sklopa pomoću računala ovisno o njegovoj namjeni i po potrebi ga prilagoditi drugim uvjetima"
+      },
+      {
+       "ishod": "primijeniti načine generiranja 3D modela pomoću računala",
+       "dobar": "prilagoditi način generiranja 3D modela pomoću računala ovisno o uvjetima"
+      },
+      {
+       "ishod": "simulirati projektirani sklop i/ili uređaj pomoću računala (ili = simulirati rad strojnog sklopa)",
+       "dobar": "simulirati rad strojnog sklopa pomoću računala s obzirom na kinematiku gibanja dijelova"
+      }
+     ]
+    },
+    {
+     "id": "konstrukcije-siu2",
+     "naziv": "Konstruiranje alata i naprava",
+     "csvet": 3,
+     "teme": [
+      "Vrste alata i naprava",
+      "Stezni alati (naprave)",
+      "Alati za probijanje i prosijecanje",
+      "Alati za savijanje",
+      "Konstruiranje alata i naprava primjenom računalnih programa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti primjenu i sastavne dijelove alata i naprava",
+       "dobar": "usporediti primjenu i sastavne dijelove alata i naprava"
+      },
+      {
+       "ishod": "primijeniti standardne elemente pri konstruiranju alata i naprava",
+       "dobar": "odabrati potrebne standardne elemente pri konstruiranju alata i naprava"
+      },
+      {
+       "ishod": "proračunati alate i naprave primjenom računalnih programa",
+       "dobar": "komentirati proračunate veličine alata i naprava primjenom računalnih programa"
+      },
+      {
+       "ishod": "konstruirati dijelove alata i naprava primjenom računalnih programa",
+       "dobar": "konstruirati dijelove alata i naprava primjenom računalnog programa prema postavljenim zahtjevima"
+      },
+      {
+       "ishod": "konstruirati jednostavne alate i naprave primjenom računalnih programa",
+       "dobar": "konstruirati jednostavne alate i naprave primjenom računalnih programa prema zadanim podatcima i crtežu izratka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cad-cam-tokarenje",
+   "naziv": "CAD/CAM tokarenje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "cad-cam-tokarenje-siu1",
+     "naziv": "Tokarenje CAD/CAM tehnologijom",
+     "csvet": 3,
+     "teme": [
+      "Dizajn 2D i/ili 3D crteža u CAD programu",
+      "Tehnološki postupak tokarenja CAM programom",
+      "Simulacija procesa i generiranje G koda",
+      "Prebacivanje programa na CNC tokarilicu i izrada predmeta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "nacrtati idejnu skicu",
+       "dobar": "skicirati nacrt na osnovu kojega će se dizajnirati 2D i 3D crtež"
+      },
+      {
+       "ishod": "dizajnirati 2D i 3D crtež pomoću CAD programa",
+       "dobar": "dizajnirati 2D i 3D crtež pomoću CAD programa i definirati materijal predmeta obrade"
+      },
+      {
+       "ishod": "sastaviti tehnološki postupak tokarenja CAM programom",
+       "dobar": "komentirati plan rezanja i stezanja predmeta obrade"
+      },
+      {
+       "ishod": "simulirati proces",
+       "dobar": "provjeriti putanju alata"
+      },
+      {
+       "ishod": "generirati G kod CNC programa i prebaciti ga na stroj",
+       "dobar": "analizirati ispravnost napisanog CNC programa"
+      },
+      {
+       "ishod": "izraditi predmet na CNC tokarilici",
+       "dobar": "izraditi predmet na CNC tokarilici traženih dimenzija i prekontrolirati NA mjere"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Nacrtati idejnu skicu",
+       "dobar": "Nacrtati idejnu skicu uz podršku nastavnika"
+      },
+      {
+       "ishod": "Dizajnirati 2D i 3D crtež pomoću CAD programa",
+       "dobar": "Dizajnirati 2D i 3D crtež pomoću CAD programa uz pomoć uputa"
+      },
+      {
+       "ishod": "Sastaviti tehnološki postupak tokarenja CAM programom",
+       "dobar": "Sastaviti tehnološki postupak tokarenja CAM programom uz podršku nastavnika"
+      },
+      {
+       "ishod": "Simulirati proces",
+       "dobar": "Simulirati proces uz pomoć uputa"
+      },
+      {
+       "ishod": "Generirati G kod CNC programa i prebaciti ga na stroj",
+       "dobar": "Generirati G kod CNC programa i prebaciti ga na CNC tokarilicu uz podršku nastavnika"
+      },
+      {
+       "ishod": "Učitati CNC program u stroj i izraditi strojni dio na CNC tokarilici",
+       "dobar": "Učitati CNC program u stroj i izraditi strojni dio na CNC tokarilici uz pomoć uputa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cnc-strojevi",
+   "naziv": "CNC strojevi",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "cnc-strojevi-siu1",
+     "naziv": "Numerički upravljani strojevi",
+     "csvet": 3,
+     "teme": [
+      "Vrste i karakteristike CNC stroja",
+      "Dijelovi i oprema CNC strojeva",
+      "Upravljačka jedinica CNC stroja",
+      "Vrste naredbi za izradu programa na CNC stroju",
+      "Programiranje CNC strojeva",
+      "Umjeravanje alata i postavljanje karakterističnih točaka CNC stroja",
+      "Učitavanje programa i izrada predmeta na CNC stroju"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati NU strojeve s obzirom na tehnologiju obrade",
+       "dobar": "identificirati vrste CNC strojeva obzirom na tehnologiju obrade"
+      },
+      {
+       "ishod": "protumačiti karakteristike i način rada NU strojeva",
+       "dobar": "komentirati namjenu CNC stroj(ev)a i razlikovati vrste gibanja pokretnih dijelova stroja."
+      },
+      {
+       "ishod": "primijeniti vrste upravljanja, koordinatne i mjerne sustave NU strojeva",
+       "dobar": "identificirati nivoe upravljanja, koordinatne i mjerne sustave NU strojeva"
+      },
+      {
+       "ishod": "demonstrirati na stroju i protumačiti geometrijske sustave i referentne (nulte) točke (CNC tokarilice i CNC glodalice)",
+       "dobar": "razlikovati referentne točke alata kod CNC tokarilice i glodalice te funkcije za dolazak u nultu točku CNC tokarilice i glodalice"
+      },
+      {
+       "ishod": "izraditi CNC program",
+       "dobar": "analizirati tehnički crtež te napisati program za CNC stroj koristeći glavne i pomoćne funkcije, potprograme i cikluse"
+      },
+      {
+       "ishod": "protumačiti i koristiti u radu korekciju alata i kompenzaciju radijusa oštrice alata",
+       "dobar": "procijeniti iznos vrijednosti kompenzacije alata obzirom na vrstu obrade i položaje ploha tokarenja"
+      },
+      {
+       "ishod": "izvršiti alignaciju osi i postaviti nul točku W na CNC tokarilici i CNC glodalici",
+       "dobar": "snimiti nul-točku radnog komada i pohraniti podatke u memoriju nul-točaka"
+      },
+      {
+       "ishod": "izmjeriti alate na CNC tokarilici i CNC glodalici",
+       "dobar": "izmjeriti alat optičkim uređajem na stroju i izvan stroja i/ili doticanjem predmeta obrade"
+      },
+      {
+       "ishod": "učitati CNC program u stroj i izraditi strojni dio na CNC tokarilici i CNC glodalici",
+       "dobar": "učitati program u upravljačku jedinicu, pokrenuti simulaciju te izraditi probni komad"
+      },
+      {
+       "ishod": "zadovoljavajuće",
+       "dobar": "dobro"
+      },
+      {
+       "ishod": "Razlikovati NU strojeve s obzirom na tehnologiju obrade",
+       "dobar": "Razlikovati NU strojeve s obzirom na tehnologiju obrade"
+      },
+      {
+       "ishod": "Protumačiti karakteristike i način rada NU strojeva",
+       "dobar": "Protumačiti karakteristike i način rada NU strojeva"
+      },
+      {
+       "ishod": "Primijeniti vrste upravljanja, koordinatne i mjerne sustave NU strojeva",
+       "dobar": "Primijeniti vrste upravljanja, koordinatne i mjerne sustave NU strojeva"
+      },
+      {
+       "ishod": "Demonstrirati na stroju i protumačiti geometrijske sustave i referentne (nulte) točke (CNC tokarilice i CNC glodalice)",
+       "dobar": "Demonstrirati na stroju i protumačiti geometrijske sustave i referentne (nulte) točke (CNC tokarilice i CNC glodalice)"
+      },
+      {
+       "ishod": "Izraditi CNC program",
+       "dobar": "Izraditi CNC program"
+      },
+      {
+       "ishod": "Protumačiti i koristiti u radu korekciju alata i kompenzaciju radijusa oštrice alata",
+       "dobar": "Protumačiti i koristiti u radu korekciju alata i kompenzaciju radijusa oštrice alata"
+      },
+      {
+       "ishod": "Izvršiti alignaciju osi i postaviti nul točku W na CNC tokarilici i CNC glodalici",
+       "dobar": "Izvršiti alignaciju osi i postaviti nul točku W na CNC tokarilici i CNC glodalici"
+      },
+      {
+       "ishod": "Izmjeriti alate na CNC tokarilici i CNC glodalici",
+       "dobar": "Provesti mjerenje geometrije alata na CNC tokarilici i glodalici."
+      },
+      {
+       "ishod": "Učitati CNC program u stroji izraditi strojni dio na CNC tokarilici i CNC glodalici",
+       "dobar": "Učitati CNC program u stroj i izraditi strojni dio na CNC tokarilici i CNC glodalici"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "covjek-i-zdravlje",
+   "naziv": "Čovjek i zdravlje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "covjek-i-zdravlje-siu1",
+     "naziv": "Održavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Stanica",
+      "Organizam",
+      "Homeostaza",
+      "Energetske potrebe organizma u održavanju homeostaze"
+     ],
+     "ishodi": [
+      {
+       "ishod": "navesti uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu.",
+       "dobar": "opisati uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu i energetskim potrebama organizma pri različitim aktivnostima."
+      },
+      {
+       "ishod": "izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili = postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu2",
+     "naziv": "Narušavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Narušavanje homeostaze",
+      "Utjecaj životnih navika na održavanje homeostaze",
+      "Prevencija bolesti i ozljeda, prva pomoć i samopomoć"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati poznate primjere utjecaja različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje te osnovne postupke pružanja prve pomoći i samopomoći",
+       "dobar": "raspraviti o utjecaju različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje i važnost poznavanja osnovnih postupaka pružanja prve pomoći i samopomoći"
+      },
+      {
+       "ishod": "izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili = postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu3",
+     "naziv": "Životni ciklus čovjeka",
+     "csvet": 1,
+     "teme": [],
+     "ishodi": [
+      {
+       "ishod": "opisati uloge spolnog sustava u životnom ciklusu čovjeka. izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili = postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "objasniti uloge spolnog sustava u životnom ciklusu čovjeka. izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu4",
+     "naziv": "Spolno zdravlje",
+     "csvet": 1,
+     "teme": [
+      "Planiranje obitelji.",
+      "Spolno prenosive bolesti i bolesti spolnog sustava",
+      "Očuvanje spolnog zdravlja i odgovorno spolno ponašanje",
+      "Suvremeni aspekti spolnosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati načine očuvanja spolnog zdravlja, metode planiranja = obitelji te važnost izgradnje pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja",
+       "dobar": "povezati načine očuvanja spolnog zdravlja i metode planiranje obitelji s izgradnjom pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja"
+      },
+      {
+       "ishod": "izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "povratno-inzenjerstvo",
+   "naziv": "Povratno inženjerstvo",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "povratno-inzenjerstvo-siu1",
+     "naziv": "Izrada prototipa povratnim inženjerstvom",
+     "csvet": 4,
+     "teme": [
+      "Konvencionalno i povratno inženjerstvo",
+      "Primjena povratnog inženjerstva",
+      "Oprema za povratno inženjerstvo",
+      "Aktivnosti pri povratnom inženjerstvu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ustanoviti oblik i dimenzije strojnog dijela",
+       "dobar": "Procijeniti mogućnost promjene oblika i dimenzija"
+      },
+      {
+       "ishod": "Analizirati postojeću konstrukciju strojnog dijela",
+       "dobar": "Komentirati postojeću konstrukciju strojnog dijela"
+      },
+      {
+       "ishod": "Ispitati mogućnosti rekonstrukcije postojećeg strojnog dijela",
+       "dobar": "Predložiti moguća rješenja rekonstrukcije postojećega strojnog dijela"
+      },
+      {
+       "ishod": "Prilagoditi postojeću konstrukciju novim zahtjevima pomoću CAD programa",
+       "dobar": "Odabrati najbolje rješenje konstrukcije novim zahtjevima pomoću CAD programa"
+      },
+      {
+       "ishod": "Pripremiti 3D model za primjenu u drugim programima",
+       "dobar": "Izvesti dobiveni 3D model u odgovarajućem formatu"
+      },
+      {
+       "ishod": "Primijeniti dostupnu 3D tehnologiju za izradu modela (prototipa)",
+       "dobar": "Provesti izradu 3D modela (prototipa) dostupnom 3D tehnologijom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prosirena-stvarnost",
+   "naziv": "Proširena stvarnost",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "prosirena-stvarnost-siu1",
+     "naziv": "Vizualizacija u realnom vremenu",
+     "csvet": 4,
+     "teme": [
+      "Virtualna stvarnost",
+      "Proširena stvarnost",
+      "Mješovita stvarnost"
+     ],
+     "ishodi": [
+      {
+       "ishod": "koristiti radno sučelje programa za virtualnu, proširenu i mješovitu stvarnost",
+       "dobar": "objasniti značajke programa za virtualnu, proširenu i mješovitu stvarnost"
+      },
+      {
+       "ishod": "primijeniti 3D objekte i ostale materijale (2D mirne slike, animacije, videosadržaj, 360) u odabranome programskom paketu",
+       "dobar": "povezati 3D objekte i ostale materijale u funkcionalnu cjelinu u odabranome programskom paketu"
+      },
+      {
+       "ishod": "povezati virtualni prostor s pravim prostorom pomoću IoT-a_",
+       "dobar": "izraditi virtualni prostor s pravim prostorom pomoću IoT-a"
+      },
+      {
+       "ishod": "analizirati tehnologiju proširene stvarnosti",
+       "dobar": "razlikovati tehnologiju proširene od virtualne stvarnosti"
+      },
+      {
+       "ishod": "oristiti 3D objekte u prostoru proširene stvarnosti",
+       "dobar": "rukovati 3D objektima u prostoru proširene stvarnosti"
+      },
+      {
+       "ishod": "povezati virtualni prostor za određene dijelove pravog prostora i dodati im dimenziju",
+       "dobar": "razlikovati virtualni prostor za određene dijelove i dodavati im drugu dimenziju"
+      },
+      {
+       "ishod": "objasniti tehnologiju mješovite stvarnosti",
+       "dobar": "razlikovati tehnologiju mješovite od proširene i virtualne stvarnosti"
+      },
+      {
+       "ishod": "oristiti 3D objekte u prostoru mješovite stvarnosti",
+       "dobar": "rukovati 3D objektima u prostoru mješovite stvarnosti"
+      },
+      {
+       "ishod": "Osmišljavam i izrađujem prostor sobe za bijeg.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Dodajem mogućnosti kretanja u sobu za bijeg.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Dodajem 3D objekte i implementiram mogućnosti interakcije.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Dodajem zvučne efekte.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Testiram sve elemente sobe za bijeg.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Prezentiram rezultate projekta.",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ekonomski-cimbenici-u-3d-tehnologijama",
+   "naziv": "Ekonomski čimbenici u 3D tehnologijama",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "ekonomski-cimbenici-u-3d-tehnologijama-siu1",
+     "naziv": "Poduzetništvo i marketing u 3D tehnologijama",
+     "csvet": 3,
+     "teme": [
+      "Osnove fotografije",
+      "Analiza tržišta",
+      "Zaštita autorskih prava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "praktično primijeniti principe fotografije i najvažnijih aspekata 3D modela u svrhu prezentiranja u 3D obliku",
+       "dobar": "pripremiti fotografije 3D modela u svrhu prezentiranja u 3D obliku primjenjujući vizualno najvažnija svojstva 3D proizvoda"
+      },
+      {
+       "ishod": "prilagoditi formate, veličine i omjere sadržaja krajnjoj svrsi objave 3D prezentacije",
+       "dobar": "prilagoditi formate, veličine i omjere sadržaja krajnjoj svrsi objave 3D prezentacije koristeći specifične formate i posebne estetske uvjete"
+      },
+      {
+       "ishod": "prilagoditi promidžbene materijale u svrhu prodaje",
+       "dobar": "reirati promidžbene materijale u svrhu prodaje ili ostvarivanju zaposlenja"
+      },
+      {
+       "ishod": "analizirati tržište i funkcije tržišta u svrhu što boljih 3D proizvoda",
+       "dobar": "preispitati tržište i funkcije tržišta u svrhu što boljih ideja i onačnih 3D proizvoda"
+      },
+      {
+       "ishod": "analizirati tržišne prilike za razvoj i promociju 3D sadržaja",
+       "dobar": "preispitati tržišne prilike za razvoj i promociju 3D sadržaja pravovremeno koristeći određene online alate i platforme"
+      },
+      {
+       "ishod": "analizirati odnose ponude, potražnje i cijene u području 3D tehnologija",
+       "dobar": "usporediti odnose ponude, potražnje i cijene u području 3D tehnologija"
+      },
+      {
+       "ishod": "primijeniti zaštitu autorskih prava i intelektualnog vlasništva",
+       "dobar": "pripremiti zaštitu autorskih prava i intelektualnog vlasništva nad kreiranim sadržajem"
+      },
+      {
+       "ishod": "protumačiti sustav zaštite autorskih prava",
+       "dobar": "analizirati sustav zaštite autorskih prava"
+      },
+      {
+       "ishod": "kreirati autorska prava",
+       "dobar": "provesti autorsko pravo u pogledu njegovog autorskog djela"
+      }
+     ]
+    },
+    {
+     "id": "ekonomski-cimbenici-u-3d-tehnologijama-siu2",
+     "naziv": "Primjena IKT-a za marketing u 3D tehnologijama",
+     "csvet": 2,
+     "teme": [
+      "Izrada poslovnog plana",
+      "Analiza otvorenih natječaja za samozapošljavanje, uvjeti i potrebna dokumentacije",
+      "Izrada poslovno-propagandnih sredstava",
+      "Prezentiranje poslovnog plana",
+      "Uspostavljanje poslovnog kontakta (ponuda)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati poslovnu ideju načine i metode dolaska do poslovne prilike i poslovne ideje",
+       "dobar": "analizirati poslovnu ideju te načine i metode dolaska do poslovne prilike i poslovne ideje"
+      },
+      {
+       "ishod": "izabrati promidžbeni materijal za odabrani proizvod",
+       "dobar": "analizirati promidžbeni materijal za odabrani proizvod ili uslugu"
+      },
+      {
+       "ishod": "istražiti vizualni identitet proizvoda, izraditi prijedlog naziva, loga",
+       "dobar": "osmisliti vizualni identitet proizvoda i izraditi prijedlog naziva, loga, kućne boje za potrebe poslovne ideje"
+      },
+      {
+       "ishod": "koristiti računalo i informacijsku tehnologiju",
+       "dobar": "odabrati računalo i informacijsku tehnologiju"
+      },
+      {
+       "ishod": "koristiti se stručnom literaturom i internetom",
+       "dobar": "odabrati stručnu literaturu i pronaći literaturu na internetu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "izrada-projekta",
+   "naziv": "Izrada projekta",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "izrada-projekta-siu1",
+     "naziv": "Projekt u 3D tehnologiji",
+     "csvet": 5,
+     "teme": [
+      "Planiranje projekta",
+      "Izrada projekta",
+      "Testiranje i prezentacija projekta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "formulirati projektni prijedlog, opseg i ciljeve projekta",
+       "dobar": "kreirati projektni prijedlog te opseg i ciljeve projekta"
+      },
+      {
+       "ishod": "definirati timske uloge",
+       "dobar": "opisati uloge članova tima"
+      },
+      {
+       "ishod": "izraditi projektni plan s definiranim opsegom, ciljevima, fazama, aktivnostima, rasporedom i proračunom projekta",
+       "dobar": "izraditi i prezentirati projektni plan uz definiran opseg, ciljeve aktivnosti i proračun projekta"
+      },
+      {
+       "ishod": "procijeniti potrebne resurse za provedbu projekta",
+       "dobar": "analizirati potrebne ljudske i materijalne resurse za provedbu projekta"
+      },
+      {
+       "ishod": "upravljati provedbom projektnih aktivnosti na temelju izrađenog plana",
+       "dobar": "upravljati projektnim aktivnostima prema prethodno dogovorenom planu kroz izvještaj"
+      },
+      {
+       "ishod": "dokumentirati svaku fazu odvijanja projekta",
+       "dobar": "izraditi projektnu dokumentaciju po fazama projekta te izraditi izvještaje o statusu projekta"
+      },
+      {
+       "ishod": "koristiti dostupne izvore informacija i literaturu na ispravan način",
+       "dobar": "primijeniti odgovarajuću literaturu i izvore informacija"
+      },
+      {
+       "ishod": "upravljati timskom komunikacijom i odnosima unutar tima",
+       "dobar": "organizirati timsku komunikaciju na odgovarajući način"
+      },
+      {
+       "ishod": "testirati rješenje projekta i dokumentirati rezultate testiranja",
+       "dobar": "ispitati ispravnost projektnog rješenja"
+      },
+      {
+       "ishod": "ispraviti pogreške u rješenju projekta",
+       "dobar": "primijeniti dokumentaciju testiranja za ispravak grešaka"
+      },
+      {
+       "ishod": "samovrednovati svoju ulogu unutar tima",
+       "dobar": "procijeniti svoj doprinos rezultatima projekta i radu tima i predložiti unapređenja"
+      },
+      {
+       "ishod": "prezentirati projekt i projektne rezultate",
+       "dobar": "prezentirati projekt i projektne rezultate upotrebom odgovarajućih digitalnih alata"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nekonvencionalno-povratno-inzenjerstvo",
+   "naziv": "Nekonvencionalno povratno inženjerstvo",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "nekonvencionalno-povratno-inzenjerstvo-siu1",
+     "naziv": "Povratno inženjerstvo u pripremi i proizvodnji složenih modela",
+     "csvet": 5,
+     "teme": [
+      "Složeni 3D modeli",
+      "Oblikovanje složenih površina na 3D modelu u CAD programu",
+      "Izrada negativa 3D modela u CAD programu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "prepoznati razlike između jednostavnih i složenih 3D modela",
+       "dobar": "objasniti razlike između jednostavnih i složenih modela"
+      },
+      {
+       "ishod": "utvrditi oblik i dimenzije 3D modela uz pomoć 3D skenera",
+       "dobar": "analizirati oblik i dimenzije skeniranog 3D modela"
+      },
+      {
+       "ishod": "koristiti složene alate u 3D modelerima CAD programa",
+       "dobar": "primijeniti odgovarajuće složene alate u 3D modelerima CAD programa"
+      },
+      {
+       "ishod": "oblikovati negativ (otisak) složenog 3D modela u CAD programu",
+       "dobar": "kreirati negativ (otisak) složenog 3D modela uz pomoć složenih alata CAD programa"
+      },
+      {
+       "ishod": "usporediti 3D model skena i 3D model negativa",
+       "dobar": "ustanoviti preklapanje 3D modela skena i 3D modela negativa u svrhu provjeravanja točnosti"
+      },
+      {
+       "ishod": "primijeniti prikladnu 3D tehnologiju u ovisnosti o obliku i značajkama modela izraditi simulaciju izrade složenog 3D modela u odgovarajućem programu",
+       "dobar": "odabrati i primijeniti prikladnu 3D tehnologiju ovisno o obliku i značajkama modela izdvojiti prikladno rješenje na temelju simulacije"
+      },
+      {
+       "ishod": "provesti izradu modela (prototipa) nekom od dostupnih 3D tehnologija",
+       "dobar": "napraviti model (prototip) nekom od dostupnih 3D tehnologija"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cad-cam-glodanje",
+   "naziv": "CAD/CAM glodanje",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "cad-cam-glodanje-siu1",
+     "naziv": "Glodanje CAD/CAM tehnologijom",
+     "csvet": 3,
+     "teme": [
+      "Dizajn 2D i/ili 3D crteža u CAD programu",
+      "Tehnološki postupak glodanja CAM programom",
+      "Simulacija procesa i generiranje G koda",
+      "Prebacivanje programa na CNC glodalicu i izrada predmeta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "nacrtati idejnu skicu",
+       "dobar": "skicirati nacrt na osnovu kojega će se dizajnirati 2D i 3D crteža"
+      },
+      {
+       "ishod": "dizajnirati 2D i 3D crtež pomoću CAD programa",
+       "dobar": "dizajnirati 2D i 3D crtež pomoću CAD programa i definirati materijal predmeta obrade"
+      },
+      {
+       "ishod": "sastaviti tehnološki postupak glodanja CAM programom",
+       "dobar": "komentirati plan rezanja i stezanja predmeta obrade"
+      },
+      {
+       "ishod": "simulirati proces",
+       "dobar": "provjeriti putanju alata"
+      },
+      {
+       "ishod": "generirati G kod CNC programa i prebaciti ga na stroj",
+       "dobar": "analizirati ispravnost napisanog programa"
+      },
+      {
+       "ishod": "izraditi predmet na CNC glodalici",
+       "dobar": "izraditi predmet na CNC glodalici traženih dimenzija i prekontrolirati mjere"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Nacrtati idejnu skicu",
+       "dobar": "Nacrtati idejnu skicu uz podršku nastavnika:"
+      },
+      {
+       "ishod": "Dizajnirati 2D i 3D crtež uz pomoću CAD programa",
+       "dobar": "Dizajnirati 2D i 3D crtež uz pomoću CAD programa uz pomoć uputa"
+      },
+      {
+       "ishod": "Sastaviti tehnološki postupak glodanja CAM programom",
+       "dobar": "Sastaviti tehnološki postupak glodanja CAM programom uz podršku nastavnika"
+      },
+      {
+       "ishod": "Simulirati proces",
+       "dobar": "Simulirati proces uz upute"
+      },
+      {
+       "ishod": "Generirati G kod CNC programa i prebaciti ga na stroj",
+       "dobar": "Generirati G kod CNC programa i prebaciti ga na CNC glodalicu uz podršku nastavnika"
+      },
+      {
+       "ishod": "Učitati CNC program u stroji izraditi strojni dio na i CNC glodalici",
+       "dobar": "Učitati CNC program u stroj i izraditi strojni dio na CNC glodalici uz upute"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nekonvencionalni-postupci-obrade",
+   "naziv": "Nekonvencionalni postupci obrade",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "nekonvencionalni-postupci-obrade-siu1",
+     "naziv": "Vrste nekonvencionalnih postupaka obrade",
+     "csvet": 1,
+     "teme": [
+      "Vrste nekonvencionalnih postupaka obrade",
+      "Elektroerozijske obrade",
+      "Obrada vodenim mlazom",
+      "Obrada laserom",
+      "Odabir postupka nekonvencionalne obrade i izrada predmeta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti primjenjivost nekonvencionalnih postupaka obrade",
+       "dobar": "razlikovati specifičnosti konvencionalnih i nekonvencionalnih postupaka obrade"
+      },
+      {
+       "ishod": "nabrojati vrste nekonvencionalnih postupaka obrade",
+       "dobar": "razlikovati vrste nekonvencionalnih postupaka obrade"
+      },
+      {
+       "ishod": "protumačiti IH princip AHA ri elektroerozijske 3 obrade",
+       "dobar": "odrediti vrste operacije koje se izvode elektroerozijskom obradom"
+      },
+      {
+       "ishod": "protumačiti IH princip AHA ri obrade vodenim: mlazom",
+       "dobar": "komentirati glavne dijelove sustava za obradu vodenim mlazom"
+      },
+      {
+       "ishod": "protumačiti IH princip AHA ri obrade plazmom",
+       "dobar": "razlikovati obradu plazmom prenesenim i neprenesenim lukom"
+      },
+      {
+       "ishod": "protumačiti princip obrade laserom",
+       "dobar": "usporediti vrste lasera s obzirom na vrstu materijala koji se obrađuje i debljinu materijala koja se reže"
+      },
+      {
+       "ishod": "izabrati vrstu nekonvencionalne obrade prema postavljenim zahtjevima",
+       "dobar": "razlikovati karakteristike triju skupine postupaka nekonvencionalne obrade"
+      },
+      {
+       "ishod": "izvesti postupak nekonvencionalne obrade",
+       "dobar": "izraditi predmet traženih dimenzija postupkom nekonvencionalne obrade"
+      }
+     ]
+    },
+    {
+     "id": "nekonvencionalni-postupci-obrade-siu2",
+     "naziv": "Povezanost nekonvencionalnih postupaka obrade i CAD CAM tehnologije",
+     "csvet": 3,
+     "teme": [
+      "Primjenjivost CAD CAM tehnologije kod obrade na nekonvencionalnim postupcima obrade",
+      "Parametri obrade",
+      "NPO s obzirom na vrstu materijala i kvalitetu obrade",
+      "Primjena CAD CAM tehnologije kod obrade nekonvencionalnim postupcima obrade"
+     ],
+     "ishodi": [
+      {
+       "ishod": "protumačiti primjenjivost CAD CAM tehnologije kod obrade na nekonvencionalnim postupcima obrade",
+       "dobar": "analizirati mogućnost primjene CAD CAM tehnologije kod obrade na nekonvencionalnim postupcima obrade"
+      },
+      {
+       "ishod": "definirati potrebne parametre rada",
+       "dobar": "proračunati potrebne parametre rada"
+      },
+      {
+       "ishod": "odabrati određeni NPO s obzirom na vrstu materijala i kvalitetu obrade",
+       "dobar": "izdvojiti NPO s obzirom na vrstu materijala i kvalitetu obrade"
+      },
+      {
+       "ishod": "primijeniti CAD CAM tehnologije kod obrade nekonvencionalnim postupcima obrade",
+       "dobar": "povezati CAD CAM tehnologije s nekonvencionalnim postupcima obrade"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Nacrtati idejnu skicu",
+       "dobar": "Nacrtati idejnu skicu"
+      },
+      {
+       "ishod": "Dizajnirati 2D i 3D crtež uz pomoć CAD programa",
+       "dobar": "Dizajnirati 2D i 3D crtež uz pomoć CAD programa"
+      },
+      {
+       "ishod": "Sastaviti tehnološki postupak izrade predmeta nekonvencionalnim postupkom obrade",
+       "dobar": "Sastaviti tehnološki postupak izrade predmeta nekonvencionalnim postupkom obrade"
+      },
+      {
+       "ishod": "Simulirati proces",
+       "dobar": "Simulirati proces"
+      },
+      {
+       "ishod": "Generirati G kod programa i prebaciti ga na stroj za nekonvencionalnu obradu",
+       "dobar": "Generirati G kod programa i prebaciti ga na stroj za nekonvencionalnu obradu"
+      },
+      {
+       "ishod": "Učitati CNC program u stroj za nekonvencionalnu obradu te izraditi = predmet",
+       "dobar": "Učitati CNC program u stroj za nekonvencionalnu obradu te izraditi predmet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "organsko-modeliranje",
+   "naziv": "Organsko modeliranje",
+   "razred": null,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "organsko-modeliranje-siu1",
+     "naziv": "Modeliranje nepravilnih formi",
+     "csvet": 4,
+     "teme": [
+      "Radno okruženje programskog alata za modeliranje nepravilnih oblika",
+      "Svojstva nepravilnih oblika",
+      "Modeliranje nepravilnih oblika"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati radno sučelje programa za organsko modeliranje",
+       "dobar": "koristiti radno sučelje programa za organsko modeliranje"
+      },
+      {
+       "ishod": "objasniti važnosti omjera, vrsta i oblika organskog modeliranja",
+       "dobar": "razlikovati važnosti omjera, vrsta i oblika organskog modeliranja"
+      },
+      {
+       "ishod": "upotrijebiti estetske i praktične principe digitalnog kiparenja u ideji i izvedbi prilikom organskog modeliranja",
+       "dobar": "upotrijebiti estetske i praktične principe digitalnog kiparenja u ideji i izvedbi prilikom organskog modeliranja jednostavnijega nepravilnog oblika"
+      },
+      {
+       "ishod": "prilagoditi scenu i parametre prema svojstvima modela",
+       "dobar": "izabrati i prilagoditi scenu i parametre prema svojstvima modela"
+      },
+      {
+       "ishod": "kreirati površinu modela i osjenčati model kreiranom površinom",
+       "dobar": "kreirati površinu modela i osjenčati model kreiranom površinom prema svojstvima modela"
+      },
+      {
+       "ishod": "odabrati osvjetljenje modela",
+       "dobar": "izabrati i prilagoditi osvjetljenje modela"
+      },
+      {
+       "ishod": "izvesti prilagodbu prikaza 3D modela",
+       "dobar": "generirati prilagodbu prikaza 3D modela"
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Prilagoditi scenu",
+       "dobar": "Prilagoditi scenu uz podršku nastavnika"
+      },
+      {
+       "ishod": "Kreirati model ruke u pregibu sa stisnutom šakom",
+       "dobar": "Kreirati model ruke u pregibu sa stisnutom šakom uz podršku nastavnika"
+      },
+      {
+       "ishod": "Prilagoditi parametre prema svojstvima modela",
+       "dobar": "Prilagoditi parametre prema svojstvima modela uz podršku nastavnika"
+      },
+      {
+       "ishod": "Kreirati površinu modela osjenčati model kreiranom površinom",
+       "dobar": "Kreirati površinu modela i osjenčati model kreiranom površinom uz podršku nastavnika"
+      },
+      {
+       "ishod": "Odabrati osvjetljenje modela",
+       "dobar": "Odabrati osvjetljenje modela uz podršku nastavnika"
+      },
+      {
+       "ishod": "Prilagoditi prikaz 3D modela",
+       "dobar": "Prilagoditi prikaz 3D modela uz podršku nastavnika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "generativni-dizajn",
+   "naziv": "Generativni dizajn",
+   "razred": null,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "generativni-dizajn-siu1",
+     "naziv": "Izrada modela metodom generativnog dizajna",
+     "csvet": 4,
+     "teme": [
+      "Radno okruženje programskog alata",
+      "Kreiranje modela",
+      "Izrada modela i tehnologije izrade"
+     ],
+     "ishodi": [
+      {
+       "ishod": "kreirati 3D model u programu za generativni dizajn",
+       "dobar": "kreirati različite 3D modele iste namjene u programu za generativni dizajn"
+      },
+      {
+       "ishod": "izvesti simulaciju pri različitim opterećenjima i uvjetima rada kreiranog 3D modela u programu za generativni dizajn",
+       "dobar": "ispitati svojstva kreiranog 3D modela simulacijom pri različitim opterećenjima i uvjetima rada"
+      },
+      {
+       "ishod": "interpretirati rezultate simulacije u programu za generativni dizajn",
+       "dobar": "analizirati i prezentirati rezultate simulacije u programu za generativni dizajn"
+      },
+      {
+       "ishod": "preoblikovati dizajn prema analizi rezultata simulacije",
+       "dobar": "prilagoditi dizajn prema analizi rezultata simulacije i ponovno izvesti; i: simulaciju i"
+      },
+      {
+       "ishod": "upotrijebiti različite tehnologije proizvodnje (glodanje, tokarenje, aditivne tehnologije) pri izradi preoblikovanog modela",
+       "dobar": "izraditi preoblikovani objekt koristeći aditivne tehnologije"
+      },
+      {
+       "ishod": "Kreira 3D model osovine u računalnom programu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Provjerava funkcionalnost modela osovine simulacijom.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Analizira rezultate simulacije.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Prilagođava model osovine rezultatima analize.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Pravi fizički oblik CNC ili aditivnim tehnologijama.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Zadovoljavajuće",
+       "dobar": "Dobro"
+      },
+      {
+       "ishod": "Kreirati 3D model osovine u računalnom programu",
+       "dobar": "Preoblikovati nedovršeni 3D model osovine u računalnom programu uz pomoć uputa"
+      },
+      {
+       "ishod": "Provjeriti funkcionalnost modela osovine: simulacijom: 3",
+       "dobar": "Izvesti simulaciju modela osovine uz pomoć uputa"
+      },
+      {
+       "ishod": "Analizirati rezultate simulacije",
+       "dobar": "Objasniti rezultate simulacije uz podršku nastavnika"
+      },
+      {
+       "ishod": "Prilagoditi model osovine = rezultatima analize",
+       "dobar": "Preoblikovati model osovine prema rezultatima analize uz podršku nastavnika"
+      },
+      {
+       "ishod": "Napraviti fizički oblik osovine CNC ili aditivnim tehnologijama",
+       "dobar": "Izraditi fizički oblik osovine CNC ili aditivnim tehnologijama uz podršku nastavnika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "digitalizacija-sadrzaja-pomocu-ikt-tehnologija",
+   "naziv": "Digitalizacija sadržaja pomoću IKT tehnologija",
+   "razred": null,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "digitalizacija-sadrzaja-pomocu-ikt-tehnologija-siu1",
+     "naziv": "Primjena IKT-a za digitalizaciju sadržaja u 3D tehnologijama",
+     "csvet": 2,
+     "teme": [
+      "Metode i tehnike rada",
+      "Razvoj digitalne transformacije",
+      "Digitalna transformacija i strategija",
+      "Procesi digitalne transformacije",
+      "Učinak digitalizacije",
+      "Napredak digitalne transformacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "instalirati i konfigurirati programski alat",
+       "dobar": "instalirati programske alate i konfigurirati prema unaprijed postavljenim kriterijima"
+      },
+      {
+       "ishod": "koristiti audio vizualni program",
+       "dobar": "odabrati audiovizualni program i postaviti zadane parametre"
+      },
+      {
+       "ishod": "Koristiti program za izradbu video sadržaja",
+       "dobar": "odabrati program za izradbu videosadržaja i postaviti zadane parametre"
+      },
+      {
+       "ishod": "odabrati posebnosti 3D platforme u objavi 3D modela",
+       "dobar": "obrazložiti i izdvojiti posebnosti 3D platforme u objavi 3D modela"
+      },
+      {
+       "ishod": "istražiti tržišne prilike za razvoj i promociju 3D sadržaja",
+       "dobar": "analizirati tržišne prilike za razvoj i promociju 3D sadržaja koristeći pravovremeno određene online alate i platforme"
+      }
+     ]
+    },
+    {
+     "id": "digitalizacija-sadrzaja-pomocu-ikt-tehnologija-siu2",
+     "naziv": "Teksturiranje 3D modela",
+     "csvet": 2,
+     "teme": [
+      "Metode i tehnike rada",
+      "UV mapiranje",
+      "Fizički zasnovano renderiranje (PBR)",
+      "Vrste teksturnih mapa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "koristiti radno sučelje programa za teksturiranje 3D modela",
+       "dobar": "odabrati radno sučelje programa za teksturiranje 3D modela i postaviti e; unaprijed 1 zadane parametre"
+      },
+      {
+       "ishod": "procijeniti važnost UV točaka za proces teksturiranja",
+       "dobar": "analizirati UV točke za proces teksturiranja"
+      },
+      {
+       "ishod": "opisati proces dodavanja teksture na 3D model",
+       "dobar": "istražiti proces dodavanja teksture na 3D model"
+      },
+      {
+       "ishod": "navesti vrste teksturnih mapa",
+       "dobar": "povezati teksturne mape (Diffuse, Albedo, Alpha, Normal, Specular, Gloss i Roughness)"
+      },
+      {
+       "ishod": "opisati različite metode i tehnike teksturiranja",
+       "dobar": "istražiti različite metode i tehnike teksturiranja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fotogrametrija",
+   "naziv": "Fotogrametrija",
+   "razred": null,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "fotogrametrija-siu1",
+     "naziv": "Osnove fotografije za primjenu u fotogrametriji",
+     "csvet": 2,
+     "teme": [
+      "Osnove fotografije",
+      "Fotografska oprema"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati tehničke zahtjeve za izradu fotografija koje će se koristiti za rekonstrukciju modela",
+       "dobar": "razlikovati tehničke zahtjeve za izradu fotografija koje će se koristiti za rekonstrukciju modela"
+      },
+      {
+       "ishod": "odabrati odgovarajuću fotografsku opremu za različite tipove zadataka",
+       "dobar": "objasniti odabir fotografske opreme za specifični zadatak"
+      },
+      {
+       "ishod": "objasniti razliku između različitih tipova kamera",
+       "dobar": "objasniti prednosti i nedostatke pojedinih tipova kamera"
+      },
+      {
+       "ishod": "objasniti razliku između različitih vrsta digitalnih zapisa fotografija",
+       "dobar": "objasniti prednosti i nedostatke pojedinih vrsta digitalnih zapisa fotografija"
+      },
+      {
+       "ishod": "odabrati optimalne postavke fotoaparata",
+       "dobar": "ispitati odabir optimalnih postavki fotoaparata"
+      }
+     ]
+    },
+    {
+     "id": "fotogrametrija-siu2",
+     "naziv": "3D skeniranje korištenjem fotogrametrije",
+     "csvet": 2,
+     "teme": [
+      "Snimanje fotografija",
+      "Rekonstrukcija geometrije primjenom fotogrametrije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "analizirati karakteristike objekta za 3D skeniranje",
+       "dobar": "procijeniti optimalnu orijentaciju objekta za 3D skeniranje s obzirom na njegove karakteristike"
+      },
+      {
+       "ishod": "pripremiti objekt za snimanje",
+       "dobar": "analizirati objekt te predložiti metode pripreme objekta za snimanje"
+      },
+      {
+       "ishod": "objasniti princip snimanja niza fotografija za rekonstrukciju geometrije",
+       "dobar": "analizirati princip snimanja niza fotografija za rekonstrukciju geometrije"
+      },
+      {
+       "ishod": "izraditi niz fotografija i pripremiti ih za rekonstrukciju geometrije",
+       "dobar": "izraditi niz fotografija i obraditi ih za rekonstrukciju geometrije"
+      },
+      {
+       "ishod": "izraditi digitalni 3D model snimljenog objekta koristeći fotogrametrijski programski alat",
+       "dobar": "izraditi digitalni 3D model snimljenog objekta koristeći fotogrametrijski programski alat te predložiti metode naknadne obrade 3D modela ako su potrebne"
+      },
+      {
+       "ishod": "razlikovati formate dobivenog digitalnog 3D modela",
+       "dobar": "objasniti razlike između formata dobivenih 3D modela"
+      },
+      {
+       "ishod": "pripremiti 3D model za korištenje u drugim aplikacijama",
+       "dobar": "izvesti model u potrebnom formatu za korištenje u drugim aplikacijama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "napredna-animacija",
+   "naziv": "Napredna animacija",
+   "razred": null,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "napredna-animacija-siu1",
+     "naziv": "Tehnike napredne animacije",
+     "csvet": 5,
+     "teme": [
+      "Animacije za objavu na webu",
+      "3D animacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "analizirati je li model optimiziran za pokretanje u stvarnom vremenu",
+       "dobar": "optimizirati 3D model za pokretanje u stvarnom vremenu"
+      },
+      {
+       "ishod": "napraviti plan izrade animacije za objavu na webu",
+       "dobar": "kreirati animaciju za objavu na webu"
+      },
+      {
+       "ishod": "isplanirati idejni nacrt za reklamnu animaciju za objavu na webu",
+       "dobar": "skicirati idejni nacrt za reklamnu animaciju za objavu na webu"
+      },
+      {
+       "ishod": "kreirati reklamnu animaciju za objavu na webu u grubim crtama",
+       "dobar": "kreirati reklamnu animaciju za objavu na webu u finim crtama"
+      },
+      {
+       "ishod": "analizirati potrebne metode prilagodbe i izvoz animacije za različite web-proizvode",
+       "dobar": "provesti prilagodbu i izvoz animacije za različite webproizvode"
+      },
+      {
+       "ishod": "osmisliti scenarij i elemente 3D animacije",
+       "dobar": "skicirati scenarij 3D animacije"
+      },
+      {
+       "ishod": "kreirati 3D animaciju s manjim brojem jednostavnih elemenata",
+       "dobar": "kreirati 3D animaciju s većim brojem jednostavnijih elemenata"
+      },
+      {
+       "ishod": "izvesti renderiranje za potrebe izrade 3D animiranog sadržaja",
+       "dobar": "stvoriti renderiranu datoteku za potrebe izrade 3D animiranog sadržaja"
+      },
+      {
+       "ishod": "Osmišljavam i izrađujem 3D model robota.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Dodajem teksture modelu robota.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Optimiziram 3D model za pokretanje u stvarnom vremenu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izrađujem animaciju u grubim crtama.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Obrađujem animacijske elemente.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Izvodim renderiranje za potrebe izrade 3D animiranog sadržaja.",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3d-modeliranje-u-protetici-i-medicini",
+   "naziv": "3D modeliranje u protetici i medicini",
+   "razred": null,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "3d-modeliranje-u-protetici-i-medicini-siu1",
+     "naziv": "Primjena CAD/CAM tehnologija u protetici i medicini",
+     "csvet": 5,
+     "teme": [
+      "Materijali u protetici i medicini",
+      "Metode digitalizacije",
+      "Izrada računalnih 3D modela u protetici i medicini",
+      "Izrada fizičkih 3D modela u protetici i medicini"
+     ],
+     "ishodi": [
+      {
+       "ishod": "razlikovati materijale za izradu CAD/CAM protetskih nadomjestaka",
+       "dobar": "usporediti materijale za izradu CAD/CAM protetskih nadomjestaka"
+      },
+      {
+       "ishod": "odabrati materijale za izradu CAD/CAM protetskih nadomjestaka prema svojstvima nadomjestaka",
+       "dobar": "odabrati i pripremiti materijale za izradu CAD/CAM protetskih nadomjestaka prema svojstvima nadomjestaka"
+      },
+      {
+       "ishod": "odabrati tehnologiju aditivne proizvodnje prema svojstvima predloška",
+       "dobar": "izabrati optimalnu tehnologiju aditivne proizvodnje prema svojstvima predloška"
+      },
+      {
+       "ishod": "preoblikovati predložak (prototip) nadomjestaka koristeći 3D tehnologije.",
+       "dobar": "prilagoditi predložak (prototip) nadomjestaka korištenjem 3D tehnologije na primjeru iz prakse"
+      },
+      {
+       "ishod": "upotrijebiti 3D tehnologije pri izradi predloška (prototipa) nadomjestaka za kosti.",
+       "dobar": "napraviti predloške (prototipove) nadomjestaka za kosti s manjim odstupanjima korištenjem 3D tehnologije"
+      },
+      {
+       "ishod": "preoblikovati digitalizirani model medicinske snimke koristeći 3D tehnologije.",
+       "dobar": "prilagoditi digitalizirani model medicinske snimke korištenjem 3D tehnologije."
+      },
+      {
+       "ishod": "provesti digitalizaciju 3D oblika iz medicinskih snimki (CT, MRI, ultrazvuk) koristeći programski alat.",
+       "dobar": "napraviti digitalizirani 3D oblik iz medicinskih snimki (CT, MRI, ultrazvuk) koristeći programski alat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alati-za-pokretanje-interaktivnog-sadrzaja",
+   "naziv": "Alati za pokretanje interaktivnog sadržaja",
+   "razred": null,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "alati-za-pokretanje-interaktivnog-sadrzaja-siu1",
+     "naziv": "Stvaranje interaktivnog sadržaja u različitim programskim okruženjima",
+     "csvet": 5,
+     "teme": [
+      "Radno okruženje programskog alata za pokretanje interaktivnog sadržaja",
+      "Izrada multimedijskih sadržaja",
+      "Izrada videoigara"
+     ],
+     "ishodi": [
+      {
+       "ishod": "objasniti radno sučelje programa za pokretanje interaktivnog sadržaja",
+       "dobar": "koristiti radno sučelje programa za pokretanje interaktivnog sadržaja"
+      },
+      {
+       "ishod": "opisati postupak izrade reklame",
+       "dobar": "napraviti reklamu u računalnom programu"
+      },
+      {
+       "ishod": "razmotriti širinu primjene programa za pokretanje interaktivnog sadržaja",
+       "dobar": "analizirati širinu primjene programa za pokretanje interaktivnog sadržaja"
+      },
+      {
+       "ishod": "opisati postupak izrade filma",
+       "dobar": "napraviti film u računalnom programu"
+      },
+      {
+       "ishod": "opisati postupak izrade videoigre",
+       "dobar": "napraviti videoigru u računalnom programu"
+      },
+      {
+       "ishod": "kreirati korisničko sučelje (UI)",
+       "dobar": "kreirati korisničko sučelje koje je prilagođeno tehničkim i estetskim karakteristikama izrađenog interaktivnog sadržaja"
+      },
+      {
+       "ishod": "prilagoditi korisničko iskustvo (UX).",
+       "dobar": "kreirati korisničko iskustvo koje je prilagođeno tehničkim i estetskim karakteristikama izrađenog interaktivnog sadržaja"
+      },
+      {
+       "ishod": "analizirati kreirani interaktivni sadržaj.",
+       "dobar": "utvrditi funkcionalnost kreiranog interaktivnog sadržaja"
+      },
+      {
+       "ishod": "Kreiram nasumično generiranje broja u zadanom rasponu.",
+       "dobar": ""
+      },
+      {
+       "ishod": "Kreiram korisničko sučelje (Ul).",
+       "dobar": ""
+      },
+      {
+       "ishod": "Dizajniram korisničko iskustvo (UX).",
+       "dobar": ""
+      },
+      {
+       "ishod": "Analiziram konačno izrađenu igru.",
+       "dobar": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

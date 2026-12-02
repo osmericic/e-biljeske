@@ -1,0 +1,3560 @@
+{
+ "id": "tehnicar-za-racunarstvo",
+ "naziv": "Tehničar za računarstvo / tehničarka za računarstvo",
+ "sifra_kvalifikacije": "041625",
+ "sektor": "Elektrotehnika i računarstvo",
+ "izvor": "Strukovni kurikul za stjecanje kvalifikacije, NN 55/2025",
+ "napomena": "Podaci izvučeni OCR-om iz Narodnih novina; ishod = ishod učenja, dobar = ishod na razini usvojenosti »dobar«.",
+ "moduli": [
+  {
+   "id": "osnove-mehanike-materijalne-tocke",
+   "naziv": "Osnove mehanike materijalne točke",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu1",
+     "naziv": "Uvod u kinematiku",
+     "csvet": 1,
+     "teme": [
+      "Jednoliko gibanje po pravcu",
+      "Pravocrtna gibanja sa stalnom akceleracijom",
+      "Složena gibanja",
+      "Jednoliko gibanje po kružnici"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički",
+       "dobar": "Analizirati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički"
+      },
+      {
+       "ishod": "Grafički prikazati nejednoliko pravocrtno gibanje",
+       "dobar": "Grafički analizirati nejednoliko pravocrtno gibanje"
+      },
+      {
+       "ishod": "Povezati slobodni pad s jednoliko ubrzanim gibanjem",
+       "dobar": "Primijeniti jednoliko ubrzano gibanje na slobodni pad"
+      },
+      {
+       "ishod": "Objasniti gibanje složeno od dvaju jednolikih gibanja",
+       "dobar": "Analizirati gibanje složeno od dvaju jednolikih gibanja"
+      },
+      {
+       "ishod": "Opisati vertikalni i horizontalni hitac",
+       "dobar": "Primijeniti vertikalni i horizontalni hitac"
+      },
+      {
+       "ishod": "Opisati jednoliko gibanje po kružnici",
+       "dobar": "Objasniti jednoliko gibanje po kružnici"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu2",
+     "naziv": "Uvod u dinamiku",
+     "csvet": 1,
+     "teme": [
+      "Newtonovi zakoni gibanja",
+      "Primjeri sila",
+      "Zbrajanje i rastavljanje sila",
+      "Referentni sustavi",
+      "Impuls sile, količina gibanja i očuvanje količine gibanja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Iskazati Newtonove zakone gibanja",
+       "dobar": "Primijeniti Newtonove zakone gibanja"
+      },
+      {
+       "ishod": "Opisati silu težu, elastičnu silu, reakciju podloge, napetost niti, silu trenja te pojam centripetalne sile",
+       "dobar": "Odrediti iznos sile teže, elastične sile, reakcije podloge, napetosti niti, sile trenja i centripetalne sile"
+      },
+      {
+       "ishod": "Zbrojiti sile i rastaviti silu na dvije komponente",
+       "dobar": "Odrediti rezultantnu silu i komponente sile"
+      },
+      {
+       "ishod": "Objasniti inercijski, akcelerirani sustav i inercijsku silu",
+       "dobar": "Razlikovati inercijski i akcelerirani sustav, uz određivanje inercijske sile u primjerima"
+      },
+      {
+       "ishod": "Opisati impuls sile te kako se određuje računski i grafički iz (F,t) grafa",
+       "dobar": "Odrediti impuls sile, računski i grafički iz (F,t) grafa"
+      },
+      {
+       "ishod": "Navesti količinu gibanja i vezu impulsa sile i promjene količine gibanja",
+       "dobar": "Analizirati količinu gibanja i vezu impulsa sile i promjene količine gibanja"
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja količine gibanja",
+       "dobar": "Primijeniti zakon očuvanja količine gibanja"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu3",
+     "naziv": "Rad, energija i snaga",
+     "csvet": 1,
+     "teme": [
+      "Rad sile",
+      "Kinetička energija",
+      "Gravitacijska potencijalna energija i elastična potencijalna energija Zakon očuvanja energije",
+      "Snaga i korisnost"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati rad sile, određivanje rada računski i grafički iz (F, s) grafa te vezu rada i energije",
+       "dobar": "Odrediti rad sile, računski i grafički iz (F, s) grafa te promjenu energije tijela radom"
+      },
+      {
+       "ishod": "Iskazati kinetičku energiju",
+       "dobar": "Analizirati kinetičku energiju"
+      },
+      {
+       "ishod": "Iskazati gravitacijsku potencijalnu i elastičnu potencijalnu energiju",
+       "dobar": "Analizirati gravitacijsku potencijalnu i elastičnu potencijalnu energiju"
+      },
+      {
+       "ishod": "Objasniti snagu i korisnost",
+       "dobar": "Primijeniti snagu i korisnost"
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja energije",
+       "dobar": "Primijeniti zakon očuvanja energije"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-materijalne-tocke-siu4",
+     "naziv": "Gravitacija",
+     "csvet": 1,
+     "teme": [
+      "Opći zakon gravitacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati Newtonov zakon gravitacije",
+       "dobar": "Primijeniti Newtonov zakon gravitacije"
+      },
+      {
+       "ishod": "Iskazati Keplerove zakone",
+       "dobar": "Primijeniti Keplerove zakone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-informacijske-i-komunikacijske-tehnologije",
+   "naziv": "Uvod u informacijske i komunikacijske tehnologije",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "uvod-u-informacijske-i-komunikacijske-tehnologije-siu1",
+     "naziv": "Osnove računalnog sustava i internet",
+     "csvet": 1,
+     "teme": [
+      "Računalno sklopovlje",
+      "Programska podrška",
+      "Rad s podacima",
+      "Kibernetička sigurnost",
+      "Internet",
+      "Zaštita privatnosti i opasnosti na internetu",
+      "Komunikacija i suradnja u digitalnom okruženju",
+      "Etički izazovi u primjeni IKT-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti osnovne komponente računalnog sustava te koristiti računalni sustav primjenjujući osnovna pravila kibernetičke sigurnosti",
+       "dobar": "Objasniti komponente računalnog sustava, koristiti računalni sustav primjenjujući pravila kibernetičke sigurnosti"
+      },
+      {
+       "ishod": "Primijeniti osnovne korisničke programe operacijskog sustava u radu s mapama i datotekama i za izradu crteža i obradu fotografije",
+       "dobar": "Primijeniti korisničke programe operacijskog sustava u radu s mapama i datotekama i za izradu crteža i obradu fotografija"
+      },
+      {
+       "ishod": "Koristiti usluge interneta za pronalaženje podataka i informacija, odabirati izvore informacija poštujući autorska = prava i vrste licenci",
+       "dobar": "Koristiti usluge interneta za pronalaženje podataka i informacija, kritički odabirati pouzdane izvore informacija poštujući autorska prava i vrste licenci"
+      },
+      {
+       "ishod": "Odabrati i koristiti osnovne mogućnosti digitalnog okruženja za odgovornu komunikaciju i suradnju",
+       "dobar": "Odabrati i koristiti mogućnosti digitalnog okruženja za odgovornu komunikaciju i učinkovitu suradnju"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-informacijske-i-komunikacijske-tehnologije-siu2",
+     "naziv": "Primjena uredskih aplikacija",
+     "csvet": 3,
+     "teme": [
+      "Oblikovanje teksta i odlomaka u uredskoj aplikaciji za obradu teksta",
+      "Oblikovanje tablica u uredskoj aplikaciji za obradu teksta",
+      "Oblikovanje slika i ilustracija u uredskoj aplikaciji za obradu teksta",
+      "Oblikovanje dokumenta u uredskoj aplikaciji za obradu teksta",
+      "Oblikovanje ćelija i radnih listova u uredskoj aplikaciji za tablični proračun",
+      "Skupna (cirkularna) pisma",
+      "Oblikovanje ćelija i radnih listova u uredskoj aplikaciji za tablični proračun",
+      "Nizovi podataka u uredskoj aplikaciji za tablični proračun",
+      "Formule i funkcije u uredskoj aplikaciji za tablični proračun",
+      "Umetanje i oblikovanje grafikona u uredskoj aplikaciji za tablični proračun",
+      "Filtriranje i sortiranje u uredskoj aplikaciji za tablični proračun",
+      "Izrada i oblikovanje prezentacije",
+      "Umetanje grafike, crteža, slike, zvuka i videa u prezentaciju",
+      "Dizajn i animacija u prezentaciji",
+      "Izvođenje prezentacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Urediti tekst, tablicu, sliku uporabom uredske aplikacije za obradu teksta prema zadanim parametrima",
+       "dobar": "Urediti tekst, tablicu, sliku uporabom uredske aplikacije za obradu teksta"
+      },
+      {
+       "ishod": "Kreirati jednostavan dokument pomoću uredske aplikacije za obradu teksta prema zadanim parametrima",
+       "dobar": "Kreirati dokument pomoću uredske aplikacije za obradu teksta"
+      },
+      {
+       "ishod": "Oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji za jednostavni tablični proračun",
+       "dobar": "Oblikovati ćelije, tablice i grafikone u uredskoj aplikaciji za tablični proračun"
+      },
+      {
+       "ishod": "Koristiti formule i primijeniti osnovne funkcije u uredskoj aplikaciji za jednostavni tablični proračun",
+       "dobar": "Koristiti formule i primijeniti funkcije u uredskoj aplikaciji za tablični proračun"
+      },
+      {
+       "ishod": "Kreirati jednostavnu radnu knjigu u uredskoj aplikaciji za tablični proračun prema zadanim parametrima",
+       "dobar": "Kreirati radnu knjigu u uredskoj aplikaciji za tablični proračun"
+      },
+      {
+       "ishod": "Urediti tekst, sliku, crtež, tablicu, grafikon, zvuk, video u prezentaciji prema zadanim parametrima",
+       "dobar": "Urediti tekst, sliku, crtež, tablicu, grafikon, zvuk, video u prezentaciji"
+      },
+      {
+       "ishod": "Kreirati jednostavnu prezentaciju prema zadanim parametrima te primijeniti animaciju objekata i efekte prijelaza slajdova",
+       "dobar": "Kreirati prezentaciju te primijeniti animaciju objekata i efekte prijelaza slajdova"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-programiranje",
+   "naziv": "Uvod u programiranje",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "uvod-u-programiranje-siu1",
+     "naziv": "Osnove programiranja",
+     "csvet": 3,
+     "teme": [
+      "Osnovni pojedinačni tipovi podataka",
+      "Operatori i matematičke funkcije",
+      "Programske strukture"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Koristiti osnovne tipove podataka, matematičke, logičke i operatore usporedbe te ugrađene matematičke funkcije u linearnim problemima",
+       "dobar": "Primijeniti tipove podataka, matematičke, logičke i operatore usporedbe te ugrađene matematičke funkcije za rješavanje standardnih linearnih problema"
+      },
+      {
+       "ishod": "Izraditi algoritam i program u odabranome programskom jeziku rješavajući problem uporabom grananja",
+       "dobar": "Izraditi algoritme i programe u odabranome programskom jeziku za rješavanje problema srednje složenosti uporabom sranania"
+      },
+      {
+       "ishod": "Odrediti korake za rješavanje problema pomoću pseudokoda",
+       "dobar": "Odrediti i interpretirati korake za rješavanje problema pomoću pseudokoda"
+      },
+      {
+       "ishod": "Izraditi algoritam i program u odabranome programskom jeziku rješavajući problem uporabom petlje s određenim brojem ponavljanja",
+       "dobar": "Implementirati program u odabranome programskom jeziku rješavajući problem uporabom petlje s određenim brojem ponavljanja"
+      },
+      {
+       "ishod": "Izraditi algoritam i program u odabranome programskom jeziku rješavajući problem uporabom petlje s uvjetom na početku/kraju",
+       "dobar": "Izraditi algoritme i programe u odabranome programskom jeziku za rješavanje problema koji zahtijeva ponavljanje na temelju određenog uvjeta pokazujući sposobnost upravljanja tijekom programa i uvjetnog ponavljanja"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-programiranje-siu2",
+     "naziv": "Spremnički tipovi podataka",
+     "csvet": 3,
+     "teme": [
+      "Nizovi",
+      "Vektori",
+      "Liste",
+      "Zbirke zadnji koji ulazi – prvi izlazi (stog, engl. Lifo - stack)",
+      "Zbirke prvi koji ulazi – prvi izlazi (red, engl. Fifo –- queue)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prikupiti i analizirati korisničke zahtjeve za programsko rješenje",
+       "dobar": "Prikupiti i analizirati korisničke zahtjeve za srednje složeno programsko rješenje"
+      },
+      {
+       "ishod": "Izraditi jednostavnije programsko rješenje uporabom funkcija jednodimenzionalnog/dvodimenzionalnog slijednog spremnika",
+       "dobar": "Izraditi za srednje složeno programsko rješenje uporabom funkcija jednodimenzionalnog/ dvodimenzionalnog slijednog spremnika"
+      },
+      {
+       "ishod": "Izraditi jednostavnije programsko rješenje uporabom funkcija zbirke stog (prvi koji ulazi, prvi izlazi)",
+       "dobar": "Izraditi za srednje složeno programsko rješenje uporabom funkcija zbirke stog (prvi koji ulazi – prvi izlazi)"
+      },
+      {
+       "ishod": "Izraditi jednostavnije programsko rješenje uporabom funkcija zbirke red (zadnji koji ulazi, prvi izlazi)",
+       "dobar": "Izraditi za srednje složeno programsko rješenje uporabom funkcija zbirke red (zadnji koji ulazi – prvi izlazi)"
+      },
+      {
+       "ishod": "Koristiti funkcije zbirke elemenata čiji redoslijed nije zadan _ smještajem u memoriji (lista)",
+       "dobar": "Izraditi za srednje složeno programsko rješenje uporabom funkcija zbirke lista"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "primijenjena-elektrotehnika-i-elektronika",
+   "naziv": "Primijenjena elektrotehnika i elektronika",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "primijenjena-elektrotehnika-i-elektronika-siu1",
+     "naziv": "Osnove zaštite na radu u elektrotehnici",
+     "csvet": 1,
+     "teme": [
+      "Propisi zaštite na radu",
+      "Zaštita od požara",
+      "Zaštita od električnog udara",
+      "Zaštita od utjecaja opasnih tvari",
+      "Zaštitna oprema, odjeća i obuća",
+      "Prva pomoć"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati propisane postupke zaštite na radu, zaštite od požara, zaštite od udara električne struje i zaštite od utjecaja opasnih tvari",
+       "dobar": "Tumačiti propisane postupke zaštite na radu, zaštite od požara, zaštite od udara električne struje i zaštite od utjecaja opasnih tvari"
+      },
+      {
+       "ishod": "Koristiti propisanu zaštitnu opremu, odjeću i obuću",
+       "dobar": "Odabrati i koristiti propisanu zaštitnu opremu, odjeću i obuću za zadanu namjenu"
+      },
+      {
+       "ishod": "Opisati postupke pružanja prve pomoći kod ozljeda, nagnječenja, lomova i nakon oslobađanja iz strujnog kruga",
+       "dobar": "Demonstrirati postupke pružanja prve pomoći kod ozljeda, nagnječenja, lomova i nakon oslobađanja iz strujnog kruga"
+      }
+     ]
+    },
+    {
+     "id": "primijenjena-elektrotehnika-i-elektronika-siu2",
+     "naziv": "Elektrotehnika i elektronika u računarstvu",
+     "csvet": 3,
+     "teme": [
+      "Uvod u elektrotehniku",
+      "Krugovi istosmjerne struje",
+      "Električno polje",
+      "Magnetsko polje",
+      "Krugovi izmjenične struje",
+      "Osnovne poluvodičke komponente"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati rad osnovnih elemenata/komponenti strujnog kruga",
+       "dobar": "Analizirati rad osnovnih elemenata/komponenti strujnog kruga i objasniti njihove među ovisnosti"
+      },
+      {
+       "ishod": "Spojiti električne komponente u jednostavni strujni krug prema zadanoj shemi spajanja",
+       "dobar": "Spojiti električne komponente u strujni krug prema zadanoj shemi spajanja te objasniti rezultate mjerenja"
+      },
+      {
+       "ishod": "Izmjeriti osnovne električne veličine na pripadajućim komponentama jednostavnoga strujnog kruga te objasniti rezultate mjerenja",
+       "dobar": "Izmjeriti električne veličine na pripadajućim komponentama strujnog kruga te objasniti rezultate mjerenja"
+      },
+      {
+       "ishod": "Izračunati osnovne električne veličine strujnih krugova",
+       "dobar": "Izračunati električne veličine strujnih krugova"
+      },
+      {
+       "ishod": "Spojiti osnovne poluvodičke komponente u strujni krug prema zadanome zadatku",
+       "dobar": "Spojiti poluvodičke komponente u strujni krug prema zadatku"
+      },
+      {
+       "ishod": "Provjeriti svojstva osnovnih poluvodičkih komponenti u strujnome krugu",
+       "dobar": "Provjeriti svojstva osnovnih poluvodičkih komponenti u strujnome krugu i zaključiti o njihovoj primjeni"
+      }
+     ]
+    },
+    {
+     "id": "primijenjena-elektrotehnika-i-elektronika-siu3",
+     "naziv": "Praktične osnove elektrotehnike i elektronike u računarstvu",
+     "csvet": 4,
+     "teme": [
+      "Projektiranje sheme elektroničkog sklopa",
+      "Izrada električnog sklopa",
+      "Mjerenje i ispitivanje elektroničkog sklopa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati električnu shemu jednostavnoga sklopa prema projektnom zadatku u odabranome programu",
+       "dobar": "Nacrtati električnu shemu srednje složenog sklopa prema projektnom zadatku u odabranome programu"
+      },
+      {
+       "ishod": "Primijeniti osnovne postupke obrade i spajanja različitih materijala",
+       "dobar": "Primijeniti različite tehnike obrade i spajanja različitih materijala"
+      },
+      {
+       "ishod": "Koristiti pribor, materijal i alate za izradu i popravak tiskanih pločica",
+       "dobar": "Odrediti i primijeniti pribor, materijal i alate za izradu i popravak tiskanih pločica"
+      },
+      {
+       "ishod": "Izmjeriti električne vrijednosti jednostavnoga sklopa te objasniti rezultate mjerenja u praktičnoj primjeni",
+       "dobar": "Izmjeriti električne vrijednosti srednje složenog sklopa te objasniti rezultate mjerenja u praktičnoj primjeni"
+      },
+      {
+       "ishod": "Snimiti valne oblike električnih vrijednosti jednostavnoga sklopa",
+       "dobar": "Snimiti valne oblike električnih vrijednosti srednje složenog sklopa"
+      },
+      {
+       "ishod": "Ispitati ispravnost rada jednostavnoga sklopa",
+       "dobar": "Ispitati ispravnost rada srednje složenog sklopa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "digitalna-logika",
+   "naziv": "Digitalna logika",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "digitalna-logika-siu1",
+     "naziv": "Osnovni logički sklopovi",
+     "csvet": 2,
+     "teme": [
+      "Brojevni sustavi",
+      "Kodovi",
+      "Logički sklopovi"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti primjenu brojevnih sustava i kodiranja",
+       "dobar": "Odrediti i razlikovati primjenu brojevnih sustava i kodiranja"
+      },
+      {
+       "ishod": "Objasniti logička svojstva i simbole osnovnih logičkih sklopova",
+       "dobar": "Objasniti logička svojstva i simbole logičkih sklopova"
+      },
+      {
+       "ishod": "Objasniti algebarske izraze i tablice stanja osnovnih logičkih sklopova",
+       "dobar": "Prikazati algebarske izraze raznim načinima te objasniti tablice stanja jednostavnih logičkih sklopova"
+      },
+      {
+       "ishod": "Ispitati rad osnovnih logičkih sklopova u simulacijskom programu i/ili na stvarnim sklopovima",
+       "dobar": "Ispitati rad logičkih sklopova u simulacijskom programu i/ili na stvarnim sklopovima"
+      },
+      {
+       "ishod": "Interpretirati rezultate mjerenja na osnovnim logičkim sklopovima u simulacijskom programu i/ili na stvarnim sklopovima",
+       "dobar": "Interpretirati rezultate mjerenja na logičkim sklopovima u simulacijskom programu i/ili na stvarnim sklopovima"
+      }
+     ]
+    },
+    {
+     "id": "digitalna-logika-siu2",
+     "naziv": "Složeni logički sklopovi",
+     "csvet": 2,
+     "teme": [
+      "Temeljna pravila i zakoni logičke algebre",
+      "Mintermi i makstermi",
+      "Minimizacija logičkih funkcija",
+      "Skupine integriranih digitalnih sklopova",
+      "Primjena digitalnih sklopova"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti pravila i zakone logičke algebre na složenim logičkim sklopovima te pri rješavanju logičkih problema",
+       "dobar": "Analizirati i primijeniti pravila i zakone logičke algebre na složenim logičkim sklopovima"
+      },
+      {
+       "ishod": "Koristiti logičku algebru i grafičke metode minimizacije za pojednostavljenje složenih logičkih sklopova u simulacijskom programu",
+       "dobar": "Koristiti logičku algebru i grafičke metode minimizacije za pojednostavljenje složenih logičkih sklopova u simulacijskom programu u praktičnim scenarijima"
+      },
+      {
+       "ishod": "Analizirati rad i primjenu digitalnih sklopova s bipolarnim i unipolarnim tranzistorom u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Analizirati rad i objasniti primjenu digitalnih sklopova s bipolarnim i unipolarnim tranzistorom u simulacijskom programu i/ili u stvarnim uvjetima s obzirom na funkcionalnost i primjenu"
+      },
+      {
+       "ishod": "Izraditi složeni logički sklop za zadanu namjenu prema projektnom zadatku",
+       "dobar": "Izraditi složeni logički sklop za zadanu namjenu prema projektnom zadatku te analizirati i objasniti način rada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-operacijskih-sustava",
+   "naziv": "Osnove operacijskih sustava",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "osnove-operacijskih-sustava-siu1",
+     "naziv": "Uvod u operacijske sustave",
+     "csvet": 2,
+     "teme": [
+      "Podjela operacijskih sustava",
+      "Mehanizmi rada",
+      "Funkcije i karakteristike operacijskih sustava",
+      "Sigurnosni mehanizmi"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati osnovne funkcije operacijskog sustava, kao što su upravljanje resursima, planiranje procesa i korisničko sučelje",
+       "dobar": "Opisati funkcije operacijskog sustava, uključujući upravljanje resursima, planiranje procesa i različita svojstva korisničkog sučelja"
+      },
+      {
+       "ishod": "Objasniti mehanizme kojima se omogućuje ispravni rad računalnog sustava",
+       "dobar": "Objasniti složene mehanizme koji omogućuju ispravan rad računalnog sustava"
+      },
+      {
+       "ishod": "Prepoznati osnovne zadatke i radnje koje se izvode u operacijskom sustavu, poput pokretanja aplikacija, upravljanja datotekama i mrežnom komunikacijom",
+       "dobar": "Identificirati, analizirati i izvršiti zadatke i radnje koje se izvode u operacijskom sustavu, uključujući pokretanje aplikacija na različitim platformama, napredno upravljanje datotekama, mrežnu konfiguraciju i komunikaciju"
+      },
+      {
+       "ishod": "Opisati uvjete koji utječu na odabir sustava ovisno o potrebnim zadacima sustava",
+       "dobar": "Analizirati različite uvjete i zahtjeve koji utječu na odabir odgovarajućeg operacijskog sustava ovisno o specifičnim potrebama i zadacima sustava"
+      },
+      {
+       "ishod": "Objasniti koncepte virtualizacije i kontejnerizacije te njihovu ulogu u operacijskim sustavima",
+       "dobar": "Objasniti koncepte virtualizacije i kontejnerizacije te odrediti njihovu ulogu u postizanju izolacije, skalabilnosti i učinkovitosti u operacijskim sustavima"
+      }
+     ]
+    },
+    {
+     "id": "osnove-operacijskih-sustava-siu2",
+     "naziv": "Osnovno održavanje operacijskih sustava",
+     "csvet": 2,
+     "teme": [
+      "Priprema operacijskih sustava za instalaciju",
+      "Instaliranje operacijskog sustava",
+      "Uporaba virtualnog stroja za instalaciju operacijskog sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Instalirati operacijski sustav na računalu s obzirom na specifične zahtjeve i konfiguraciju",
+       "dobar": "Instalirati operacijski sustav na računalu uzimajući u obzir specifične zahtjeve i složeniju konfiguraciju"
+      },
+      {
+       "ishod": "Objasniti i ugoditi osnovne karakteristike u BIOS-u",
+       "dobar": "Objasniti i prilagoditi karakteristike u BIOS-u, uključujući naprednije postavke"
+      },
+      {
+       "ishod": "Konfigurirati operacijski sustav prema potrebama korisnika, uključujući postavke jezika, vremenske zone, mrežnih veza",
+       "dobar": "Konfigurirati operacijski sustav prema individualnim potrebama korisnika, uključujući postavke jezika, vremenske zone, mrežnih veza i sigurnosnih protokola"
+      },
+      {
+       "ishod": "Izvršiti osnovno održavanje operacijskog sustava, uključujući ažuriranje softvera, postavljanje sigurnosnih kopija i rješavanje jednostavnih problema",
+       "dobar": "Izvršiti sveobuhvatno održavanje operacijskog sustava, uključujući zadatke kao što su sigurnosna ažuriranja softvera, planiranje i provođenje sigurnosnih kopija te rješavanje tehničkih problema"
+      },
+      {
+       "ishod": "Identificirati i riješiti probleme s instalacijom i konfiguracijom operacijskog sustava, uključujući probleme s upravljačkim programima i kompatibilnosti s hardverom",
+       "dobar": "Identificirati i samostalno rješavati probleme s instalacijom i konfiguracijom operacijskog sustava, uključujući probleme s upravljačkim programima i kompatibilnosti s hardverom"
+      },
+      {
+       "ishod": "Analizirati osnovne sigurnosne postavke operacijskog sustava i primijeniti mjere sigurnosti, kao što su postavljanje zaporke, ažuriranje softvera i korištenje antivirusnih programa",
+       "dobar": "Analizirati sigurnosne postavke operacijskog sustava i primijeniti mjere sigurnosti, uključujući složeniju zaštitu sustava"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grada-racunala",
+   "naziv": "Građa računala",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "grada-racunala-siu1",
+     "naziv": "Sklopovlje računala",
+     "csvet": 2,
+     "teme": [
+      "Unutarnje komponente računala s obzirom na primjenu računala",
+      "Ulazne i izlazne jedinice računala s obzirom na primjenu računala",
+      "Testiranje rada računala",
+      "Spajanje osnovnih dijelova računala"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izabrati unutarnje komponente računala s obzirom na primjenu računala",
+       "dobar": "Analizirati specifične zahtjeve primjene računala kako bi se odabrale optimalne unutarnje komponente računala"
+      },
+      {
+       "ishod": "Preporučiti ulazne i izlazne jedinice računala s obzirom na primjenu računala",
+       "dobar": "Preporučiti odabir odgovarajućih ulaznih i izlaznih jedinica računala temeljem zahtjeva specifične primjene"
+      },
+      {
+       "ishod": "Provesti testiranje rada računala uporabom različitih hardverskih i softverskih alata u zadanom okruženju",
+       "dobar": "Provesti testiranje rada računala koristeći raznolike hardverske i softverske alate, prilagođene specifičnom okruženju"
+      },
+      {
+       "ishod": "Integrirati osnovne dijelove računala u funkcionalnu cjelinu",
+       "dobar": "Integrirati osnovne dijelove računala na način koji osigurava funkcionalnu cjelinu s optimalnom izvedbom i kompatibilnošću komponenti"
+      }
+     ]
+    },
+    {
+     "id": "grada-racunala-siu2",
+     "naziv": "Arhitektura procesora i sabirnički sustavi",
+     "csvet": 1,
+     "teme": [
+      "Pojednostavljeni model CISC procesora",
+      "Pojednostavljeni model RISC procesora",
+      "Izvođenje programa"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Usporediti vrste procesora i procesorskih sustava na primjerima u simulatoru",
+       "dobar": "Usporediti vrste procesora i procesorskih sustava na primjerima u simulatoru te procijeniti njihovu prikladnost za specifične primjene i zahtjeve računalnih sustava"
+      },
+      {
+       "ishod": "Analizirati načela rada, registre i osnovne naredbe procesora na primjerima u simulatoru",
+       "dobar": "Proučiti načela rada procesora, registre i osnovne naredbe te razumjeti njihovu ulogu i funkcionalnost u izvođenju računalnih operacija na primjerima u simulatoru"
+      },
+      {
+       "ishod": "Pronaći pogrešku u prijenosu podataka sabirnicom koristeći različite metode otkrivanja pogrešaka",
+       "dobar": "Pronaći pogrešku u prijenosu podataka sabirnicom koristeći napredne metode otkrivanja pogrešaka"
+      },
+      {
+       "ishod": "Primijeniti osnovne tehnike optimizacije i poboljšanja svojstava procesora i sabirničkih sustava",
+       "dobar": "Primijeniti tehnike optimizacije i poboljšanja rada procesora i sabirničkih sustava"
+      }
+     ]
+    },
+    {
+     "id": "grada-racunala-siu3",
+     "naziv": "Memorijski i pristupni sklopovi",
+     "csvet": 1,
+     "teme": [
+      "Memorija i memorijska hijerarhija računala",
+      "Značajke memorijskog sustava",
+      "Glavna ili radna memorija",
+      "RAMiROM memorije",
+      "DRAM i SRAM",
+      "Sekundarna memorija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Usporediti svojstva, uporabu i svrhu različitih vrsta memorije =",
+       "dobar": "Usporediti svojstva, uporabu i svrhu različitih vrsta memorije s obzirom na njihove ključne karakteristike, prednosti i ograničenja"
+      },
+      {
+       "ishod": "Objasniti komunikaciju procesora i memorije na primjeru u simulatoru",
+       "dobar": "Analizirati primjer komunikacije procesora i memorije u simulatoru"
+      },
+      {
+       "ishod": "Analizirati vrste prijenosa podataka između računala i vanjskih uređaja s obzirom na način prijenosa na primjeru u simulatoru",
+       "dobar": "Analizirati različite vrste prijenosa podataka između računala i vanjskih uređaja na primjeru u simulatoru"
+      },
+      {
+       "ishod": "Primijeniti logičke operatore i funkcije na memorijske sklopove",
+       "dobar": "Primijeniti logičke operatore i funkcije na memorijske sklopove za izvođenje složenijih postupaka obrade podataka"
+      }
+     ]
+    },
+    {
+     "id": "grada-racunala-siu4",
+     "naziv": "Rješavanje jednostavnih hardverskih i softverskih problema",
+     "csvet": 3,
+     "teme": [
+      "Jednostavni hardverski problemi na računalima",
+      "Jednostavni softverski problemi",
+      "Sigurnosna kopija podataka i obnavljanje sustava",
+      "Zaštita računalnih sustava",
+      "Osnove komunikacije i suradnje s korisnicima / tehnička podrška"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati i riješiti jednostavne hardverske probleme na računalima",
+       "dobar": "Identificirati, analizirati i riješiti hardverske probleme na računalima srednje složenosti"
+      },
+      {
+       "ishod": "Analizirati i riješiti jednostavne softverske probleme",
+       "dobar": "Analizirati, dijagnosticirati i riješiti softverske probleme na računalima srednje složenosti"
+      },
+      {
+       "ishod": "Primijeniti osnovne dijagnostičke alate i postupke za identifikaciju hardverskih ili softverskih problema na računalima",
+       "dobar": "Primijeniti širi spektar dijagnostičkih alata i naprednih postupaka za identifikaciju i rješavanje hardverskih ili softverskih problema na računalima"
+      },
+      {
+       "ishod": "Izraditi osnovne korake za izradu sigurnosnih kopija podataka i obnavljanje sustava u slučaju gubitka podataka ili oštećenja sustava",
+       "dobar": "Izraditi korake za izradu sigurnosnih kopija podataka i postupke za uspješno obnavljanje sustava u slučaju gubitka podataka ili oštećenja sustava"
+      },
+      {
+       "ishod": "Interpretirati i pratiti sigurnosne smjernice za zaštitu računalnih sustava od zlonamjernih napada",
+       "dobar": "Interpretirati i pratiti napredne sigurnosne smjernice za zaštitu računalnih sustava od zlonamjernih napada"
+      },
+      {
+       "ishod": "Komunicirati i surađivati s korisnicima ili tehničkom podrškom za rješavanje hardverskih i softverskih problema na računalima",
+       "dobar": "Komunicirati i surađivati s korisnicima ili tehničkom podrškom za rješavanje hardverskih i softverskih problema na računalima s naglaskom na pružanje jasnih uputa i podrške"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-termodinamike",
+   "naziv": "Osnove termodinamike",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "osnove-termodinamike-siu1",
+     "naziv": "Termičke pojave i idealni plin",
+     "csvet": 1,
+     "teme": [
+      "Linearno toplinsko rastezanje",
+      "Volumno toplinsko rastezanje",
+      "Plinski zakoni",
+      "Jednadžba stanja idealnog plina"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati temperaturu, linearno i volumno termičko rastezanje",
+       "dobar": "Primijeniti temperaturne ljestvice, zakone linearnog i volumnog termičkog rastezanja"
+      },
+      {
+       "ishod": "Navesti plinske zakone",
+       "dobar": "Objasniti izotermni, izobarni i izohorni proces uz primjenu na primjerima"
+      },
+      {
+       "ishod": "Navesti jednadžbu stanja idealnog plina",
+       "dobar": "Primijeniti jednadžbu stanja idealnog plina"
+      }
+     ]
+    },
+    {
+     "id": "osnove-termodinamike-siu2",
+     "naziv": "Termodinamički sustavi i procesi",
+     "csvet": 1,
+     "teme": [
+      "Unutarnja energija i toplina",
+      "Rad u termodinamici",
+      "Prvi zakon termodinamike",
+      "Toplinski strojevi",
+      "Drugi zakon termodinamike"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati unutarnju energiju i toplinu",
+       "dobar": "Odrediti unutarnju energiju idealnog plina te promjenu unutarnje energije tijela hlađenjem ili zagrijavanjem"
+      },
+      {
+       "ishod": "Navesti vezu srednje kinetičke energije nasumičnog gibanja čestica plina s temperaturom plina",
+       "dobar": "Primijeniti vezu srednje kinetičke energije nasumičnog gibanja čestica plina s temperaturom plina"
+      },
+      {
+       "ishod": "Opisati promjene agregacijskih stanja",
+       "dobar": "Analizirati promjene agregacijskih stanja"
+      },
+      {
+       "ishod": "Opisati rad plina",
+       "dobar": "Odrediti rad plina pri izobarnom procesu, u kružnom procesu te iz (p,V) prikaza promjene stanja plina"
+      },
+      {
+       "ishod": "Navesti prvi zakon termodinamike",
+       "dobar": "Primijeniti prvi zakon termodinamike"
+      },
+      {
+       "ishod": "Navesti drugi zakon termodinamike",
+       "dobar": "Objasniti načelo rada toplinskih i rashladnih strojeva te drugi zakon termodinamike"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dizajn-mreznih-stranica",
+   "naziv": "Dizajn mrežnih stranica",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "dizajn-mreznih-stranica-siu1",
+     "naziv": "Strukturiranje mrežnih stranica HTML-om i CSS-om",
+     "csvet": 2,
+     "teme": [
+      "Sintaksa, elementi i atributi",
+      "Pozicioniranje elemenata na web-stranici",
+      "Ugradnja multimedijskih sadržaja u web-dokument",
+      "Ugradnja obrazaca",
+      "Povezivanje web-dokumenata u web-sjedište"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Kreirati osnovnu strukturu mrežne stranice koristeći HTML elemente za zaglavlje, tijelo i podnožje",
+       "dobar": "Kreirati srednje složenu strukturu mrežne stranice koristeći HTML elemente za zaglavlje, tijelo i podnožje"
+      },
+      {
+       "ishod": "Primijeniti osnovne HTML oznake za formatiranje teksta, stvaranje poveznica i umetanje slika",
+       "dobar": "Primijeniti HTML oznake za formatiranje teksta, stvaranje poveznica i umetanje slika"
+      },
+      {
+       "ishod": "Primijeniti CSS pravila za stiliziranje elemenata stranice, kao što su boje, fontovi i pozicioniranje",
+       "dobar": "Primijeniti napredna CSS pravila i tehnike za stiliziranje elemenata stranice, uključujući korištenje složenijih boja, fontova i naprednih tehnika pozicioniranja"
+      },
+      {
+       "ishod": "Organizirati elemente stranice u različite sekcije i koristiti CSS selektore za ciljano stiliziranje pojedinih dijelova stranice",
+       "dobar": "Organizirati elemente stranice u više sekcija i primijeniti napredne CSS selektore za ciljano i stiliziranje pojedinih dijelova stranice"
+      },
+      {
+       "ishod": "Implementirati osnovne CSS tranzicije i animacije za dodavanje dinamičnosti na stranici",
+       "dobar": "Implementirati CSS tranzicije i animacije za dodavanje dinamičnosti na stranici"
+      },
+      {
+       "ishod": "Prilagoditi dizajn mrežne stranice za prikaz na različitim uređajima koristeći responsivne tehnike CSS-a",
+       "dobar": "Prilagoditi dizajn mrežne stranice za optimalan prikaz na različitim uređajima koristeći responsivne tehnike CSS-a"
+      }
+     ]
+    },
+    {
+     "id": "dizajn-mreznih-stranica-siu2",
+     "naziv": "Vizualno oblikovanje mrežnih stranica CSS-om",
+     "csvet": 1,
+     "teme": [
+      "Kreiranje i povezivanje web-stranica u web-sjedište",
+      "CSS (Cascading Style Sheets)",
+      "Povezivanje HTML i CSS dokumenata",
+      "Sintaksa CSS-a i selektori",
+      "Stilsko oblikovanje web-sjedišta",
+      "CSS razvojni okviri"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti vanjski CSS za stilizaciju mrežnih stranica, koristeći vanjske CSS datoteke i pravilno povezivanje s = HTML dokumentom",
+       "dobar": "Primijeniti vanjski CSS za naprednu stilizaciju mrežnih stranica, koristeći vanjske CSS datoteke i pravilno povezivanje s HTML dokumentom"
+      },
+      {
+       "ishod": "Primijeniti unutarnji CSS za stilizaciju pojedinačnih elemenata ili skupina elemenata na mrežnoj stranici",
+       "dobar": "Primijeniti unutarnji CSS za stilizaciju pojedinačnih elemenata ili skupina elemenata na mrežnoj stranici, koristeći napredne selektore"
+      },
+      {
+       "ishod": "Upotrijebiti selektore i pravila CSS-a kako bi se odabrali određeni elementi i primijenili stilovi na njih",
+       "dobar": "Koristiti selektore i pravila CSS-a kako bi se precizno odabrali određeni elementi i primijenili stilovi na njih"
+      },
+      {
+       "ishod": "Koristiti CSS pseudoklase i pseudoelemente za dodavanje posebnih stilova na određena stanja elemenata ili određene dijelove elemenata",
+       "dobar": "Koristiti napredne CSS pseudoklase i pseudoelemente kako bi se dodali posebni stilovi na određena stanja elemenata ili određene dijelove elemenata"
+      },
+      {
+       "ishod": "Optimizirati CSS kod primjenom najboljih praksi",
+       "dobar": "Učinkovito optimizirati CSS kod primjenom naprednih tehnika i najboljih praksi"
+      }
+     ]
+    },
+    {
+     "id": "dizajn-mreznih-stranica-siu3",
+     "naziv": "Napredna primjena CSS-a",
+     "csvet": 1,
+     "teme": [
+      "Transformacije i tranzicije",
+      "Animacije",
+      "Prilagodljivost web-dokumenta",
+      "CSS predprocesori"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti kompleksne CSS selektore i hijerarhiju elemenata za ciljano stiliziranje određenih dijelova mrežne stranice",
+       "dobar": "Primijeniti kompleksne CSS selektore i hijerarhiju elemenata za precizno ciljano stiliziranje određenih dijelova mrežne stranice"
+      },
+      {
+       "ishod": "Upotrijebiti CSS grid i flexbox modele za postizanje kompleksnijih rasporeda elemenata na stranici",
+       "dobar": "Iskoristiti napredne mogućnosti CSS gridi flexbox modela elemenata na stranici"
+      },
+      {
+       "ishod": "Implementirati CSS varijable za fleksibilno definiranje i upravljanje stilskim vrijednostima na mrežnoj stranici",
+       "dobar": "Implementirati CSS varijable za centralizirano definiranje i upravljanje stilskim vrijednostima na mrežnoj stranici"
+      },
+      {
+       "ishod": "Koristiti CSS pseudoklase i pseudoelemente za napredne interakcije i animacije na mrežnoj stranici",
+       "dobar": "Upotrijebiti različite CSS pseudoklase i pseudoelemente kako bi se stvorile napredne interakcije i animacije na mrežnoj stranici"
+      },
+      {
+       "ishod": "Prilagoditi izgled mrežne stranice za ispis korištenjem CSS upita",
+       "dobar": "Prilagoditi izgled mrežne stranice za ispis pomoću CSS upita osiguravajući da se sadržaj prikazuje na optimalan način prilikom ispisa na različitim medijima i uređajima"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-multimedije-u-racunarstvu",
+   "naziv": "Osnove multimedije u računarstvu",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "osnove-multimedije-u-racunarstvu-siu1",
+     "naziv": "Uvod u obradu slike, zvuka i videa",
+     "csvet": 2,
+     "teme": [
+      "Elementi multimedijalnih sadržaja",
+      "Sustavi boja i slaganje boja",
+      "Alati za izradu i obradu multimedijskih sadržaja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati osnovne pojmove vezane uz obradu slike, zvuka i videa",
+       "dobar": "Identificirati napredne pojmove vezane uz obradu slike, zvuka i videa"
+      },
+      {
+       "ishod": "Razlikovati značajke vektorskih i rasterskih grafičkih formata",
+       "dobar": "Objasniti razlike i specifičnosti vektorskih i rasterskih grafičkih formata te njihovu primjenu u različitim scenarijima"
+      },
+      {
+       "ishod": "Prepoznati različite vrste formata slike, zvuka i videa i objasniti njihovu primjenu",
+       "dobar": "Prepoznati i klasificirati različite vrste formata slike, zvuka i videa"
+      },
+      {
+       "ishod": "Primijeniti jednostavne tehnike obrade slike, zvuka i videa koristeći dostupne softvere i alate",
+       "dobar": "Primijeniti tehnike obrade slike, zvuka i videa koristeći dostupne softvere i alate"
+      }
+     ]
+    },
+    {
+     "id": "osnove-multimedije-u-racunarstvu-siu2",
+     "naziv": "Osnove 3D modeliranja",
+     "csvet": 1,
+     "teme": [
+      "Osnovni koncepti modeliranja i vizualne prezentacije",
+      "Tehnike modeliranja",
+      "Modeliranje prema zahtjevima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ispisati zadani model pomoću 3D pisača",
+       "dobar": "Prilagoditi i ispisati zadani model pomoću 3D pisača"
+      },
+      {
+       "ishod": "Izraditi jednostavni 3D model na računalu uporabom raznih tehnika 3D modeliranja",
+       "dobar": "Izraditi srednje složen 3D model na računalu uporabom raznih tehnika 3D modeliranja"
+      },
+      {
+       "ishod": "Objasniti primjenu 3D modela",
+       "dobar": "Opisati na konkretnom primjeru primjenu 3D modela"
+      },
+      {
+       "ishod": "Dodati osnovne efekte i osvjetljenje na izrađeni 3D model",
+       "dobar": "Dodati srednje složene efekte i osvjetljenje na izrađeni 3D model"
+      },
+      {
+       "ishod": "Ugoditi postavke 3D pisača",
+       "dobar": "Ugoditi odgovarajuće postavke 3D pisača u skladu s karakteristikama materijala i željenim rezultatima"
+      }
+     ]
+    },
+    {
+     "id": "osnove-multimedije-u-racunarstvu-siu3",
+     "naziv": "Osnove izrade animacija",
+     "csvet": 1,
+     "teme": [
+      "Animacija",
+      "Alati za izradu animacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi i postaviti osnovnu scenu za odvijanje animacija",
+       "dobar": "Izraditi i postaviti srednje složenu scenu za odvijanje animacija"
+      },
+      {
+       "ishod": "Razlikovati 2D i 3D objekte",
+       "dobar": "Usporediti na konkretnom primjeru svojstva 2D i 3D objekata"
+      },
+      {
+       "ishod": "Umetnuti gotove objekte i simulirati opterećenja i gibanja",
+       "dobar": "Izraditi objekte za potrebe animacije"
+      },
+      {
+       "ishod": "Prilagoditi animaciju izlaznom mediju",
+       "dobar": "Prilagoditi animaciju izlaznom mediju u skladu sa željenim rezultatima"
+      },
+      {
+       "ishod": "Izraditi jednostavnu animaciju na temelju pomicanja objekta u prostoru i vremenu",
+       "dobar": "Izraditi srednje složenu animaciju na temelju pomicanja objekta u prostoru i vremenu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "programiranje",
+   "naziv": "Programiranje",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 7,
+   "siu": [
+    {
+     "id": "programiranje-siu1",
+     "naziv": "Funkcije i rekurzija u programiranju",
+     "csvet": 2,
+     "teme": [
+      "Unaprijed definirane funkcije u odabranom programskom jeziku",
+      "Korisničko kreiranje funkcije",
+      "Lokalne i globalne varijable",
+      "Preopterećenje funkcije",
+      "Funkcija koja poziva samu sebe (rekurzija)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti ulazne i izlazne parametre funkcionalnih cjelina",
+       "dobar": "Odrediti ulazne i izlazne parametre funkcionalnih cjelina, proslijediti ulazne parametre pri pozivu funkcije i vratiti rezultate"
+      },
+      {
+       "ishod": "Prepoznati i koristiti rekurziju u rješavanju problema",
+       "dobar": "Primijeniti rekurziju kao naprednu tehniku u rješavanju složenijih problema"
+      },
+      {
+       "ishod": "Upotrijebiti polje kao argument funkcije",
+       "dobar": "Upotrijebiti polje kao argument funkcije kako bi se riješili problemi koji zahtijevaju manipulaciju više elemenata"
+      },
+      {
+       "ishod": "Identificirati i izdvojiti manje cjeline u problemu te ih integrirati u rješenje",
+       "dobar": "Identificirati manje cjeline unutar problema i integrirati ih u koherentno i učinkovito rješenje"
+      },
+      {
+       "ishod": "Analizirati algoritam, izraditi funkcionalne cjeline i integrirati ih u program",
+       "dobar": "Analizirati kompleksniji algoritam, izraditi funkcionalne cjeline i integrirati ih u program"
+      },
+      {
+       "ishod": "Procijeniti učinkovitost programskog rješenja i odabrati optimalno rješenje (rekurzivno ili induktivno)",
+       "dobar": "Procijeniti učinkovitost programskog rješenja i odabrati optimalno rješenje (rekurzivno ili induktivno) na temelju kriterija brzina izvršavanja, potrošnja memorije i čitljivost koda"
+      }
+     ]
+    },
+    {
+     "id": "programiranje-siu2",
+     "naziv": "Rad s korisničkim tipovima podataka i datotekama",
+     "csvet": 3,
+     "teme": [
+      "Klase i metode klase",
+      "Rad s datotekama"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Obrazložiti korisničke tipove podataka na jednostavnom primjeru",
+       "dobar": "Obrazložiti korisničke tipove podataka pazeći na strukturiranje i organizaciju podataka u programiranju te fleksibilnost i čitljivost koda"
+      },
+      {
+       "ishod": "Implementirati posebne metode i funkcije za korisničke tipove podataka na jednostavnom primjeru",
+       "dobar": "Kreirati i implementirati posebne metode i funkcije korisničkog tipa podataka na složenom primjeru"
+      },
+      {
+       "ishod": "Spremiti podatke u datoteku i pročitati ih iz datoteke",
+       "dobar": "Manipulirati podacima zapisanim u datoteku"
+      }
+     ]
+    },
+    {
+     "id": "programiranje-siu3",
+     "naziv": "Algoritmi, strukture podataka i grafovi",
+     "csvet": 2,
+     "teme": [
+      "Graf kao struktura podataka",
+      "Vrste grafova i obilazak grafova",
+      "Algoritmi za rad s grafovima"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi programsko rješenje za obilazak jednostavnog grafa u širinu",
+       "dobar": "Izraditi programsko rješenje za obilazak srednje složenog grafa u širinu"
+      },
+      {
+       "ishod": "Primijeniti algoritam za pronalaženje najkraćeg puta između čvorova na jednostavnim primjerima",
+       "dobar": "Primijeniti algoritam za pronalaženje najkraćeg puta između čvorova na primjerima srednje složenosti"
+      },
+      {
+       "ishod": "Izraditi programsko rješenje za obilazak jednostavnog grafa u dubinu",
+       "dobar": "Izraditi programsko rješenje za obilazak srednje složenog grafa u dubinu"
+      },
+      {
+       "ishod": "Koristiti osnovne linearne i nelinearne strukture podataka poputlista, reda, stoga i grafa",
+       "dobar": "Koristiti linearne i nelinearne strukture podataka: lista, red, stog, graf"
+      },
+      {
+       "ishod": "Primijeniti algoritam za određivanje ograničenog područja = na jednostavnim primjerima",
+       "dobar": "Primijeniti algoritam za određivanje ograničenog područja na primjerima srednje složenosti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tehnicko-i-poslovno-upravljanje-i-komuniciranje",
+   "naziv": "Tehničko i poslovno upravljanje i komuniciranje",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "tehnicko-i-poslovno-upravljanje-i-komuniciranje-siu1",
+     "naziv": "Tehničko i poslovno upravljanje",
+     "csvet": 1,
+     "teme": [
+      "Društveno odgovorno ponašanje i održivi razvoj",
+      "Poslovne funkcije u organizaciji",
+      "Izrada tehničkih i poslovnih dokumenata"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati društveno odgovorno poslovanje i načela održivog razvoja",
+       "dobar": "Objasniti koncepte društveno odgovornog poslovanja i održivog razvoja, važnost i utjecaj na poslovanje i društvo"
+      },
+      {
+       "ishod": "Razlikovati poslovne funkcije u organizaciji",
+       "dobar": "Razlikovati ključne poslovne funkcije unutar organizacije te objasniti kako se te funkcije međusobno povezuju"
+      },
+      {
+       "ishod": "Primijeniti programske alate za izradbu tehničkih i poslovnih dokumenata",
+       "dobar": "Koristiti odgovarajući programski alat za izradbu, formatiranje i uređivanje tehničkih i poslovnih dokumenata"
+      }
+     ]
+    },
+    {
+     "id": "tehnicko-i-poslovno-upravljanje-i-komuniciranje-siu2",
+     "naziv": "Poslovno i elektroničko komuniciranje",
+     "csvet": 2,
+     "teme": [
+      "Osnove poslovne komunikacije",
+      "Sredstva poslovne elektroničke komunikacije",
+      "Prezentiranje tehničkih i poslovnih dokumenata"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti sredstva djelotvorne poslovne komunikacije u obavljanju radnih zadataka",
+       "dobar": "Koristiti različite tehnike i alate za djelotvornu poslovnu komunikaciju u obavljanju radnih zadataka"
+      },
+      {
+       "ishod": "Primijeniti primjerenu metodu u poslovnom i elektroničkom okruženju",
+       "dobar": "Odabrati i primijeniti odgovarajuću metodu elektroničkog poslovnog komuniciranja"
+      },
+      {
+       "ishod": "Koristiti programske alate za poslovno i elektroničko komuniciranje",
+       "dobar": "Koristiti različite programske alate i aplikacije za poslovno i elektroničko komuniciranje za poboljšanje produktivnosti i suradnje"
+      },
+      {
+       "ishod": "Prezentirati odabrane tehničke i poslovne dokumente poslovnim korisnicima",
+       "dobar": "Pripremiti i izvesti prezentacije tehničkih i poslovnih dokumenata poslovnim korisnicima koristeći odgovarajuće prezentacijske alate i tehnike"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "racunalno-dokumentiranje-i-tehnicka-dokumentacija",
+   "naziv": "Računalno dokumentiranje i tehnička dokumentacija",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "racunalno-dokumentiranje-i-tehnicka-dokumentacija-siu1",
+     "naziv": "Računalno dokumentiranje i tehnička dokumentacija",
+     "csvet": 2,
+     "teme": [
+      "Standardi u tehničkom crtanju",
+      "Osnovne geometrijske konstrukcije",
+      "Osnove računalnog crtanja",
+      "Osnove nacrtne geometrije",
+      "Metode prostornog predočavanja",
+      "Sheme električnih i elektroničkih sklopova",
+      "Podjela i zahtjevi tehničke dokumentacije",
+      "Blokovski prikaz i tekstualni dio tehničke dokumentacije",
+      "Dijagrami (blokovski, dijagram tijeka, vremenski)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati i kotirati u omjeru tlocrt, nacrt, bokocrt, presjek zadanog trodimenzionalnog objekta pomoću odabranog programskog alata",
+       "dobar": "Nacrtati i kotirati u omjeru tlocrt, nacrt, bokocrt, presjek srednje složenog trodimenzionalnog objekta pomoću odabranog programskog alata"
+      },
+      {
+       "ishod": "Nacrtati jednostavnu električnu shemu prema predlošku pomoću odabranog programskog alata",
+       "dobar": "Nacrtati srednje složenu električnu shemu prema predlošku pomoću odabranog programskog alata"
+      },
+      {
+       "ishod": "Nacrtati vertikalni presjek trodimenzionalnog objekta prema predlošku pomoću odabranog programskog alata",
+       "dobar": "Nacrtati i kotirati u omjeru vertikalni presjek trodimenzionalnog objekta pomoću odabranog programskog alata"
+      },
+      {
+       "ishod": "Izraditi tehničku dokumentaciju u odabranome programskom alatu za zadani jednostavni računalni projekt",
+       "dobar": "Sastaviti kompletnu tehničku dokumentaciju za zadani srednje složeni računalni projekt koristeći odabrani programski alat"
+      },
+      {
+       "ishod": "Nacrtati dijagram tijeka pomoću odabranog programskog alata na temelju zadanog jednostavnog algoritma",
+       "dobar": "Nacrtati dijagram tijeka koristeći odabrani programski alat prikazujući sve korake i odluke u zadanom srednje složenom algoritmu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oblikovanje-baze-podataka",
+   "naziv": "Oblikovanje baze podataka",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "oblikovanje-baze-podataka-siu1",
+     "naziv": "Osnove sustava za upravljanje bazama podataka",
+     "csvet": 2,
+     "teme": [
+      "Uvod u baze podataka",
+      "Relacijski model baze",
+      "Oblikovanje baze podataka u SQL-u"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati i koristiti gradivne elemente relacijske baze podataka",
+       "dobar": "Identificirati gradivne elemente relacijske baze podataka te ih razlikovati na primjeru baze"
+      },
+      {
+       "ishod": "Upotrijebiti naredbe za izradu baza i tablica u relacijskoj bazi podataka",
+       "dobar": "Upotrijebiti naredbe za izradu baza i tablica u bazi podataka sa svim elementima naredbe"
+      },
+      {
+       "ishod": "Implementirati obavezne i opcionalne stupce u tablici",
+       "dobar": "Implementirati sve obvezne i dva opcionalna stupca u tablici"
+      },
+      {
+       "ishod": "Odabrati i implementirati ograničenja primarnog ključa i stranog ključa u bazi podataka",
+       "dobar": "Odabrati i implementirati ograničenja primarnog i stranog ključa sa svim elementima naredbe u bazi podataka"
+      },
+      {
+       "ishod": "Instalirati i spojiti se na odabrani sustav za upravljanje relacijskim bazama podataka prema zadanim parametrima",
+       "dobar": "Instalirati i spojiti se na odabrani sustav za upravljanje relacijskim bazama podataka prema zadanim parametrima te izvesti nadogradnju sustava"
+      },
+      {
+       "ishod": "Objasniti automatsko generiranje vrijednosti primarnog ključa",
+       "dobar": "Namjestiti automatsko generiranje vrijednosti primarnog ključa"
+      }
+     ]
+    },
+    {
+     "id": "oblikovanje-baze-podataka-siu2",
+     "naziv": "Oblikovanje relacijskih modela baze podataka",
+     "csvet": 2,
+     "teme": [
+      "E-R model baze podataka",
+      "Pretvaranje E-R modela u relacijski"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati jednostavne korisničke zahtjeve i prepoznati elemente važne za oblikovanje baze podataka",
+       "dobar": "Analizirati jednostavne korisničke zahtjeve i prepoznati elemente važne za oblikovanje baze podataka i odrediti njihovu povezanost"
+      },
+      {
+       "ishod": "Nacrtati E-R dijagram za zadani korisnički zahtjev",
+       "dobar": "Nacrtati E-R dijagram s naznačenim vrstama veza"
+      },
+      {
+       "ishod": "Pretvoriti zadani E-R model u relacijski model",
+       "dobar": "Pretvoriti E-R model u relacijski model i zapisati relacijsku shemu baze"
+      },
+      {
+       "ishod": "Prepoznati probleme u postojećem relacijskom modelu i predložiti rješenja",
+       "dobar": "Prepoznati probleme u postojećem relacijskom modelu i predložiti rješenja te ih primijeniti na primjeru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-racunalne-mreze",
+   "naziv": "Uvod u računalne mreže",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "uvod-u-racunalne-mreze-siu1",
+     "naziv": "Računalne mreže, protokoli i mrežno adresiranje",
+     "csvet": 2,
+     "teme": [
+      "Slojni model računalne mreže",
+      "Mediji za prijenos",
+      "Mrežni protokoli",
+      "Mrežni uređaji u fizičkoj konfiguraciji",
+      "Mrežno adresiranje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti funkciju osnovnih protokola tijekom enksapsulacije podataka koji prolaze kroz aktivno mrežno sučelje",
+       "dobar": "Objasniti funkciju protokola tijekom enksapsulacije podataka koji prolaze kroz aktivno mrežno sučelje"
+      },
+      {
+       "ishod": "Razlikovati slojne modele računalne mreže",
+       "dobar": "Razlikovati i objasniti slojne modele računalne mreže"
+      },
+      {
+       "ishod": "Identificirati fizičke MAC adrese i logičke IPv4 i Ipv6 adrese u lokalnoj mreži poslovnog subjekta",
+       "dobar": "Identificirati fizičke MAC adrese i logičke Ipv4 i Ipv6 adrese u podmrežnoj lokalnoj mreži poslovnog subjekta"
+      },
+      {
+       "ishod": "Testirati povezanost mrežnih uređaja u fizičkoj konfiguraciji ili u simulacijskom programu",
+       "dobar": "Testirati povezanost mrežnih uređaja u fizičkoj konfiguraciji i u simulacijskom programu"
+      },
+      {
+       "ishod": "Primijeniti mrežno adresiranje na uređaju koji se povezuje na jednostavnu mrežu poslovnog subjekta",
+       "dobar": "Primijeniti mrežno adresiranje na uređaju koji se povezuje na mrežu poslovnog subjekta koji ima do 10 korisnika"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-racunalne-mreze-siu2",
+     "naziv": "Konfiguracija mrežnih uređaja i virtualnih lokalnih mreža (VLAN-ova)",
+     "csvet": 2,
+     "teme": [
+      "Ethernet (način komunikacije, tipovi)",
+      "Preklopnici u lokalnoj mreži (način komunikacije, faktori prijenosa)",
+      "Uloga i vrste VLAN-a",
+      "Načini komunikacije VLAN-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izvesti temeljnu konfiguraciju radne stanice i preklopnika u lokalnoj mreži poslovnog subjekta",
+       "dobar": "Izvesti temeljnu konfiguraciju radne stanice i preklopnika u podmrežnoj lokalnoj mreži poslovnog subjekta"
+      },
+      {
+       "ishod": "Konfigurirati lokalnu mrežu poslovnog subjekta uporabom preklopnika",
+       "dobar": "Konfigurirati dvije podmreže u lokalnoj mreži poslovnog subjekta uporabom preklopnika"
+      },
+      {
+       "ishod": "Izraditi virtualne lokalne mreže (VLAN-ove) prema zahtjevima poslovanja poslovnog subjekta",
+       "dobar": "Izraditi virtualne lokalne mreže (VLAN-ove) prema zahtjevima poslovanja poslovnog subjekta s tri mrežna odjela"
+      },
+      {
+       "ishod": "Povezati dva VLAN-a u mreži poslovnog subjekta",
+       "dobar": "Povezati više VLAN-ova u mreži poslovnog subjekta"
+      },
+      {
+       "ishod": "Konfigurirati preklopnik za rad VLAN-ovima u mreži poslovnog subjekta",
+       "dobar": "Konfigurirati preklopnik za rad VLAN-ovima u podmrežnoj lokalnoj mreži poslovnog subjekta"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-racunalne-mreze-siu3",
+     "naziv": "Napredna konfiguracija mrežnih uređaja i usmjeravanje",
+     "csvet": 1,
+     "teme": [
+      "Usmjerivač u lokalnoj mreži",
+      "Vrste sučelja",
+      "Usmjerivačka tablica",
+      "Statičko usmjeravanje",
+      "Usmjerivački protokoli"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Postaviti osnovne sigurnosne postavke na preklopniku i usmjerivaču",
+       "dobar": "Postaviti sigurnosne postavke na preklopniku i usmjerivaču"
+      },
+      {
+       "ishod": "Konfigurirati IPv4 i IPv6 statičko usmjeravanje u mreži poslovnog subjekta",
+       "dobar": "Konfigurirati IPv4 i IPv6 statičko usmjeravanje pomoću usmjerivačke tablice u mreži poslovnog subjekta"
+      },
+      {
+       "ishod": "Postaviti optimiziranu konfiguraciju usmjerivača u lokalnoj mreži poslovnog subjekta",
+       "dobar": "Postaviti optimalnu konfiguraciju usmjerivača u podmrežnoj lokalnoj mreži poslovnog subjekta"
+      },
+      {
+       "ishod": "Omogućiti siguran pristup usmjerivaču s udaljene lokacije",
+       "dobar": "Omogućiti siguran pristup usmjerivaču s dvije udaljene lokacije"
+      },
+      {
+       "ishod": "Spojiti dvije lokalne mreže s manjim brojem uređaja uporabom usmjerivača",
+       "dobar": "Spojiti dvije lokalne mreže uporabom usmjerivača"
+      },
+      {
+       "ishod": "Konfigurirati usmjerivačke protokole u jednostavnoj mreži",
+       "dobar": "Konfigurirati usmjerivačke protokole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mikro-projekt-iz-racunarstva",
+   "naziv": "Mikro projekt iz računarstva",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "mikro-projekt-iz-racunarstva-siu1",
+     "naziv": "Mikro projekt iz računalstva",
+     "csvet": 4,
+     "teme": [
+      "Organizacija tima i podjela uloga",
+      "Uspostavljanje sustava komunikacije i praćenja napretka projekta",
+      "Metode vođenja projekta",
+      "Organizacija i izrada projektnih zadataka",
+      "Izrada mini projekta",
+      "Izrada tehničke i korisničke dokumentacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razložiti mikro projekt u manje sastavnice i funkcionalne cjeline",
+       "dobar": "Razložiti mikro projekt u manje sastavnice i funkcionalne cjeline korištenjem naprednih analitičkih vještina i metodologija"
+      },
+      {
+       "ishod": "Surađivati s članovima tima tijekom izrade mikro projekta",
+       "dobar": "Surađivati s članovima tima tijekom izrade mikro projekta primjenjujući napredne komunikacijske strategije i alate"
+      },
+      {
+       "ishod": "Prezentirati rješenje mikro projekta",
+       "dobar": "Prezentirati rješenje mikro projekta na profesionalan i uvjerljiv način koristeći prezentacijske tehnike"
+      },
+      {
+       "ishod": "Izraditi mikro projekt koristeći odgovarajuće tehnike i alate iz područja računarstva",
+       "dobar": "Izraditi mikro projekt koristeći napredne tehnike i alate iz područja računarstva"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-mehanike-fluida",
+   "naziv": "Osnove mehanike fluida",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "osnove-mehanike-fluida-siu1",
+     "naziv": "Mehanika fluida",
+     "csvet": 1,
+     "teme": [
+      "Statika fluida",
+      "Dinamika fluida"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti tlak, hidraulički tlak i Pascalov zakon",
+       "dobar": "Primijeniti tlak, hidraulički tlak i Pascalov zakon"
+      },
+      {
+       "ishod": "Opisati nastanak hidrostatičkog i atmosferskog tlaka",
+       "dobar": "Objasniti nastanak hidrostatičkog i atmosferskog tlaka na primjerima primjene"
+      },
+      {
+       "ishod": "Raspraviti uzgon te ravnotežu tijela uronjenog u fluid",
+       "dobar": "Primijeniti uzgon, ravnotežu tijela uronjenog u fluid i zakone statike fluida na primjerima"
+      },
+      {
+       "ishod": "Opisati protok za stacionarni tok fluida i jednadžbu kontinuiteta",
+       "dobar": "Primijeniti protok za stacionarni tok fluida i jednadžbu kontinuiteta"
+      },
+      {
+       "ishod": "Opisati statički i dinamički tlak te Bernuoullijevu jednadžbu",
+       "dobar": "Objasniti statički i dinamički tlak, na primjerima primjene Bernuoullijeve jednadžbe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-harmonijskih-titraja-i-valova",
+   "naziv": "Osnove harmonijskih titraja i valova",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "osnove-harmonijskih-titraja-i-valova-siu1",
+     "naziv": "Mehaničko titranje i valovi",
+     "csvet": 1,
+     "teme": [
+      "Hookeov zakon i elastična sila",
+      "Harmonijsko titranje",
+      "Nastanak i opis vala",
+      "Pojave pri valnom gibanju",
+      "Zvuk"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati elastičnost materijala",
+       "dobar": "Primijeniti Youngov modul elastičnosti materijala i Hookeov zakon"
+      },
+      {
+       "ishod": "Opisati harmonijsko titranje",
+       "dobar": "Analizirati harmonijsko titranje"
+      },
+      {
+       "ishod": "Kvalitativno opisati prisilno, prigušeno titranje i rezonanciju primjenom zakona očuvanja energije na harmonijsko titranje",
+       "dobar": "Primijeniti zakon očuvanja energije na harmonijsko titranje s kvalitativnim opisom prisilnog i prigušenog titranja te rezonancije"
+      },
+      {
+       "ishod": "Kvalitativno opisati nastanak, širenje i vrstu valova",
+       "dobar": "Objasniti nastanak, širenje i vrstu valova"
+      },
+      {
+       "ishod": "Navesti funkciju harmonijskog vala",
+       "dobar": "Analizirati funkciju harmonijskog vala"
+      },
+      {
+       "ishod": "Opisati pojave pri valnom gibanju te nastanak stojnog vala",
+       "dobar": "Objasniti pojave pri valnom gibanju te nastanak stojnog vala"
+      },
+      {
+       "ishod": "Opisati zvuk (frekventni raspon, intenzitet zvuka, razinu zvuka)",
+       "dobar": "Analizirati zvuk (frekventni raspon, intenzitet zvuka, razinu zvuka, zvučno onečišćenje)"
+      },
+      {
+       "ishod": "Opisati Dopplerov učinak",
+       "dobar": "Primijeniti Dopplerov učinak"
+      }
+     ]
+    },
+    {
+     "id": "osnove-harmonijskih-titraja-i-valova-siu2",
+     "naziv": "Elektromagnetsko titranje i valovi",
+     "csvet": 1,
+     "teme": [
+      "Elektromagnetski titraji – LC krug",
+      "Nastanak i rasprostiranje elektromagnetskih valova",
+      "Energijski spektar elektromagnetskog zračenja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati elektromagnetsko titranje",
+       "dobar": "Objasniti nastanak elektromagnetskih titraja"
+      },
+      {
+       "ishod": "Iskazati vlastitu frekvenciju LC kruga",
+       "dobar": "Primijeniti vlastitu frekvenciju LC kruga"
+      },
+      {
+       "ishod": "Navesti razlike između elektromagnetskog i mehaničkog",
+       "dobar": "Objasniti razlike između elektromagnetskog i mehaničkog vala"
+      },
+      {
+       "ishod": "Opisati izvore različitog elektromagnetskog zračenja",
+       "dobar": "Analizirati izvore različitog elektromagnetskog zračenja"
+      },
+      {
+       "ishod": "Opisati energijski spektar elektromagnetskog zračenja",
+       "dobar": "Analizirati energijski spektar elektromagnetskog zračenja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "napredno-programiranje",
+   "naziv": "Napredno programiranje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "napredno-programiranje-siu1",
+     "naziv": "Strategije rješavanja problema u programiranju",
+     "csvet": 2,
+     "teme": [
+      "Podatkovne strukture",
+      "Algoritmi za obavljanje osnovnih operacija nad strukturama",
+      "Strategije za konstrukciju algoritama",
+      "Dinamičko programiranje",
+      "Složenost algoritma"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti odgovarajuću strukturu i algoritam pri rješavanju problema",
+       "dobar": "Zapisati sortiranje podatkovne strukture u programskom jeziku"
+      },
+      {
+       "ishod": "Opisati uporabu različitih podatkovnih struktura",
+       "dobar": "Objasniti uporabu različitih podatkovnih struktura ovisno o namjeni"
+      },
+      {
+       "ishod": "Izraditi program koji koristi silu kao strategiju rješavanja problema",
+       "dobar": "Primijeniti strategiju grube sile za rješavanje problema sortiranja podataka u programskom jeziku"
+      },
+      {
+       "ishod": "Procijeniti složenost algoritma na zadanom primjeru",
+       "dobar": "Usporediti složenost algoritma na ponuđenim primjerima"
+      },
+      {
+       "ishod": "Izraditi program koji koristi pohlepu kao strategiju rješavanja problema",
+       "dobar": "Izračunati vrijeme izvršavanja pojedinih dijelova koda strategije pohlepe u programskom jeziku"
+      },
+      {
+       "ishod": "Izraditi program koji koristi dinamičko programiranje kao strategiju rješavanja problema",
+       "dobar": "Primijeniti memoizaciju za rješavanje problema u programskom jeziku"
+      }
+     ]
+    },
+    {
+     "id": "napredno-programiranje-siu2",
+     "naziv": "Geometrija i manipulacija geometrijskim objektima u aplikacijama",
+     "csvet": 2,
+     "teme": [
+      "Implementacija osnovnih geometrijskih objekata",
+      "Implementacija dužine, udaljenosti, površine, opsega, presjeka i unije geometrijskih objekata",
+      "Animacija objekata"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi jednostavni program koji će sadržavati osnovne geometrijske objekte (dužinu, kružnicu, trokut, pravokutnik, poligon) te grafikon",
+       "dobar": "Izraditi program manje složenosti koji će sadržavati osnovne geometrijske objekte (dužinu, kružnicu, trokut, pravokutnik, poligon) te grafikon"
+      },
+      {
+       "ishod": "Izraditi jednostavni program koji određuje svojstva geometrijskih objekata kao što su dužina, udaljenost, površina, opseg, presjek i unija",
+       "dobar": "Izraditi program manje složenosti koji određuje svojstva geometrijskih objekata kao što su dužina, udaljenost, površina, opseg, presjek i unija"
+      },
+      {
+       "ishod": "Izraditi jednostavnu animaciju zadanog objekta koristeći standardne alate i funkcije",
+       "dobar": "Izraditi manje složenu animaciju zadanog objekta koristeći standardne alate i funkcije"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "upravljanje-bazom-podataka",
+   "naziv": "Upravljanje bazom podataka",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "upravljanje-bazom-podataka-siu1",
+     "naziv": "Osnove upravljanja bazom podataka i postavljanje upita",
+     "csvet": 2,
+     "teme": [
+      "Ograničenja i referencijalni integritet podataka",
+      "SQL naredbe za unos, promjenu brisanje podataka",
+      "Dohvaćanje podataka naredbom SELECT"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primijeniti pravila ograničenja primarnogi stranog ključa te obveznog unosa",
+       "dobar": "Koristiti ograničenja primarnog i stranog ključa u dizajnu baze podataka za osiguranje integriteta podataka"
+      },
+      {
+       "ishod": "Koristiti naredbe za umetanje, ažuriranje i brisanje podataka iz baze podataka",
+       "dobar": "Koristiti naredbe za umetanje, ažuriranje i brisanje podataka iz baze podataka uz primjenu najboljih praksi i sigurnosnih mjera"
+      },
+      {
+       "ishod": "Dohvatiti i oblikovati prikaz podataka prema zadanom kriteriju i redoslijedu iz baze podataka",
+       "dobar": "Dohvatiti i oblikovati prikaz podataka prema zadanom kriteriju i redoslijedu iz baze podataka za složenije upite"
+      },
+      {
+       "ishod": "Objasniti svojstva i mehanizme transakcija u upravljanju bazama podataka",
+       "dobar": "Primijeniti osnovna svojstva transakcija u upravljanju bazama podataka i različitim scenarijima"
+      }
+     ]
+    },
+    {
+     "id": "upravljanje-bazom-podataka-siu2",
+     "naziv": "Napredno upravljanje bazom podataka i složeni upiti",
+     "csvet": 2,
+     "teme": [
+      "Složeniji upiti",
+      "Funkcije u SQL-u",
+      "Grupiranje podataka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Primi eniti unutarnje ili lijevo vanjsko spajanje pri dohvaćanju podataka iz baze podataka na zadanom primjeru O tablica i",
+       "dobar": "Primijeniti unutarnje ili lijevo vanjsko spajanje pri dohvaćanju podataka iz: baze podataka"
+      },
+      {
+       "ishod": "Razlikovati učinke unutarnjegii lijevog vanjskog spajanja tablica u bazi podataka",
+       "dobar": "Razlikovati učinke unutarnjegi lijevog vanjskog spajanja tablica u bazi podataka na primjeru dviju tablica"
+      },
+      {
+       "ishod": "Primijeniti agregatne funkcije za analizu podataka u bazama podataka",
+       "dobar": "Primijeniti agregatne funkcije za analizu podataka u bazama podataka i opisati njihovo djelovanje na rezultat upita"
+      },
+      {
+       "ishod": "Koristiti ugrađene skalarne funkcije pri dohvaćanju podataka",
+       "dobar": "Koristiti skalarne funkcije i opisati njihovo djelovanje na rezultat upita"
+      },
+      {
+       "ishod": "Koristiti klauzule kao što su WHERE“,,HAVING“ i ORDER BY“ za filtriranje, grupiranje i sortiranje podataka u upitima",
+       "dobar": "Koristiti klauzule kao što su,WHERE“,,HAVING“ i,ORDER BY“ za filtriranje, grupiranje i sortiranje podataka u upitima i opisati njihovo djelovanje na rezultat upita"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "primijenjena-matematika-i-racunalni-alati",
+   "naziv": "Primijenjena matematika i računalni alati",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "primijenjena-matematika-i-racunalni-alati-siu1",
+     "naziv": "Primijenjena matematika i računalni alati",
+     "csvet": 3,
+     "teme": [
+      "Matrice i determinante",
+      "Linearno programiranje",
+      "Polarni koordinatni sustav",
+      "Kombinatorika i vjerojatnost",
+      "Newtonova metoda tangente za rješavanje nelinearnih jednadžbi"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Koristiti računalne alate u matematičkim procesima i za stvaranje novih informacija",
+       "dobar": "Koristiti računalne alate za grafički prikaz rješenja problema"
+      },
+      {
+       "ishod": "Koristiti osnovna načela prebrojavanja i vjerojatnosti",
+       "dobar": "Koristiti osnovna načela prebrojavanja i vjerojatnosti te ih primijeniti u algoritmima"
+      },
+      {
+       "ishod": "Koristiti matrice za rješavanje problema temeljenih na sustavima linearnih jednadžbi",
+       "dobar": "Koristiti matrice za rješavanje problema povezanih s transformacijama 3 u koordinatnom: sustavu i NN rješavanju: problema temeljenih Ii na sustavima i linearnih: mi jednadžbi ki"
+      },
+      {
+       "ishod": "Riješiti metodom linearnog programiranja zadanu linearnu nejednadžbu",
+       "dobar": "Primijeniti metode linearnog programiranja za rješavanje problema"
+      },
+      {
+       "ishod": "Odrediti jednadžbu krivulje drugoga reda u polarnim koordinatama iz pravokutnih i obratno",
+       "dobar": "Koristiti polarni koordinatni sustav za rješavanje krivulja drugog reda"
+      },
+      {
+       "ishod": "Riješiti nelinearnu jednadžbu koristeći Newtonovu metodu tangenti",
+       "dobar": "Koristiti metode uzastopnog približavanja u matematici i programiranju"
+      },
+      {
+       "ishod": "Koristiti algebru sudova za pojednostavljivanje jednostavnih logičkih izraza",
+       "dobar": "Koristiti algebru sudova za pojednostavljivanje srednje složenih logičkih izraza"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mini-projekt-iz-racunarstva",
+   "naziv": "Mini projekt iz računarstva",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "mini-projekt-iz-racunarstva-siu1",
+     "naziv": "Mini projekt iz računarstva",
+     "csvet": 4,
+     "teme": [
+      "Organizacija tima i podjela uloga",
+      "Uspostavljanje sustava za verzioniranje koda",
+      "Uspostavljanje sustava komunikacije i praćenja napretka projekta",
+      "Metode vođenja projekta",
+      "Dokumentiranje i strukturiranje korisničkih zahtjeva",
+      "Organizacija i izrada projektnih zadataka",
+      "Izrada mini projekta",
+      "Izrada tehničke i korisničke dokumentacije",
+      "Prezentiranje projektnih rješenja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati korisničke zahtjeve i zapisati ih u strukturiranom obliku",
+       "dobar": "Sastaviti prijedlog projektnih zadataka na temelju korisničkih zahtjeva"
+      },
+      {
+       "ishod": "Razložiti mini projekt na manje sastavnice i odrediti ključne korake za njihovu realizaciju",
+       "dobar": "Grupirati projektne zadatke u manje logične cjeline i odrediti ključne korake za njihovu realizaciju"
+      },
+      {
+       "ishod": "Izraditi korisničku dokumentaciju mini projekta koja sadrži potrebne elemente i upute za korištenje",
+       "dobar": "Izraditi korisničku dokumentaciju projektnog rješenja sa svim elementima i upute za korištenje"
+      },
+      {
+       "ishod": "Primijeniti sustav za verzioniranje koda kako bi se osiguralo praćenje i čuvanje svih rezultata rada na središnjem mjestu",
+       "dobar": "Primijeniti sustave za verzioniranje koda za razvijanje mini projekta, komunikaciju za osiguravanje svih rezultata i dokumentaciju rada na jednom mjestu dostupno svim članovima tima"
+      },
+      {
+       "ishod": "Prezentirati programsko rješenje mini projekta korisniku primjenom odgovarajućeg digitalnog alata",
+       "dobar": "Prezentirati programsko rješenje i projektnu dokumentaciju primjenom odgovarajućeg digitalnog alata"
+      },
+      {
+       "ishod": "Vrednovati svaku fazu projekta bodovima, uz mogućnost vrednovanja i dijela koji može biti izrađen u simulatoru",
+       "dobar": "Odrediti i vrednovati svaku fazu projekta bodovima, uz mogućnost vrednovanja i dijela koji može biti izrađen u simulatoru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-mikroupravljace-i-razvojno-okruzenje",
+   "naziv": "Uvod u mikroupravljače i razvojno okruženje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "uvod-u-mikroupravljace-i-razvojno-okruzenje-siu1",
+     "naziv": "Uvod u mikroupravljače",
+     "csvet": 1,
+     "teme": [
+      "Konfiguriranje mikroupravljača",
+      "Programiranje IRANA mikroupravljača mi lx"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti građu i konfiguraciju mikroupravljača",
+       "dobar": "Razlikovati građu i konfiguraciju triju različitih mikroupravljača"
+      },
+      {
+       "ishod": "Koristiti osnovnu programsku opremu mikroupravljača",
+       "dobar": "Koristiti napredniju programsku opremu mikroupravljača"
+      },
+      {
+       "ishod": "Programirati mikroupravljač za rješavanje osnovnih aritmetičkih i logičkih operacija u odabranome programskom jeziku",
+       "dobar": "Programirati mikroupravljač za rješavanje aritmetičkih i logičkih operacija u odabranome programskom jeziku"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-mikroupravljace-i-razvojno-okruzenje-siu2",
+     "naziv": "Razvojno okruženje za mikroupravljače",
+     "csvet": 2,
+     "teme": [
+      "Razvojno okruženje mikroupravljača",
+      "Kombinacijske i sekvencijske funkcije",
+      "Prekidni načina rada"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati razvojno okruženje mikroupravljača",
+       "dobar": "Analizirati razvojna okruženja dvaju mikroupravljača"
+      },
+      {
+       "ishod": "Programirati mikroupravljač za rješavanje kombinacijskih i sekvencijskih funkcija u odabranom programskom jeziku",
+       "dobar": "Programirati mikroupravljač za rješavanje kombinacijskih, sekvencijskih i vremensko-brojačkih funkcija u odabranom programskom jeziku"
+      },
+      {
+       "ishod": "Interpretirati funkcije prekidnog načina rada",
+       "dobar": "Analizirati funkcije prekidnog načina rada"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-umjetnu-inteligenciju-i-strojno-ucenje",
+   "naziv": "Uvod u umjetnu inteligenciju i strojno učenje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "uvod-u-umjetnu-inteligenciju-i-strojno-ucenje-siu1",
+     "naziv": "Uvodni pojmovi umjetne inteligencije (UI)",
+     "csvet": 1,
+     "teme": [
+      "Uvod u umjetnu inteligenciju",
+      "Turingov test",
+      "Neuronsko strojno prevođenje",
+      "Inteligencija i umjetna inteligencija",
+      "Umjetna inteligencija i druge znanosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti primjere uspješnih i poznatih Ul sustava",
+       "dobar": "Navesti i objasniti primjere uspješnih i poznatih Ul sustava"
+      },
+      {
+       "ishod": "Objasniti i ilustrirati koncept UI-potpunog problema",
+       "dobar": "Analizirati koncept UI-potpunog problema"
+      },
+      {
+       "ishod": "Kritički procijeniti različite pristupe definiciji Ul-a",
+       "dobar": "Kritički procijeniti različite pristupe definiciji Ul-a te identificirati prednosti i nedostatke jednog pristupa u kontekstu specifičnih aplikacija i korisničkih potreba"
+      },
+      {
+       "ishod": "Opisati povijesne i fikcijske pokušaje razvoja Ul-a",
+       "dobar": "Opisati povijesne i fikcijske pokušaje razvoja Ul-a i dati primjere"
+      },
+      {
+       "ishod": "Razlikovati osnovna područja Ul-a",
+       "dobar": "Razlikovati područja Ul-a"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-umjetnu-inteligenciju-i-strojno-ucenje-siu2",
+     "naziv": "Pretraživanje prostora stanja",
+     "csvet": 1,
+     "teme": [
+      "Uvod u prostorno pretraživanje stanja",
+      "Algoritmi pretraživanja i njihova svojstva",
+      "Heurističko pretraživanje",
+      "Igranje igara",
+      "Slijepo pretraživanje",
+      "Informirano pretraživanje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prepoznati razliku između prostora stanja i stabla pretraživanja u kontekstu problema pretraživanja i optimizacije",
+       "dobar": "Opisati razliku između prostora stanja i stabla pretraživanja u kontekstu problema pretraživanja i optimizacije"
+      },
+      {
+       "ishod": "Opisati formalnu definiciju problema pretraživanja prostora stanja",
+       "dobar": "Odrediti probleme pretraživanja prostora stanja i opisati formalnu definiciju"
+      },
+      {
+       "ishod": "Objasniti heurističko pretraživanje",
+       "dobar": "Objasniti heurističko pretraživanje i načine korištenja"
+      },
+      {
+       "ishod": "Analizirati igranje igara kao problem pretraživanja prostora stanja",
+       "dobar": "Analizirati igranje igara kao problem pretraživanja prostora stanja i dati primjer"
+      },
+      {
+       "ishod": "Analizirati dani problem pretraživanja prema njegovim svojstvima",
+       "dobar": "Analizirati probleme pretraživanja prema njegovim svojstvima"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-umjetnu-inteligenciju-i-strojno-ucenje-siu3",
+     "naziv": "Uvod u strojno učenje",
+     "csvet": 1,
+     "teme": [
+      "Modeli strojnog učenja",
+      "Algoritmi strojnog učenja",
+      "Rješenje problema uz pomoć strojnog učenja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti najčešće modele strojnog učenja u analizi = podataka",
+       "dobar": "Razlikovati modele strojnog učenja u analizi podataka (nadzirano, nenadzirano, djelomično nadzirano i potpomognuto)"
+      },
+      {
+       "ishod": "Odabrati jedan algoritam za rješavanje zadanog problema te obrazložiti odabir",
+       "dobar": "Primijeniti odgovarajući algoritam strojnog učenja za rješavanje zadanog problema"
+      },
+      {
+       "ishod": "Primijeniti korake u rješavanju zadanog problema pomoću 4 strojnog: učenja ani",
+       "dobar": "Riješiti zadani problem pomoću strojnog učenja"
+      }
+     ]
+    },
+    {
+     "id": "uvod-u-umjetnu-inteligenciju-i-strojno-ucenje-siu4",
+     "naziv": "Osnove statistike",
+     "csvet": 1,
+     "teme": [
+      "Populacija, uzorak i metode uzorkovanja",
+      "Aberacije i postupci usklađivanja",
+      "Korelacije i testiranje hipoteza",
+      "Grafičko prikazivanje podataka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati populacije i uzorke, metode uzorkovanja i vrste uzoraka te numerički i grafički prikazati univarijantne i bivarijantne podatke",
+       "dobar": "Povezati pojmove populacija i uzorak s metodama uzorkovanja i vrstama uzoraka te grafički prikazati primjere univarijantnih i bivarijantnih podataka"
+      },
+      {
+       "ishod": "Prepoznati aberantne podatke, njihov utjecaj na statističko zaključivanje te opisati način postupanja s njima za zadani scenarij",
+       "dobar": "Povezati aberantne podatke s njihovim utjecajem na statističko zaključivanje te opisati način postupanja s njima za zadani scenarij"
+      },
+      {
+       "ishod": "Provesti normalizaciju i standardizaciju podataka te interpretirati postupke za usklađivanje uzorka s populacijskim obilježjima",
+       "dobar": "Provesti normalizaciju i standardizaciju podataka te primijeniti postupke za usklađivanje uzorka s populacijskim obilježjima"
+      },
+      {
+       "ishod": "Objasniti različite korelacijske pokazatelje s obzirom na podatke te opisati odnose analize i testiranja hipoteze za zadani problem",
+       "dobar": "Povezati pojmove korelacije i korelacijski pokazatelj s analizom i testiranjem hipoteze na zadanom problemu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-objektno-orijentiranog-programiranja",
+   "naziv": "Osnove objektno orijentiranog programiranja",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "osnove-objektno-orijentiranog-programiranja-siu1",
+     "naziv": "Osnove objektno orijentiranog programiranja",
+     "csvet": 3,
+     "teme": [
+      "Klase, konstruktori, metode",
+      "Enkapsulacija",
+      "Nasljeđivanje",
+      "Obrada iznimki",
+      "Agregiranje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Definirati privatne i javne članove klase uz ispravnu primjenu enkapsulacije",
+       "dobar": "Zapisati privatne i javne članove klase uz ispravnu primjenu enkapsulacije u programskom jeziku"
+      },
+      {
+       "ishod": "Implementirati konstruktor i ostale metode klase",
+       "dobar": "Implementirati preopterećeni konstruktor i ostale metode klase"
+      },
+      {
+       "ishod": "Izraditi baznu i naslijeđenu klasu",
+       "dobar": "Zapisati pozivanje baznog konstruktora iz naslijeđene klase u programskom jeziku e"
+      },
+      {
+       "ishod": "Koristiti instance klase za rješavanje problema",
+       "dobar": "Koristiti instance klase za rješavanje složenijeg problema"
+      },
+      {
+       "ishod": "Izraditi klasu koja agregira drugu klasu",
+       "dobar": "Zapisati poziv na metodu agregirane klase u programskom jeziku"
+      },
+      {
+       "ishod": "Koristiti bacanje i obradu iznimke za rješavanje problema",
+       "dobar": "Opisati složenije scenarije obrade iznimaka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "covjek-i-zdravlje",
+   "naziv": "Čovjek i zdravlje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "covjek-i-zdravlje-siu1",
+     "naziv": "Održavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Stanica",
+      "Organizam",
+      "Homeostaza",
+      "Energetske potrebe organizma u održavanju homeostaze"
+     ],
+     "ishodi": [
+      {
+       "ishod": "navesti uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu",
+       "dobar": "opisati uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu i energetskim potrebama organizma pri različitim aktivnostima"
+      },
+      {
+       "ishod": "izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu2",
+     "naziv": "Narušavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Narušavanje homeostaze",
+      "Utjecaj životnih navika na održavanje homeostaze",
+      "Prevencija bolesti i ozljeda, prva pomoć i samopomoć"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati poznate primjere utjecaja različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje te osnovne postupke pružanja prve pomoći i samopomoći",
+       "dobar": "raspraviti o utjecaju različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje i važnost poznavanja osnovnih postupaka pružanja prve pomoći i samopomoći"
+      },
+      {
+       "ishod": "izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu3",
+     "naziv": "Životni ciklus čovjeka",
+     "csvet": 1,
+     "teme": [],
+     "ishodi": [
+      {
+       "ishod": "opisati uloge spolnog sustava u životnom ciklusu čovjeka =",
+       "dobar": "objasniti uloge spolnog sustava u životnom ciklusu čovjeka"
+      },
+      {
+       "ishod": "izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu4",
+     "naziv": "Spolno zdravlje",
+     "csvet": 1,
+     "teme": [
+      "Planiranje obitelji",
+      "Spolno prenosive bolesti i bolesti spolnog sustava",
+      "Očuvanje spolnog zdravlja i odgovorno spolno ponašanje",
+      "Suvremeni aspekti spolnosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "opisati načine očuvanja spolnog zdravlja, metode planiranja obitelji te važnost izgradnje pozitivne slike o sebi u kontekstu odgovornoga spolnog ponašanja",
+       "dobar": "povezati načine očuvanja spolnog zdravlja i metode planiranja obitelji s izgradnjom pozitivne slike o sebi u kontekstu odgovornoga spolnog ponašanja"
+      },
+      {
+       "ishod": "izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-optike",
+   "naziv": "Osnove optike",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "osnove-optike-siu1",
+     "naziv": "Geometrijska optika",
+     "csvet": 1,
+     "teme": [
+      "Zakoni geometrijske optike",
+      "Zrcala",
+      "Leće",
+      "Optički uređaji"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati refleksiju svjetlosti",
+       "dobar": "Odrediti položaj, narav i veličinu slike predmeta nastale odbijanjem svjetlosti na ravnom i sfernom zrcalu"
+      },
+      {
+       "ishod": "Opisati lom svjetlosti ravnim dioptrima",
+       "dobar": "Primijeniti zakon loma na ravne dioptre i objašnjenje disperzije svjetlosti"
+      },
+      {
+       "ishod": "Opisati lom svjetlosti pomoću leća",
+       "dobar": "Odrediti položaj, narav i veličinu slike predmeta nastale lomom svjetlosti kroz divergentnu i konvergentnu leću"
+      },
+      {
+       "ishod": "Opisati optičke instrumente",
+       "dobar": "Objasniti nastanak slike kod ljudskog oka, mikroskopa i teleskopa"
+      }
+     ]
+    },
+    {
+     "id": "osnove-optike-siu2",
+     "naziv": "Valna optika",
+     "csvet": 1,
+     "teme": [
+      "Interferencija svjetlosti",
+      "Ogib svjetlosti",
+      "Polarizacija svjetlosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati interferenciju svjetlosti",
+       "dobar": "Analizirati interferenciju na dvjema pukotinama"
+      },
+      {
+       "ishod": "Opisati ogib svjetlosti",
+       "dobar": "Istražiti ogib svjetlosti na pukotinama različitih širina i na optičkoj rešetci"
+      },
+      {
+       "ishod": "Opisati polarizaciju svjetlosti",
+       "dobar": "Primijeniti polarizaciju svjetlosti te Brewsterov zakon"
+      },
+      {
+       "ishod": "Opisati valnu prirodu svjetlosti",
+       "dobar": "Analizirati valna svojstva svjetlosti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mjerljiva-svojstva-zvuka-i-svjetlosti",
+   "naziv": "Mjerljiva svojstva zvuka i svjetlosti",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "mjerljiva-svojstva-zvuka-i-svjetlosti-siu1",
+     "naziv": "Mjerljiva svojstva zvuka i svjetlosti",
+     "csvet": 1,
+     "teme": [
+      "Odabrana svojstva zvuka",
+      "Odabrana svojstva svjetlosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izmjeriti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, jakost i glasnoća zvuka)",
+       "dobar": "Odrediti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, jakost i glasnoća zvuka)"
+      },
+      {
+       "ishod": "Izmjeriti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, jakost svjetlosti, svjetlosni tok)",
+       "dobar": "Odrediti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, jakost svjetlosti, svjetlosni tok)"
+      },
+      {
+       "ishod": "Demonstrirati razlaganje i sastavljanje svjetlosti u boje kroz pokuse",
+       "dobar": "Objasniti razlaganje i sastavljanje svjetlosti u boje kroz pokuse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uvod-u-modernu-fiziku",
+   "naziv": "Uvod u modernu fiziku",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "uvod-u-modernu-fiziku-siu1",
+     "naziv": "Uvod u modernu fiziku",
+     "csvet": 1,
+     "teme": [
+      "Uvod u valno-čestičnu prirodu svjetlosti i tvari te kvantno-mehanički model atoma.",
+      "Uvod u atomsku jezgru, nuklearne reakcije i primjere primjene Specijalne teorije relativnosti",
+      "Uvod u ionizirajuća zračenja u okolišu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati Stephan-Boltzmannov i Wienov zakon za zračenje crnog tijela",
+       "dobar": "Primijeniti Stephan-Boltzmannov i Wienov zakon za zračenje crnog tijela"
+      },
+      {
+       "ishod": "Opisati fotoelektrični učinak",
+       "dobar": "Objasniti fotoelektrični učinak"
+      },
+      {
+       "ishod": "Opisati de Broglievu hipotezu i difrakciju elektrona, Bohrov i kvantno-mehanički model atoma te stimuliranu emisiju svjetlosti",
+       "dobar": "Objasniti de Broglievu hipotezu i difrakciju elektrona, Bohrov i kvantno-mehanički model atoma te stimuliranu emisiju svjetlosti"
+      },
+      {
+       "ishod": "Navesti temeljne karakteristike atomske jezgre i nuklearnih procesa, uključujući osnovne elemente primjene posljedica = postulata specijalne teorije relativnosti",
+       "dobar": "Opisati temeljne karakteristike atomske jezgre i nuklearnih procesa, uključujući osnovne elemente primjene posljedica postulata specijalne teorije relativnosti"
+      },
+      {
+       "ishod": "Opisati karakteristike ionizirajućeg zračenja, njegove detekcije, utjecaj na žive organizme i zaštite te primjenu radioaktivnog zračenja u medicini i industriji",
+       "dobar": "Objasniti karakteristike ionizirajućeg zračenja, njegove detekcije, utjecaj na žive organizme i zaštite te primjenu radioaktivnog zračenja u medicini i industriji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "poduzetnistvo-i-marketing",
+   "naziv": "Poduzetništvo i marketing",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "poduzetnistvo-i-marketing-siu1",
+     "naziv": "Poduzetništvo i financijska pismenost",
+     "csvet": 3,
+     "teme": [
+      "Poduzetništvo i poduzetnik",
+      "Poduzetništvo u praksi",
+      "Financijska pismenost",
+      "Planiranje poslovanja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti organiziranje i vođenje poduzeća",
+       "dobar": "Izabrati najvažnije organizacijske jedinice potrebne za osnivanje: I tvrtke"
+      },
+      {
+       "ishod": "Ustanoviti važnost financijske pismenosti u vlastitom i poslovnom okruženju",
+       "dobar": "Analizirati potrebe financijske pismenosti u vlastitom i poslovnom okruženju"
+      },
+      {
+       "ishod": "Koristiti programski alat za praćenje uspješnosti vlastitog poslovanja",
+       "dobar": "Koristiti programski alat za praćenje uspješnosti vlastitog poslovanja uz grafičku interpretaciju"
+      },
+      {
+       "ishod": "Razlikovati vrste poslovnih subjekata i osnovne propise za otvaranje poslovnog subjekta i poduzetničkog pothvata",
+       "dobar": "Identificirati različite vrste poslovnih subjekata i razlikovati osnovne propise za otvaranje svake vrste poslovnog subjekta poslovnog subjekta i poduzetničkog pothvata"
+      },
+      {
+       "ishod": "Razlikovati poslovnu ideju od start up inovacije",
+       "dobar": "Usporediti poslovnu ideju sa,start up“ inovacijom"
+      },
+      {
+       "ishod": "Kreirati poslovnu ideju, mogućnosti njezinog financiranja/realizacije i izraditi okvirni poslovni plan na temelju poslovne ideje",
+       "dobar": "Razviti poslovnu ideju, mogućnosti za njeno financiranje i realizaciju te izraditi poslovni plan koji uključuje ključne elemente"
+      }
+     ]
+    },
+    {
+     "id": "poduzetnistvo-i-marketing-siu2",
+     "naziv": "Primjena marketinga u malom poduzetništvu",
+     "csvet": 2,
+     "teme": [
+      "Pojam, razvoj i uloga marketinga",
+      "Marketinško istraživanje",
+      "Strategija marketinga",
+      "Marketinške funkcije promocija i oglašivački kanali"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti tržište i prema tome kreirati prikladnu marketinšku kampanju",
+       "dobar": "Učinkovito odraditi segmentaciju tržišta te prema tome kreirati prikladnu marketinšku kampanju"
+      },
+      {
+       "ishod": "Odabrati prikladnu promidžbenu poruku, odrediti misiju i viziju tvrtke te slogan kojim će se poslužiti u oglašivačkoj poruci",
+       "dobar": "Razlikovati prikladne metode promocije odabranog proizvoda/usluga poduzeća i promocijske kanale"
+      },
+      {
+       "ishod": "Primijeniti digitalne alate u provedbi digitalne marketinške kampanje malog poduzeća",
+       "dobar": "Izabrati i primijeniti odgovarajući digitalni alat za digitalnu marketinšku kampanju tvrtke"
+      },
+      {
+       "ishod": "Analizirati rezultate poslovanja nakon provedene odabrane marketinške kampanje",
+       "dobar": "Pratiti i analizirati rezultate poslovanja nakon provedene odabrane marketinške kampanje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "projektni-zadatak-iz-racunarstva",
+   "naziv": "Projektni zadatak iz računarstva",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "projektni-zadatak-iz-racunarstva-siu1",
+     "naziv": "Planiranje projektnog zadatka iz računarstva",
+     "csvet": 2,
+     "teme": [
+      "Projektni prijedlog",
+      "Značajke i uloge u timu",
+      "Projektni plan i njegove sastavnice",
+      "Vrednovanje projekta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Uspostaviti učinkovitu komunikaciju unutar tima i s relevantnim dionicima projekta",
+       "dobar": "Dogovoriti uloge i uspostaviti učinkovitu komunikaciju unutar tima i s relevantnim dionicima projekta"
+      },
+      {
+       "ishod": "Osmisliti projektni prijedlog, opseg i ciljeve projekta za rješavanje jednostavnog radnog zadatka",
+       "dobar": "Osmisliti projektni prijedlog, opseg i ciljeve projekta za rješavanje radnog zadatka srednje složenosti"
+      },
+      {
+       "ishod": "Izraditi projektni plan s definiranim opsegom, ciljevima, fazama, aktivnostima, rasporedom i proračunom projekta",
+       "dobar": "zraditi projektni plan s definiranim opsegom, ciljevima, fazama, aktivnostima, rasporedom i proračunom projekta uz opise i ključne točke"
+      },
+      {
+       "ishod": "Upotrijebiti potrebne materijalne resurse i ljudske potencijale za provedbu projekta",
+       "dobar": "Procijeniti potrebne resurse i ljudske potencijale za provedbu projekta"
+      },
+      {
+       "ishod": "Planirati ključne aktivnosti za nabavu roba i usluga",
+       "dobar": "Planirati aktivnosti nabave roba i usluga potrebnih za provedbu projekta"
+      },
+      {
+       "ishod": "Izabrati model vrednovanja projekta prema projektnim karakteristikama",
+       "dobar": "zabrati odgovarajući model vrednovanja projekta na temelju specifičnih karakteristika i zahtjeva projekta"
+      }
+     ]
+    },
+    {
+     "id": "projektni-zadatak-iz-racunarstva-siu2",
+     "naziv": "Izrada projektnog zadatka iz računarstva",
+     "csvet": 2,
+     "teme": [
+      "Implementacija projektnih aktivnosti u odnosu na planirane",
+      "Dokumentacija projektnih aktivnosti",
+      "Komunikacija unutar projektnog tima i komunikacija s dionicima",
+      "Procjena uspješnosti projekta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Upravljati timskom komunikacijom i odnosima unutar tima",
+       "dobar": "Upravljati timskom komunikacijom i odnosima unutar tima za ostvarivanje pozitivnog radnog okruženja"
+      },
+      {
+       "ishod": "Upravljati provedbom projektnih aktivnosti sukladno planu i rokovima",
+       "dobar": "Analizirati i upravljati provedbom projektnih aktivnosti sukladno planu i rokovima"
+      },
+      {
+       "ishod": "Izraditi detaljnu dokumentaciju za svaku fazu izrade računalnog projekta",
+       "dobar": "Izraditi detaljnu dokumentaciju svake faze projekta kako bi se osigurala transparentnost i olakšalo praćenje napretka projekta"
+      },
+      {
+       "ishod": "Koristiti dostupne izvore informacija i literaturu uz kritičko promišljanje",
+       "dobar": "Procijeniti i koristiti različite izvore informacija i stručnu literaturu uz kritičko promišljanje"
+      },
+      {
+       "ishod": "Analizirati i interpretirati rezultate računalnog projekta kako bi se utvrdila njihova usklađenost s postavljenim ciljevima",
+       "dobar": "Analizirati i interpretirati rezultate računalnog projekta kako bi se utvrdila njihova usklađenost s postavljenim ciljevima te identificirati područja za poboljšanje"
+      },
+      {
+       "ishod": "Pripremiti izvješća o statusu projekta koji obuhvaćaju trenutačno stanje, identificirane trendove i prognoze budućih projektnih aktivnosti",
+       "dobar": "Pripremiti izvješća o statusu projekta koji obuhvaćaju trenutačno stanje, identificirane trendove i prognoze budućih projektnih aktivnosti te ih prezentirati"
+      }
+     ]
+    },
+    {
+     "id": "projektni-zadatak-iz-racunarstva-siu3",
+     "naziv": "Osiguranje kvalitete projektnog zadatka iz računarstva",
+     "csvet": 2,
+     "teme": [
+      "Testiranje projektnog rješenja i ispravljanje grešaka",
+      "Kreiranje izvještaja",
+      "Marketing i vidljivost",
+      "Prezentacija projektnih rješenja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Samovrednovati svoju ulogu unutar tima",
+       "dobar": "Samovrednovati svoju ulogu unutar tima i analizirati rezultate"
+      },
+      {
+       "ishod": "Provesti testiranje rješenja računalnog projekta",
+       "dobar": "Provesti testiranje rješenja računalnog projekta pomoću najmanje dvaju mogućih scenarija"
+      },
+      {
+       "ishod": "Prezentirati računalni projekt i projektne rezultate",
+       "dobar": "Prezentirati računalni projekt i projektne rezultate uporabom odgovarajućih digitalnih alata"
+      },
+      {
+       "ishod": "Izraditi dokumentaciju rezultata testiranja",
+       "dobar": "Izraditi dokumentaciju rezultata testiranjem za najmanje dva moguća scenarija"
+      },
+      {
+       "ishod": "Primijeniti dokumentaciju testiranja za ispravak grešaka računalnog projekta",
+       "dobar": "Primijeniti dokumentaciju testiranja za ispravak grešaka s obzirom na najmanje dva moguća scenarija testiranja"
+      },
+      {
+       "ishod": "Izraditi financijsko izvješće, tehničku i korisničku dokumentaciju računalnog projekta",
+       "dobar": "Izraditi financijsko izvješće, tehničku i korisničku dokumentaciju računalnog projekta uporabom odgovarajućih digitalnih alata"
+      },
+      {
+       "ishod": "Sastaviti plan i budžet marketinških aktivnosti",
+       "dobar": "Razviti plan i troškovnik marketinških aktivnosti"
+      },
+      {
+       "ishod": "Koristiti dostupne marketinške alate u svrhu vidljivosti računalnog projekta",
+       "dobar": "Odabrati i upotrijebiti odgovarajuće marketinške alate za osiguravanje vidljivosti računalnog projekta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "umjetna-inteligencija-u-racunarstvu",
+   "naziv": "Umjetna inteligencija u računarstvu",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "umjetna-inteligencija-u-racunarstvu-siu1",
+     "naziv": "Obrada i vizualizacija podataka",
+     "csvet": 2,
+     "teme": [
+      "Analiza i transformacija podataka",
+      "Agregacija",
+      "Vizualizacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prikupiti podatke uz primjenu raščlanjivanja i transformacije",
+       "dobar": "Organizirati podatke primjenom analize i transformacije"
+      },
+      {
+       "ishod": "Opisati proces povezivanja podataka iz različitih izvora podataka s pomoću alata za vizualizaciju",
+       "dobar": "Opisati proces agregiranja podataka iz različitih izvora podataka uz pomoć alata za vizualizaciju"
+      },
+      {
+       "ishod": "Primijeniti jednostavnu interaktivnu upravljačku ploču",
+       "dobar": "Primijeniti i objasniti elemente jednostavne interaktivne upravljačke ploče"
+      }
+     ]
+    },
+    {
+     "id": "umjetna-inteligencija-u-racunarstvu-siu2",
+     "naziv": "Strojno učenje",
+     "csvet": 1,
+     "teme": [
+      "Nadzirano učenje",
+      "Nenadzirano učenje",
+      "Podržano učenje",
+      "Naivni Bayesov klasifikator",
+      "Stablo odluke"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati tri osnovna pristupa strojnom učenju i navesti primjere",
+       "dobar": "Razlikovati tri osnovna pristupa strojnom učenju i navesti primjere i primjenu"
+      },
+      {
+       "ishod": "Izvesti Bayesovo pravilo za jednu hipotezu i jedan dokaz",
+       "dobar": "Izvesti Bayesovo pravilo za dvije hipoteze i dva dokaza"
+      },
+      {
+       "ishod": "Objasniti i dati primjer klasifikacije pomoću stabla odluke",
+       "dobar": "Objasniti i dati dva primjera klasifikacije pomoću stabla odluke"
+      },
+      {
+       "ishod": "Opisati osnovne koncepte (model, treniranje, predvidanje, generalizacija)",
+       "dobar": "Analizirati osnovne koncepte (model, treniranje, predvidanje, generalizacija)"
+      },
+      {
+       "ishod": "Objasniti naivan Bayesov klasifikator i pretpostavke na kojem se temelji",
+       "dobar": "Objasniti naivan Bayesov klasifikator i pretpostavke na kojem se temelji te navesti primjenu"
+      }
+     ]
+    },
+    {
+     "id": "umjetna-inteligencija-u-racunarstvu-siu3",
+     "naziv": "Računalni vid",
+     "csvet": 2,
+     "teme": [
+      "Računalni vid",
+      "Softver računalnog vida",
+      "Prepoznavanje uzoraka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Spojiti mrežnu kameru za računalni vid s računalom i postaviti osnovne parametre",
+       "dobar": "Spojiti mrežnu kameru za računalni vid s računalom i postaviti parametre"
+      },
+      {
+       "ishod": "Postaviti osnovne parametre softvera za prepoznavanje objekata, teksta i kodova",
+       "dobar": "Postaviti parametre softvera za prepoznavanje objekata, teksta i kodova"
+      },
+      {
+       "ishod": "Razlikovati algoritme računalnog vida",
+       "dobar": "Navesti i razlikovati algoritme računalnog vida"
+      },
+      {
+       "ishod": "Koristiti proces prepoznavanja uzoraka",
+       "dobar": "Koristiti proces prepoznavanja na četirima različitim uzorcima"
+      }
+     ]
+    },
+    {
+     "id": "umjetna-inteligencija-u-racunarstvu-siu4",
+     "naziv": "Osnove umjetnih neuronskih mreža",
+     "csvet": 1,
+     "teme": [
+      "Primjena umjetnih neuronskih mreža",
+      "Umjetni neuron",
+      "Višeslojna neuronska mreža",
+      "Učenje umjetne neuronske mreže"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti razlike između simboličke i konekcionističke UI",
+       "dobar": "Odrediti i objasniti razlike između simboličke i konekcionističke UI"
+      },
+      {
+       "ishod": "Objasniti različite prijenosne funkcije u neuronskim mrežama",
+       "dobar": "Navesti i definirati različite prijenosne funkcije u neuronskim mrežama"
+      },
+      {
+       "ishod": "Objasniti notaciju za strukturu unaprijedne slojevite neuronske mreže",
+       "dobar": "Analizirati notaciju za strukturu unaprijedne slojevite neuronske mreže"
+      },
+      {
+       "ishod": "Razlikovati između različitih tipova neuronskih mreža i njihovih primjena",
+       "dobar": "Razlikovati između različitih tipova neuronskih mreža te analizirati i interpretirati njihove specifične primjene u različitim područjima"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-interneta-stvari",
+   "naziv": "Osnove interneta stvari",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Internet stvari (IoT)",
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "osnove-interneta-stvari-siu1",
+     "naziv": "Senzori i aktuatori",
+     "csvet": 2,
+     "teme": [
+      "Senzori",
+      "Aktuatori",
+      "Povezivanje senzora i aktuatora na procesorsku jedinicu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati senzore korištene u projektnom zadatku (mjerni raspon, radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati karakteristike senzora za projektni zadatak (mjerni raspon, radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Opisati aktuatore korištene u projektnom zadatku (radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati aktuatore za projektni zadatak (radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka",
+       "dobar": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka i analizirati dobivene rezultate"
+      },
+      {
+       "ishod": "Kalibrirati senzore i aktuatore prema projektnom zadatku",
+       "dobar": "Kalibrirati senzore i aktuatore prema projektnom zadatku i analizirati dobivene rezultate"
+      }
+     ]
+    },
+    {
+     "id": "osnove-interneta-stvari-siu2",
+     "naziv": "Osnove interneta stvari (IoT)",
+     "csvet": 3,
+     "teme": [
+      "Arhitektura Interneta stvari",
+      "Komunikacijski protokoli IoT uređaji IoT sustav alarmiranja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti arhitekturu interneta stvari i njegove značajke",
+       "dobar": "Usporediti arhitekture i značajke interneta stvari"
+      },
+      {
+       "ishod": "Opisati interakciju između sklopovske i programske potpore u IloT uređajima",
+       "dobar": "Razlikovati načine interakcije između sklopovske i programske potpore u IoT uređajima"
+      },
+      {
+       "ishod": "Razlikovati komunikacijske protokole IloT sustava",
+       "dobar": "Razlikovati komunikacijske protokole IoT sustava s obzirom na namjenu:"
+      },
+      {
+       "ishod": "Upravljati IoT uređajem na konkretnom primjeru iz projektnog zadatka",
+       "dobar": "Upravljati IoT uređajem na konkretnom primjeru iz projektnog zadatka s dodatnim funkcionalnostima"
+      },
+      {
+       "ishod": "Izraditi sustav alarmiranja IoT uređaja",
+       "dobar": "Povezati sustave alarmiranja IoT uređaja"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-programiranja-ugradbenih-sustava",
+   "naziv": "Osnove programiranja ugradbenih sustava",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Internet stvari (IoT)",
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "osnove-programiranja-ugradbenih-sustava-siu1",
+     "naziv": "Osnove programiranja ugradbenih sustava",
+     "csvet": 3,
+     "teme": [
+      "Osnove programiranja ugradbenih sustava",
+      "Vanjske biblioteke",
+      "Asinkrona klijent - poslužitelj komunikacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi programsko rješenje za ugradbeni sustav s integriranim odgovarajućim vanjskim bibliotekama",
+       "dobar": "Izraditi i prilagoditi programsko rješenje za ugradbeni sustav s integriranim odgovarajućim vanjskim bibliotekama"
+      },
+      {
+       "ishod": "Izraditi odgovarajuće vanjske biblioteke kojima se upravlja odabranim senzorima i aktuatorima",
+       "dobar": "Izraditi i organizirati odgovarajuće vanjske biblioteke kojima se upravlja odabranim senzorima i aktuatorima"
+      },
+      {
+       "ishod": "Integrirati asinkronu komunikaciju klijent-poslužitelj",
+       "dobar": "klijent posluži i integrirati asinkronu komunikaciju"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "web-programiranje-za-iot",
+   "naziv": "Web programiranje za IoT",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Internet stvari (IoT)",
+   "csvet": 9,
+   "siu": [
+    {
+     "id": "web-programiranje-za-iot-siu1",
+     "naziv": "Objektno relacijsko mapiranje",
+     "csvet": 3,
+     "teme": [
+      "Priprema programskog okvira za objektno relacijsko mapiranje",
+      "Izrada klasa i primjena mapiranja klasa",
+      "Dohvat objekata iz baze podataka",
+      "Dohvat lanca povezanih objekata iz baze podataka",
+      "Spremanje promjena u bazu podataka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Napisati klase i svojstva kao objektnu stranu objektno relacijskog mapiranja",
+       "dobar": "Napisati klase i navigacijska svojstva kao objektnu stranu objektno relacijskog mapiranja"
+      },
+      {
+       "ishod": "Koristiti podrazumijevana i eksplicitna pravila mapiranja klasa u relacijske elemente",
+       "dobar": "Objasniti podrazumijevana i eksplicitna pravila mapiranja klasa u relacijske elemente"
+      },
+      {
+       "ishod": "Primijeniti osnovne tehnike objektno-relacijskog mapiranja za pohranu i dohvat objekata u relacijskoj bazi podataka",
+       "dobar": "Primijeniti objektno-relacijsko mapiranje za materijalizaciju objekata u relacijskoj bazi podataka"
+      },
+      {
+       "ishod": "Primijeniti promjene u objektnoj strani na relacijsku stranu",
+       "dobar": "Primijeniti promjene u objektnoj strani na relacijsku stranu uz prepoznavanje bitnih razlika između objektno-orijentiranogi relaciiskos modela podataka"
+      },
+      {
+       "ishod": "Koristiti objektno relacijsko mapiranje za perzistiranje promjena objekata",
+       "dobar": "Identificirati i primijeniti odgovarajuće ORM alate za perzistiranje promjena objekata"
+      }
+     ]
+    },
+    {
+     "id": "web-programiranje-za-iot-siu2",
+     "naziv": "Osnove izrade web API-ja",
+     "csvet": 3,
+     "teme": [
+      "Komunikacija klijent - poslužitelj",
+      "HTTP metode (GET, POST, PUT, DELETE)",
+      "JSON format",
+      "Programski okvir za izradu web APlI-a",
+      "Testiranje aplikacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi jednostavne zahtjeve za komunikaciju klijentposlužitelj kod HTTP protokola",
+       "dobar": "Izraditi srednje složene zahtjeve za komunikaciju klijentposlužitelj kod HTTP protokola"
+      },
+      {
+       "ishod": "Pretvarati podatke iz/u JSON oblik",
+       "dobar": "Pretvarati hijerarhijske podatke iz/u JSON oblik"
+      },
+      {
+       "ishod": "Koristiti alate za provjeru funkcionalnosti web API aplikacije",
+       "dobar": "Analizirati funkcionalnosti web API aplikacije odabranim alatom za automatsko testiranje"
+      },
+      {
+       "ishod": "Izraditi jednostavno web API rješenje",
+       "dobar": "Izraditi web API rješenje srednje složenosti"
+      }
+     ]
+    },
+    {
+     "id": "web-programiranje-za-iot-siu3",
+     "naziv": "Pristup bazi podataka iz Web API-ja",
+     "csvet": 3,
+     "teme": [
+      "Razvojna okruženja za rad s bazama podataka",
+      "Prezentacijski modeli za opis podataka",
+      "Mapiranje podataka",
+      "Objektno relacijsko mapiranje (ORM)",
+      "Prihvaćanje i vraćanje podataka s klijenta",
+      "Povezivanje web-aplikacije s bazom podataka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izgraditi potrebne elemente za pristup bazi podataka koristeći objektno-relacijsko mapiranje (ORM) primjenom osnovnih ORM načela i metoda",
+       "dobar": "Izgraditi potrebne elemente za pristup bazi korištenjem objektno relacijskog mapiranja (ORM-a)"
+      },
+      {
+       "ishod": "Izraditi DTO (engl. Data Transfer Logic) klase za prijenos podataka primjenom osnovnih načela dizajna i strukturiranja podataka",
+       "dobar": "Izraditi DTO (engl. Data Transfer Logic) klase za prijenos podataka"
+      },
+      {
+       "ishod": "Dohvatiti podatke iz baze podataka, mapirati ih u DTO klase te ih poslati klijentu u JSON obliku",
+       "dobar": "Dohvatiti povezane podatke iz baze podataka, mapirati ih u DTO klase te ih poslati klijentu u JSON obliku"
+      },
+      {
+       "ishod": "Primiti podatke s klijenta kao DTO klase, mapirati ih u ORM_ klase te ih spremiti u bazu podataka",
+       "dobar": "Primiti povezane podatke s klijenta kao DTO klase, mapirati ih u ORM klase te ih spremiti u bazu podataka"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korisnicka-sucelja-i-komunikacijski-protokoli-iot-sustava",
+   "naziv": "Korisnička sučelja i komunikacijski protokoli IoT sustava",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Internet stvari (IoT)",
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "korisnicka-sucelja-i-komunikacijski-protokoli-iot-sustava-siu1",
+     "naziv": "Korisnička sučelja IoT sustava",
+     "csvet": 2,
+     "teme": [
+      "Korisnička sučelja",
+      "Analiza podataka",
+      "Izrada korisničkog sučelja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati vizualna korisnička sučelja te povezati zaslon osjetljiv na dodir s upravljačkom jedinicom",
+       "dobar": "Analizirati vizualna korisnička sučelja i povezati zaslon osjetljiv na dodir s upravljačkom jedinicom"
+      },
+      {
+       "ishod": "Primijeniti korisničko sučelje ovisno o problematici projektnog zadatka",
+       "dobar": "Primijeniti dva korisnička sučelja za definirani projektni zadatak"
+      },
+      {
+       "ishod": "Analizirati prikupljene podatke sa senzora putem zaslona osjetljivog na dodir i/ili IoT aplikacije na računalu",
+       "dobar": "Analizirati prikupljene podatke sa senzora putem zaslona osjetljivog na dodir i dvije IoT aplikacije na računalu"
+      },
+      {
+       "ishod": "Izraditi govorno sučelje za upravljanje rasvjetom prema predlošku projektnog zadatka",
+       "dobar": "Izraditi govorno sučelje za upravljanje sa više krugova rasvjete prema predlošku projektnog zadatka"
+      }
+     ]
+    },
+    {
+     "id": "korisnicka-sucelja-i-komunikacijski-protokoli-iot-sustava-siu2",
+     "naziv": "Komunikacijski protokoli IoT sustava",
+     "csvet": 2,
+     "teme": [
+      "Komunikacijski protokoli",
+      "REST API sučelje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati prikladan komunikacijski protokol za rješavanje problema",
+       "dobar": "Odabrati više komunikacijskih protokola za rješavanje problema"
+      },
+      {
+       "ishod": "Opisati karakteristike zadanog komunikacijskog protokola",
+       "dobar": "Analizirati karakteristike komunikacijskog protokola"
+      },
+      {
+       "ishod": "Primijeniti komunikacijski protokol za rješavanje problema",
+       "dobar": "Primijeniti više komunikacijskih protokola za rješavanje problema"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-izrade-i-programiranja-ugradbenih-sustava",
+   "naziv": "Osnove izrade i programiranja ugradbenih sustava",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Ugradbeni sustavi",
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "osnove-izrade-i-programiranja-ugradbenih-sustava-siu1",
+     "naziv": "Senzori i aktuatori",
+     "csvet": 2,
+     "teme": [
+      "Senzori",
+      "Aktuatori",
+      "Povezivanje senzora i aktuatora na procesorsku jedinicu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati senzore korištene u projektnom zadatku (mjerni raspon, radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati karakteristike senzora za projektni zadatak (mjerni raspon, radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Opisati aktuatore korištene u projektnom zadatku (radni napon, kalibracija, izvedba)",
+       "dobar": "Analizirati aktuatore za projektni zadatak (radni napon, kalibracija, izvedba)"
+      },
+      {
+       "ishod": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka",
+       "dobar": "Spojiti senzore i aktuatore prema predlošku projektnog zadatka i analizirati dobivene rezultate"
+      },
+      {
+       "ishod": "Kalibrirati senzore i aktuatore prema projektnom zadatku",
+       "dobar": "Kalibrirati senzore i aktuatore prema projektnom zadatku i analizirati dobivene rezultate"
+      }
+     ]
+    },
+    {
+     "id": "osnove-izrade-i-programiranja-ugradbenih-sustava-siu2",
+     "naziv": "Osnove izrade ugradbenih sustava",
+     "csvet": 3,
+     "teme": [
+      "Tehnička dokumentacija senzora i aktuatora u ugradbenom sustavu",
+      "Odabir optimalnih senzora i aktuatora u ugradbenom sustavu",
+      "Izrada prototipa manje složenog ugradbenog sustava",
+      "Analiza podataka ugradbenog sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Koristiti tehničku dokumentaciju odabranih senzora i aktuatora u ugradbenom sustavu",
+       "dobar": "Provjeriti tehničku dokumentaciju i odrediti optimalne senzore i aktuatora u ugradbenom sustavu"
+      },
+      {
+       "ishod": "Izraditi prototip manje složenog ugradbenog sustava sukladno zadanoj specifikaciji",
+       "dobar": "Izraditi prototip manje složenog ugradbenog sustava sukladno zadanoj specifikaciji i analizirati podatke ugradbenog sustava"
+      }
+     ]
+    },
+    {
+     "id": "osnove-izrade-i-programiranja-ugradbenih-sustava-siu3",
+     "naziv": "Osnove programiranja ugradbenih sustava",
+     "csvet": 3,
+     "teme": [
+      "Osnove programiranja ugradbenih sustava",
+      "Vanjske biblioteke",
+      "Asinkrona klijent – poslužitelj komunikacija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi programsko rješenje za ugradbeni sustav s integriranim odgovarajućim vanjskim bibliotekama",
+       "dobar": "Izraditi i prilagoditi programsko rješenje za ugradbeni sustav s integriranim odgovarajućim vanjskim bibliotekama"
+      },
+      {
+       "ishod": "Izraditi odgovarajuće vanjske biblioteke kojima se upravlja odabranim senzorima i aktuatorima",
+       "dobar": "Izraditi i organizirati odgovarajuće vanjske biblioteke kojima se upravlja odabranim senzorima i aktuatorima"
+      },
+      {
+       "ishod": "Integrirati asinkronu komunikaciju klijent-poslužitelj",
+       "dobar": "Analizirati, urediti i integrirati asinkronu komunikaciju klijent-poslužitelj"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mikroupravljaci-i-programabilni-logicki-upravljaci",
+   "naziv": "Mikroupravljači i programabilni logički upravljači",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Ugradbeni sustavi",
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "mikroupravljaci-i-programabilni-logicki-upravljaci-siu1",
+     "naziv": "Mikroupravljači",
+     "csvet": 2,
+     "teme": [
+      "Programiranje mikroupravljača",
+      "Brojači",
+      "Povezivanje mikroupravljača"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Programirati mikroupravljač za rješavanje srednje složenih aritmetičkih i logičkih operacija u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Programirati mikroupravljač za rješavanje složenih aritmetičkih i logičkih operacija, naredbi za rad s bitovima u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Programirati jednostavne kombinacijske i sekvencijske funkcije pomoću mikroupravljača u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Programirati srednje složene kombinacijske i sekvencijske funkcije pomoću mikroupravljača u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Konfigurirati brojače za mjerenje vremenskih intervala u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Konfigurirati brojače za mjerenje vremenskih intervala u simulacijskom programu i/ili u stvarnim uvjetima te analizirati dobivene vrijednosti"
+      },
+      {
+       "ishod": "Povezati mikroupravljače s elektroničkim komponentama i/ili sklopovima u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Povezati mikroupravljače s elektroničkim komponentama i/ili sklopovima u simulacijskom programu i/ili u stvarnim uvjetima te interpretirati dobivene rezultate"
+      }
+     ]
+    },
+    {
+     "id": "mikroupravljaci-i-programabilni-logicki-upravljaci-siu2",
+     "naziv": "Programirljivi logički upravljači",
+     "csvet": 2,
+     "teme": [
+      "Osnovni dijelovi i načelo rada PLC-a",
+      "Programiranje PLC-ova",
+      "Automatizirani sustav s PLC-om",
+      "Načini upravljanja automatiziranim sustavima pomoću PLC-ova"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti osnovne dijelove i načelo rada programirljivih logičkih upravljača",
+       "dobar": "Odrediti dijelove i načelo rada programirljivih logičkih upravljača"
+      },
+      {
+       "ishod": "Razlikovati načine upravljanja automatiziranih sustava pomoću programirljivog logičkog upravljača",
+       "dobar": "Analizirati načine upravljanja automatiziranih sustava pomoću programirljivog logičkog upravljača"
+      },
+      {
+       "ishod": "Programirati programirljivi logički upravljač za zadanu namjenu u simulacijskom programu i/ili u stvarnim uvjetima",
+       "dobar": "Osmisliti rješenje i programirati programirljivi logički upravljač za zadanu namjenu u simulacijskom programu i/ili u stvarnim uvjetima"
+      },
+      {
+       "ishod": "Spojiti opremu i pokrenuti automatizirani sustav s programirljivim logičkim upravljačem prema zadanom projektnom zadatku",
+       "dobar": "Spojiti opremu, pokrenuti i postaviti automatizirani sustav s programirljivim logičkim upravljačem prema zadanom projektnom zadatku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sigurnost-i-primjena-ugradbenih-sustava",
+   "naziv": "Sigurnost i primjena ugradbenih sustava",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Ugradbeni sustavi",
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "sigurnost-i-primjena-ugradbenih-sustava-siu1",
+     "naziv": "Sigurnost ugradbenih sustava",
+     "csvet": 2,
+     "teme": [
+      "Osnove sigurnosnih izazova u ugradbenim sustavima",
+      "Sigurnost u IloT uređajima",
+      "Primjena sigurnosnih protokola",
+      "Sigurnosna rješenja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati sigurnosne izazove u jednostavnim ugradbenim sustavima",
+       "dobar": "Analizirati sigurnosne izazove u srednje složenim ugradbenim sustavima"
+      },
+      {
+       "ishod": "Primijeniti sigurnosne protokole za zaštitu ugradbenih sustava od vanjskih prijetnji",
+       "dobar": "Primijeniti sigurnosne protokole i postupke za zaštitu ugradbenih sustava od vanjskih prijetnji"
+      },
+      {
+       "ishod": "Izraditi sigurnosne planove za jednostavne scenarije ugradbenih sustava",
+       "dobar": "Izraditi sigurnosne planove i strategije za srednje složene scenarije ugradbenih sustava"
+      },
+      {
+       "ishod": "Implementirati sigurnosna rješenja u jednostavnim ugradbenim: sustavima,: koristeći iskazi simulacije ci ali ili stvarne uređaje",
+       "dobar": "Implementirati sigurnosna rješenja u srednje složenim ugradbenim sustavima, koristeći simulacije ili stvarne uređaje"
+      },
+      {
+       "ishod": "Procijeniti učinkovitost implementiranih sigurnosnih mjera u jednostavnim ugradbenim sustavima",
+       "dobar": "Procijeniti učinkovitost implementiranih sigurnosnih mjera u srednje složenim ugradbenim sustavima"
+      }
+     ]
+    },
+    {
+     "id": "sigurnost-i-primjena-ugradbenih-sustava-siu2",
+     "naziv": "Primjena ugradbenih sustava",
+     "csvet": 3,
+     "teme": [
+      "Osnovni koncepti i alati za dizajn ugradbenih sustava",
+      "Alati i tehnike za izradu prototipa",
+      "Metode za testiranje i analizu sustava",
+      "Optimizacija ugradbenih sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Projektirati jednostavni ugradbeni sustav za specifičnu primjenu",
+       "dobar": "Projektirati srednje složeni ugradbeni sustav za specifičnu primjenu"
+      },
+      {
+       "ishod": "Implementirati prototipe jednostavnih ugradbenih sustava =",
+       "dobar": "Implementirati prototipe srednje složenih ugradbenih sustava"
+      },
+      {
+       "ishod": "Analizirati svojstva jednostavnih razvijenih ugradbenih sustava uz provođenje optimizacije za poboljšanje učinkovitosti i pouzdanosti",
+       "dobar": "Analizirati svojstva srednje složenih razvijenih ugradbenih sustava uz provođenje optimizacije za poboljšanje učinkovitosti i pouzdanosti"
+      },
+      {
+       "ishod": "Istraživati kako se ugradbeni sustavi mogu primijeniti u različitim industrijskim i komercijalnim kontekstima",
+       "dobar": "Istražiti i evaluirati kako se ugradbeni sustavi mogu primijeniti u različitim industrijskim i komercijalnim kontekstima"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "korisnicka-sucelja-i-komunikacijski-protokoli-iot-sustava-2",
+   "naziv": "Korisnička sučelja i komunikacijski protokoli IoT sustava",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Ugradbeni sustavi",
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "korisnicka-sucelja-i-komunikacijski-protokoli-iot-sustava-2-siu1",
+     "naziv": "Korisnička sučelja IoT sustava",
+     "csvet": 2,
+     "teme": [
+      "Korisnička sučelja",
+      "Analiza podataka",
+      "Izrada korisničkog sučelja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati vizualna korisnička sučelja te povezati zaslon osjetljiv na dodir s upravljačkom jedinicom",
+       "dobar": "Analizirati vizualna korisnička sučelja i povezati zaslon osjetljiv na dodir s upravljačkom jedinicom"
+      },
+      {
+       "ishod": "Primijeniti korisničko sučelje ovisno o problematici projektnog zadatka",
+       "dobar": "Primijeniti dva korisnička sučelja za definirani projektni zadatak"
+      },
+      {
+       "ishod": "Analizirati prikupljene podatke sa senzora putem zaslona osjetljivog na dodir i/ili IoT aplikacije na računalu",
+       "dobar": "Analizirati prikupljene podatke sa senzora putem zaslona osjetljivog na dodir i dvije IoT aplikacije na računalu"
+      },
+      {
+       "ishod": "Izraditi govorno sučelje za upravljanje rasvjetom prema predlošku projektnog zadatka",
+       "dobar": "Izraditi govorno sučelje za upravljanje s više krugova rasvjete prema predlošku projektnog zadatka"
+      }
+     ]
+    },
+    {
+     "id": "korisnicka-sucelja-i-komunikacijski-protokoli-iot-sustava-2-siu2",
+     "naziv": "Komunikacijski protokoli IoT sustava",
+     "csvet": 2,
+     "teme": [
+      "Komunikacijski protokoli",
+      "REST API sučelje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati prikladan komunikacijski protokol za rješavanje problema",
+       "dobar": "Odabrati više komunikacijskih protokola za rješavanje problema"
+      },
+      {
+       "ishod": "Opisati karakteristike zadanog komunikacijskog protokola",
+       "dobar": "Analizirati karakteristike komunikacijskog protokola"
+      },
+      {
+       "ishod": "Primijeniti komunikacijski protokol za rješavanje problema",
+       "dobar": "problema. više komunikacijskih protokola za rješavanje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "struktura-racunarstva-u-oblaku",
+   "naziv": "Struktura računarstva u oblaku",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Računarstvo u oblaku",
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "struktura-racunarstva-u-oblaku-siu1",
+     "naziv": "Osnove računarstva u oblaku",
+     "csvet": 3,
+     "teme": [
+      "Evolucija i karakteristike računarstva u oblaku",
+      "Arhitektura računarstva u oblaku",
+      "Infrastruktura računarstva u oblaku",
+      "Mehanizmi upravljanja oblakom",
+      "Sustavi za pohranu u oblaku",
+      "Modeli implementacije računarstva u oblaku (javni, privatni, hibridni, zajednički)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti ključne karakteristike računarstva u oblaku",
+       "dobar": "Analizirati ključne karakteristike računarstva u oblaku"
+      },
+      {
+       "ishod": "Analizirati osnovne arhitekturne komponente i infrastrukturne modele računarstva u oblaku",
+       "dobar": "Analizirati arhitekturne komponente i infrastrukturne modele računarstva u oblaku"
+      },
+      {
+       "ishod": "Izraditi pregled za različite mehanizme upravljanja u računarstvu u oblaku",
+       "dobar": "Izraditi pregled i evaluirati različite mehanizme upravljanja u računarstvu u oblaku"
+      },
+      {
+       "ishod": "Koristiti različite sustave pohrane u oblaku (relacijske, objektne, blok, datotečne)",
+       "dobar": "Razlikovati različite sustave pohrane u oblaku (relacijske, objektne, blok, datotečne) i demonstrirati njihovu primjenu u stvarnim scenarijima"
+      },
+      {
+       "ishod": "Klasificirati modele implementacije računarstva u oblaku, javni, privatni, hibridni i zajednički oblak",
+       "dobar": "Klasificirati i usporediti modele implementacije računarstva u oblaku, javni, privatni, hibridni i zajednički oblak"
+      },
+      {
+       "ishod": "Planirati proširenje lokalne IT infrastrukture uporabom javnih usluga u oblaku",
+       "dobar": "Planirati i demonstrirati proširenje lokalne IT infrastrukture uporabom javnih usluga u oblaku"
+      }
+     ]
+    },
+    {
+     "id": "struktura-racunarstva-u-oblaku-siu2",
+     "naziv": "Servisni modeli računarstva u oblaku",
+     "csvet": 2,
+     "teme": [
+      "Infrastrukturna kao usluga (laaS)",
+      "Platforma kao usluga (PaaS)",
+      "Softver kao usluga (SaaS)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati svojstva servisnih modela računarstva u oblaku (IlaaS, PaaS, Saas)",
+       "dobar": "Opisati i usporediti ključna svojstva i primjene servisnih modela računarstva u oblaku (laaS, PaaS, SaaS) kroz konkretne scenarije upotrebe"
+      },
+      {
+       "ishod": "Identificirati specifične karakteristike pojedinog servisnog modela (IaaS, PaaS, SaaS)",
+       "dobar": "Identificirati specifične karakteristike pojedinog servisnog modela (laaS, PaaS, SaaS) te primjenu s obzirom na vrste usluga i ciljane korisnike"
+      },
+      {
+       "ishod": "Analizirati funkcionalnosti i upravljanja u servisnim modelima računarstva u oblaku (laaS, PaaS, SaaS)",
+       "dobar": "Analizirati i usporediti funkcionalnosti i upravljanja u servisnim modelima računarstva u oblaku (laaS, PaaS, Saas)"
+      },
+      {
+       "ishod": "Implementirati zadane servisne modele računarstva u oblaku (laaS, PaaS, SaaS)",
+       "dobar": "Implementirati i konfigurirati zadane servisne modele računarstva u oblaku (laaS, PaaS, SaaS)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virtualizacijske-tehnologije-za-implementaciju-racunarstva-u",
+   "naziv": "Virtualizacijske tehnologije za implementaciju računarstva u oblaku",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": "Računarstvo u oblaku",
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "virtualizacijske-tehnologije-za-implementaciju-racunarstva-u-siu1",
+     "naziv": "Virtualizacijske tehnologije za implementaciju računarstva u oblaku",
+     "csvet": 3,
+     "teme": [
+      "Virtualizacijska tehnologija",
+      "Virtualizacija u računarstvu u oblaku",
+      "Virtualizacija podataka u oblaku",
+      "Virtualizacija infrastrukture (hardvera) u oblaku",
+      "Virtualizacija servera u oblaku (VPS)",
+      "Virtualizacija sustava za pohranu u oblaku",
+      "Virtualizacija mreže u oblaku",
+      "Virtualizacija operacijskih sustava u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati ključne karakteristike i prednosti virtualizacijske tehnologije",
+       "dobar": "Identificirati i opisati ključne karakteristike i prednosti virtualizacijske tehnologije"
+      },
+      {
+       "ishod": "Razlikovati računarstvo u oblaku od virtualizacijske tehnologije",
+       "dobar": "Razlikovati računarstvo u oblaku od virtualizacijske tehnologije kroz usporedbe i primjere iz stvarnog svijeta"
+      },
+      {
+       "ishod": "Ispitati način rada virtualizacijske tehnologije pomoću osnovnih virtualizacijskih alata",
+       "dobar": "Ispitati način rada virtualizacijske tehnologije pomoću različitih virtualizacijskih alata"
+      },
+      {
+       "ishod": "Istražiti kako virtualizacijska tehnologija omogućava implementaciju različitih modela računarstva u oblaku",
+       "dobar": "Analizirati ulogu virtualizacije u podršci različitim modelima računarstva u oblaku te istražiti kako virtualizacijske platforme omogućavaju skalabilnost, fleksibilnost i optimizaciju resursa u cloud okruženju"
+      },
+      {
+       "ishod": "Konfigurirati virtualnu mrežu i sustav za pohranu podataka uporabom zadanih parametara",
+       "dobar": "Konfigurirati i upravljati virtualnom mrežom i sustavom za pohranu podataka uporabom specifičnih parametara i scenarija"
+      },
+      {
+       "ishod": "Demonstrirati integraciju lokalnih aplikacija i virtualnih strojeva u hibridno okruženje u oblaku",
+       "dobar": "Demonstrirati integraciju lokalnih aplikacija i virtualnih strojeva u hibridno cloud okruženje, analizirajući pritom njihovu interoperabilnost i učinkovitost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pohranjivanje-podataka-i-posluzitelji-u-oblaku",
+   "naziv": "Pohranjivanje podataka i poslužitelji u oblaku",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Računarstvo u oblaku",
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "pohranjivanje-podataka-i-posluzitelji-u-oblaku-siu1",
+     "naziv": "Pohranjivanje podataka u oblaku",
+     "csvet": 2,
+     "teme": [
+      "Karakteristike pohranjivanja podataka u oblaku",
+      "Objektna pohrana podataka u oblaku",
+      "Blok-pohrana podataka u oblaku",
+      "Mrežna pohrana podataka u oblaku",
+      "Regulacija i sigurnost pohranjivanja podataka u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti karakteristike pohranjivanja podataka u oblaku",
+       "dobar": "Usporediti ključne karakteristike i tehnologije pohrane podataka u oblaku"
+      },
+      {
+       "ishod": "Razlikovati načine pohrane podataka u oblaku",
+       "dobar": "Razlikovati i primijeniti različite metode pohrane podataka u oblaku"
+      },
+      {
+       "ishod": "Analizirati načine rada platformi za pohranu podataka u oblak",
+       "dobar": "Analizirati načine rada platformi za pohranu podataka u oblak s obzirom na svojstva i skalabilnost"
+      },
+      {
+       "ishod": "Analizirati regulatorne i sigurnosne dimenzije pohrane podataka u oblaku",
+       "dobar": "Analizirati regulatorne i sigurnosne dimenzije pohrane podatka u oblaku koristeći stvarne scenarije"
+      },
+      {
+       "ishod": "Pohraniti podatke u oblak",
+       "dobar": "Konfigurirati pohranu podataka u oblaku"
+      }
+     ]
+    },
+    {
+     "id": "pohranjivanje-podataka-i-posluzitelji-u-oblaku-siu2",
+     "naziv": "Pružatelji usluga u oblaku",
+     "csvet": 1,
+     "teme": [
+      "Ekonomske i poslovne dimenzije poslužitelja usluga u oblaku",
+      "Mogućnosti i usluge poslužitelja u oblaku (npr. Microsoft Azure, Google Cloud",
+      "Platform, Amazon Web Services)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati kako pružatelji usluga u oblaku strukturiraju svoje usluge, modeliraju cijene te kako to utječe na odluke korisnika pri odabiru usluga",
+       "dobar": "Istražiti i analizirati kako pružatelji usluga u oblaku strukturiraju svoje usluge, modeliraju cijene te kako to utječe na odluke korisnika pri odabiru usluga"
+      },
+      {
+       "ishod": "Istražiti mogućnosti i usluge pružatelja usluga u oblaku u jednostavnom poslovnom okruženju",
+       "dobar": "Istražiti i demonstrirati primjenu pružatelja usluga u oblaku u jednostavnom poslovnom okruženju uz analizu specifičnih usluga i mogućnosti koje pružaju za malo i srednje poduzetništvo"
+      }
+     ]
+    },
+    {
+     "id": "pohranjivanje-podataka-i-posluzitelji-u-oblaku-siu3",
+     "naziv": "Poslužitelji u oblaku",
+     "csvet": 2,
+     "teme": [
+      "Javni poslužitelji (serveri) u oblaku",
+      "Privatni poslužitelji u oblaku",
+      "Namjenski poslužitelji u oblaku",
+      "Implementacija i konfiguracija virtualnog privatnog poslužitelja (VPS)",
+      "Konsolidacija poslužitelja u računarstvu u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati karakteristike i način rada poslužitelja u oblaku",
+       "dobar": "Razlikovati funkcionalnosti i operacijske modele poslužitelja u oblaku"
+      },
+      {
+       "ishod": "Analizirati primjenu poslužitelja u oblaku u jednostavnom poslovnom okruženju",
+       "dobar": "Analizirati primjenu poslužitelja u oblaku u srednje složenom poslovnom okruženju"
+      },
+      {
+       "ishod": "Konfigurirati virtualni privatni poslužitelj",
+       "dobar": "Konfigurirati i upravljati virtualnim privatnim poslužiteljem, koristeći stvarne primjere i parametre"
+      },
+      {
+       "ishod": "Izvršiti konsolidaciju poslužitelja",
+       "dobar": "Implementirati i evaluirati procese konsolidacije poslužitelja u oblaku"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "privatnost-podataka-i-sigurnost-racunarstva-u-oblaku",
+   "naziv": "Privatnost podataka i sigurnost računarstva u oblaku",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Računarstvo u oblaku",
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "privatnost-podataka-i-sigurnost-racunarstva-u-oblaku-siu1",
+     "naziv": "Regulatorni okviri računarstva u oblaku",
+     "csvet": 1,
+     "teme": [
+      "Zaštita i privatnost podataka u oblaku",
+      "Pravi okviri računarstva u oblaku",
+      "Regulacije računarstva u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati zaštitu i privatnost podataka u oblaku",
+       "dobar": "Istražiti i analizirati primjene regulacija o zaštiti i privatnosti podataka u oblaku, koristeći stvarne primjere i studije slučaja"
+      },
+      {
+       "ishod": "Istražiti pravna i regulatorna pitanja vezana uz korištenje računarstva u oblaku",
+       "dobar": "Procijeniti pravna i regulatorna pitanja vezana uz korištenje računarstva u oblaku"
+      },
+      {
+       "ishod": "Odrediti pravne i kriminalne prijetnje podacima pohranjenima u oblaku",
+       "dobar": "Odrediti potencijalne pravne i kriminalne prijetnje podacima pohranjenim u oblaku uz razvijanje strategije za njihovo prepoznavanje i ublažavanje"
+      }
+     ]
+    },
+    {
+     "id": "privatnost-podataka-i-sigurnost-racunarstva-u-oblaku-siu2",
+     "naziv": "Sigurnost računarstva u oblaku",
+     "csvet": 3,
+     "teme": [
+      "Sigurnosne prijetnje u računarstvu u oblaku",
+      "Sigurnosne kontrole računarstva u oblaku",
+      "Sigurnosna rješenja računarstva u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Klasificirati sigurnosne prijetnje u računarstvu u oblaku uporabom simulacija i scenarija napada",
+       "dobar": "Klasificirati i demonstrirati različite vrste sigurnosnih prijetnji u računarstvu u oblaku uporabom simulacija i scenarija napada"
+      },
+      {
+       "ishod": "Odrediti sigurnosne prijetnje u implementaciji računarstva u oblaku uporabom alate za procjenu rizika",
+       "dobar": "Procijeniti sigurnosne prijetnje u implementaciji računarstva u oblaku uporabom alata za procjenu rizika"
+      },
+      {
+       "ishod": "Razlikovati vrste sigurnosnih provjera računarstva u oblaku",
+       "dobar": "Analizirati i usporediti različite vrste sigurnosnih provjera u računarstvu u oblaku"
+      },
+      {
+       "ishod": "Analizirati jednostavna sigurnosna rješenja računarstva u oblaku s primjenom na konkretnim scenarijima",
+       "dobar": "Istražiti različita sigurnosna rješenja u računarstvu u oblaku s primjenom na konkretnim scenarijima"
+      },
+      {
+       "ishod": "Izvršiti sigurnosnu provjeru nad podacima u oblaku uporabom suvremenih alata i tehnika",
+       "dobar": "Izvršiti temeljitu sigurnosnu provjeru nad podacima u oblaku uporabom suvremenih alata i tehnika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "skaliranje-i-umrezavanje-u-oblaku",
+   "naziv": "Skaliranje i umrežavanje u oblaku",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Računarstvo u oblaku",
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "skaliranje-i-umrezavanje-u-oblaku-siu1",
+     "naziv": "Skaliranje u oblaku",
+     "csvet": 1,
+     "teme": [
+      "Skaliranje u računarstvu u oblaku",
+      "Elastičnost ix u računarstvu x u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste skaliranja u računarstvu u oblaku",
+       "dobar": "Usporediti različite vrste skaliranja u računarstvu u oblaku realnim scenarijima"
+      },
+      {
+       "ishod": "Odabrati optimalnu strategiju skalabilnosti za specifično okruženje u oblaku, koristeći simulacijske alate i stvarne primjere",
+       "dobar": "Analizirati i odabrati optimalnu strategiju skalabilnosti za specifično okruženje u oblaku, koristeći simulacijske alate i stvarne primjere"
+      },
+      {
+       "ishod": "Odrediti prednosti i ograničenja elastičnosti u okruženjima u oblaku",
+       "dobar": "Evaluirati prednosti i ograničenja elastičnosti u okruženjima u oblaku"
+      }
+     ]
+    },
+    {
+     "id": "skaliranje-i-umrezavanje-u-oblaku-siu2",
+     "naziv": "Umrežavanje u oblaku",
+     "csvet": 1,
+     "teme": [
+      "Umrežavanje (interoperabilnost) računarstva u oblaku",
+      "Zaštita mrežnih resursa u okruženju u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ispitati načine umrežavanje računarstva u oblaku",
+       "dobar": "Ispitati načine umrežavanja računarstva u oblaku uključujući privatne i javne mreže u oblaku"
+      },
+      {
+       "ishod": "Implementirati sigurnosne mjere za zaštitu mrežnih resursa u okruženju u oblaku uporabom suvremenih sigurnosnih alata i npraksi",
+       "dobar": "Procijeniti i implementirati sigurnosne mjere za zaštitu mrežnih resursa u okruženju u oblaku uporabom suvremenih sigurnosnih alata i praksi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "servisi-i-usluge-racunarstva-u-oblaku",
+   "naziv": "Servisi i usluge računarstva u oblaku",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": "Računarstvo u oblaku",
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "servisi-i-usluge-racunarstva-u-oblaku-siu1",
+     "naziv": "Servisi i usluge računarstva u oblaku",
+     "csvet": 2,
+     "teme": [
+      "Sve kao usluga (XaaS)",
+      "Radna površina kao usluga (DaaS)",
+      "Mreža kao usluga (NaaS)",
+      "Baza kao usluga (DBaaS)",
+      "Komunikacija kao usluga (CaaS) IoT usluga u oblaku"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti različite komponente infrastrukture Sve kao usluga (XaaS)",
+       "dobar": "Identificirati i opisati različite komponente infrastrukture Sve kao usluga (XaaS)"
+      },
+      {
+       "ishod": "Analizirati različite komunikacijske protokole aplikacijskog sloja kao što su HTTP, MQTT i CoAP, u kontekstu njihove primjene u uslugama u oblaku",
+       "dobar": "Analizirati i usporediti različite komunikacijske protokole aplikacijskog sloja kao što su HTTP, MQTT i CoAP, u kontekstu njihove primjene u uslugama u oblaku"
+      },
+      {
+       "ishod": "Analizirati primjenu Sve kao usluga (XaaS) u jednostavnim poslovnim scenarijima",
+       "dobar": "Analizirati primjenu Sve kao usluga (XaaS) u različitim poslovnim scenarijima"
+      },
+      {
+       "ishod": "Analizirati arhitekturu IoT rješenja koja koriste usluge u oblaku",
+       "dobar": "Analizirati arhitekturu IoT rješenja koja koriste usluge u oblaku s naglaskom na primjenu imi sigurnosnih:: mjera; i: protokola"
+      },
+      {
+       "ishod": "Implementirati IoT rješenje koje koristi usluge u oblaku",
+       "dobar": "Implementirati složenije IoT rješenje koje koristi usluge u oblaku"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

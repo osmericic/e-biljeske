@@ -1,0 +1,82 @@
+{
+ "verzija": "2026-12-02",
+ "kurikuli": [
+  {
+   "id": "tehnicar-prometne-logistike",
+   "naziv": "Tehničar prometne logistike",
+   "sifra_kvalifikacije": "160506",
+   "sektor": "Promet i logistika",
+   "izvor": "NN 23/2025",
+   "datoteka": "data/kurikuli/tehnicar-prometne-logistike.json",
+   "broj_modula": 30,
+   "broj_siu": 72,
+   "broj_ishoda": 477
+  },
+  {
+   "id": "arhitektonski-tehnicar",
+   "naziv": "Arhitektonski tehničar",
+   "sifra_kvalifikacije": "131205",
+   "sektor": "Graditeljstvo i geodezija",
+   "izvor": "NN 26/2025",
+   "datoteka": "data/kurikuli/arhitektonski-tehnicar.json",
+   "broj_modula": 44,
+   "broj_siu": 90,
+   "broj_ishoda": 487
+  },
+  {
+   "id": "tehnicar-u-strojarstvu",
+   "naziv": "Tehničar u strojarstvu",
+   "sifra_kvalifikacije": "010105",
+   "sektor": "Strojarstvo, brodogradnja i metalurgija",
+   "izvor": "NN 57/2025",
+   "datoteka": "data/kurikuli/tehnicar-u-strojarstvu.json",
+   "broj_modula": 64,
+   "broj_siu": 145,
+   "broj_ishoda": 796
+  },
+  {
+   "id": "tehnicar-za-3d-tehnologije",
+   "naziv": "Tehničar za 3D tehnologije",
+   "sifra_kvalifikacije": "011226",
+   "sektor": "Strojarstvo, brodogradnja i metalurgija",
+   "izvor": "NN 55/2025",
+   "datoteka": "data/kurikuli/tehnicar-za-3d-tehnologije.json",
+   "broj_modula": 38,
+   "broj_siu": 68,
+   "broj_ishoda": 556
+  },
+  {
+   "id": "tehnicar-za-elektricne-strojeve-i-elektroenergetiku",
+   "naziv": "Tehničar za električne strojeve i elektroenergetiku",
+   "sifra_kvalifikacije": "041105",
+   "sektor": "Elektrotehnika i računarstvo",
+   "izvor": "NN 54/2025",
+   "datoteka": "data/kurikuli/tehnicar-za-elektricne-strojeve-i-elektroenergetiku.json",
+   "broj_modula": 44,
+   "broj_siu": 105,
+   "broj_ishoda": 450
+  },
+  {
+   "id": "tehnicar-za-mehatroniku",
+   "naziv": "Tehničar za mehatroniku",
+   "sifra_kvalifikacije": "041525",
+   "sektor": "Elektrotehnika i računarstvo",
+   "izvor": "NN 54/2025",
+   "datoteka": "data/kurikuli/tehnicar-za-mehatroniku.json",
+   "broj_modula": 46,
+   "broj_siu": 109,
+   "broj_ishoda": 485
+  },
+  {
+   "id": "tehnicar-za-racunarstvo",
+   "naziv": "Tehničar za računarstvo",
+   "sifra_kvalifikacije": "041625",
+   "sektor": "Elektrotehnika i računarstvo",
+   "izvor": "NN 55/2025",
+   "datoteka": "data/kurikuli/tehnicar-za-racunarstvo.json",
+   "broj_modula": 46,
+   "broj_siu": 100,
+   "broj_ishoda": 447
+  }
+ ]
+}

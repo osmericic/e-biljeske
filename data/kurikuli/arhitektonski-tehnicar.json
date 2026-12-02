@@ -1,0 +1,3762 @@
+{
+ "id": "arhitektonski-tehnicar",
+ "naziv": "Arhitektonski tehničar / arhitektonska tehničarka",
+ "sifra_kvalifikacije": "131205",
+ "sektor": "Graditeljstvo i geodezija",
+ "izvor": "Strukovni kurikul za stjecanje kvalifikacije, NN 26/2025",
+ "napomena": "Podaci izvučeni OCR-om iz Narodnih novina; ishod = ishod učenja, dobar = ishod na razini usvojenosti »dobar«.",
+ "moduli": [
+  {
+   "id": "graditeljstvo-kao-zanimanje",
+   "naziv": "Graditeljstvo kao zanimanje",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "graditeljstvo-kao-zanimanje-siu1",
+     "naziv": "Uvod u graditeljstvo",
+     "csvet": 1,
+     "teme": [
+      "Povijest graditeljstva",
+      "Osnovni pojmovi u graditeljstvu",
+      "Podjela graditeljstva",
+      "Objekti visokogradnje",
+      "Objekti niskogradnje i hidrogradnje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti važnost graditeljstva kao tehničke struke",
+       "dobar": "Objasniti važnost graditeljstva kao tehničke struke uz usporedbu s ostalim tehničkim strukama"
+      },
+      {
+       "ishod": "Opisati povijesni ra zvoj graditeljstva",
+       "dobar": "Opisati povijesni razvoj graditeljstva u Hrvatskoj"
+      },
+      {
+       "ishod": "Nabrojiti grane graditeljstva i njihov djelokrug rada =",
+       "dobar": "Nabrojiti grane graditeljstva i njihov djelokrug rada na primjerima"
+      },
+      {
+       "ishod": "Objasniti osnovne pojmove u graditeljstvu",
+       "dobar": "Objasniti osnovne pojmove u graditeljstvu utvrđivanje razlika između njih"
+      },
+      {
+       "ishod": "Prepoznati namjenu, građevni materijal i okvirno vrijeme nastanka pojedinih građevina",
+       "dobar": "Prepoznati i opisati namjenu, građevni materijal i okvirno vrijeme nastanka pojedinih građevina"
+      }
+     ]
+    },
+    {
+     "id": "graditeljstvo-kao-zanimanje-siu2",
+     "naziv": "Radovi u graditeljstvu",
+     "csvet": 1,
+     "teme": [
+      "Vrste radova u graditeljstvu",
+      "Radni zadatci i redoslijed radova",
+      "Strojevi u graditeljstvu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nabrojati osnovne grupe radova u graditeljstvu",
+       "dobar": "Nabrojati osnovne grupe radova u graditeljstvu na primjerima"
+      },
+      {
+       "ishod": "Raščlaniti grupe radova na podgrupe radova",
+       "dobar": "Kategorizirati različite radove u odgovarajuće podgrupe"
+      },
+      {
+       "ishod": "Opisati radne zadatke pojedinih podgrupa radova",
+       "dobar": "Opisati radne zadatke pojedinih podgrupa radova uz međusobnu usporedbu"
+      },
+      {
+       "ishod": "graditeljstvu Identificirati strojeve za izvođenje radova u",
+       "dobar": "Identificirati strojeve za izvođenje radova u graditeljstvu uz opis poslova"
+      },
+      {
+       "ishod": "graditeljstvu Poredati točnim redoslijedom radove u",
+       "dobar": "Poredati točnim redoslijedom radove u graditeljstvu na zadanom primjeru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "standardi-arhitektonskoga-projektiranja",
+   "naziv": "Standardi arhitektonskoga projektiranja",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "standardi-arhitektonskoga-projektiranja-siu1",
+     "naziv": "Standardi grafičkoga prikazivanja u graditeljstvu",
+     "csvet": 1,
+     "teme": [
+      "Tehničko crtanje",
+      "Formati papira i slaganje nacrta",
+      "Vrste crta",
+      "Tehničko pismo",
+      "Mjerila",
+      "Kotiranje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti funkciju tehničkoga crtanja u tehničkoj struci i graditeljstvu",
+       "dobar": "Valorizirati ulogu tehničkoga crtanja u tehničkoj struci i graditeljstvu"
+      },
+      {
+       "ishod": "Pisati uspravnim tehničkim pismom prema pravilima struke",
+       "dobar": "Pisati uspravnim tehničkim pismom prema pravilima struke"
+      },
+      {
+       "ishod": "Nacrtati jednostavne likove u određenom mjerilu primjenjujući grafičke standarde u graditeljstvu",
+       "dobar": "Konstruirati složene likove u određenom mjerilu primjenjujući grafičke standarde u graditeljstvu"
+      },
+      {
+       "ishod": "Kotirati jednostavne likove prema standardima u graditeljstvu",
+       "dobar": "Kotirati kompoziciju sastavljenu od složenih likova prema standardima u graditeljstvu"
+      },
+      {
+       "ishod": "Formatirati crtež s ispunjenom sastavnicom",
+       "dobar": "Formatirati A1 format s ispunjenom sastavnicom"
+      }
+     ]
+    },
+    {
+     "id": "standardi-arhitektonskoga-projektiranja-siu2",
+     "naziv": "Geometrijsko crtanje i vrste projiciranja",
+     "csvet": 2,
+     "teme": [
+      "Konstrukcija likova (pravilni mnogokuti)",
+      "Konstrukcija krivulja II. stupnja",
+      "Elementi i vrste projiciranja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati osnovne geometrijske konstrukcije",
+       "dobar": "Primijeniti geometrijske konstrukcije na složenijim zadatcima"
+      },
+      {
+       "ishod": "Konstruirati pravilne mnogokute",
+       "dobar": "Konstruirati kompoziciju pravilnih mnogokuta"
+      },
+      {
+       "ishod": "Konstruirati krivulje II. stupnja",
+       "dobar": "Konstruirati kompoziciju krivulja II. stupnja"
+      },
+      {
+       "ishod": "Razlikovati metode projiciranja",
+       "dobar": "Razlikovati metode projiciranja uz skiciranje primjera"
+      }
+     ]
+    },
+    {
+     "id": "standardi-arhitektonskoga-projektiranja-siu3",
+     "naziv": "Dvodimenzionalno prikazivanje tijela",
+     "csvet": 2,
+     "teme": [
+      "Ravnine projekcije",
+      "Kotirana projekcija",
+      "Mongeova projekcija",
+      "Stranocrt",
+      "Bokocrt"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati ortogonalnu projekciju točke, dužine i pravca",
+       "dobar": "Sastaviti ortogonalnu projekciju geometrijskih likova od zadanih točaka"
+      },
+      {
+       "ishod": "Nacrtati ortogonalnu projekciju kružnice i lika",
+       "dobar": "Nacrtati ortogonalnu projekciju kompozicije kružnice i složenoga lika"
+      },
+      {
+       "ishod": "Nacrtati projekcije i mrežu geometrijskih tijela s = osnovicom u ravnini projekcija",
+       "dobar": "Nacrtati projekcije složenoga geometrijskog tijela s osnovicom u ravnini u općem položaju"
+      },
+      {
+       "ishod": "Nacrtati stranocrt i bokocrt geometrijskoga tijela =",
+       "dobar": "Nacrtati stranocrt i bokocrt kompozicije geometrijskoga tijela"
+      }
+     ]
+    },
+    {
+     "id": "standardi-arhitektonskoga-projektiranja-siu4",
+     "naziv": "Sadržaj arhitektonskih nacrta",
+     "csvet": 1,
+     "teme": [
+      "Arhitektonski nacrti",
+      "Idejni J nacrt",
+      "Glavni ' nacrt",
+      "Izvedbeni nacrt"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati svrhu izrade arhitektonskih nacrta",
+       "dobar": "Analizirati svrhu izrade svih vrsta arhitektonskih nacrta"
+      },
+      {
+       "ishod": "Objasniti primjenu različitih mjerila u nacrtima",
+       "dobar": "Objasniti primjenu različitih mjerila u nacrtima navođenjem primjera"
+      },
+      {
+       "ishod": "Analizirati način crtanja i sadržaj idejnoga nacrta",
+       "dobar": "Analizirati način crtanja i sadržaj idejnoga nacrta"
+      },
+      {
+       "ishod": "Analizirati način crtanja i sadržaj glavnoga nacrta",
+       "dobar": "Usporediti način crtanja i sadržaj glavnoga nacrta sa sadržajem idejnoga nacrta"
+      },
+      {
+       "ishod": "Analizirati način crtanja i sadržaj izvedbenoga nacrta",
+       "dobar": "Usporediti način crtanja i sadržaj izvedbenoga nacrta s ostalim vrstama nacrta"
+      }
+     ]
+    },
+    {
+     "id": "standardi-arhitektonskoga-projektiranja-siu5",
+     "naziv": "Crtanje arhitektonskih nacrta",
+     "csvet": 3,
+     "teme": [
+      "Pravila za crtanje",
+      "Grafičke oznake materijala i konstrukcija",
+      "Grafičke oznake namještaja i sanitarne opreme",
+      "Grafičke u oznake otvora (vrata i. prozora)",
+      "Crtanje idejnoga, glavnoga i izvedbenoga nacrta",
+      "Situacijski nacrt",
+      "Nacrt postojećega stanja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati oznake građevnih materijala i konstrukcija, = vrata i prozora te sanitarnih uređaja i opreme",
+       "dobar": "Nacrtati oznake građevnih materijala i konstrukcija, vrata i prozora te sanitarnih uređaja i opreme na zadanom nacrtu"
+      },
+      {
+       "ishod": "Precrtati idejni nacrt jednostavne građevine koristeći = prikladno mjerilo",
+       "dobar": "Prema predlošku izraditi idejni nacrt složenije građevine koristeći prikladno mjerilo"
+      },
+      {
+       "ishod": "Precrtati glavni nacrt jednostavne građevine koristeći prikladno mjerilo",
+       "dobar": "Prema predlošku izraditi glavni nacrt složenije građevine koristeći prikladno mjerilo"
+      },
+      {
+       "ishod": "Precrtati situacijski nacrt jednostavne građevine koristeći prikladno mjerilo",
+       "dobar": "Prema predlošku izraditi situacijski nacrt složenije građevine koristeći prikladno mjerilo"
+      },
+      {
+       "ishod": "Izvesti arhitektonsko snimanje interijera",
+       "dobar": "Izvesti arhitektonsko snimanje složenijega interijera"
+      },
+      {
+       "ishod": "Nacrtati snimku izvedenoga stanja koristeći prikladno mjerilo",
+       "dobar": "Nacrtati snimku izvedenoga stanja složenijega interijera koristeći prikladno mjerilo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "racunalstvo-u-graditeljstvu",
+   "naziv": "Računalstvo u graditeljstvu",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "racunalstvo-u-graditeljstvu-siu1",
+     "naziv": "Primjena računalstva u graditeljstvu",
+     "csvet": 2,
+     "teme": [
+      "Vrste operativnih sustava",
+      "Računalni programi",
+      "Izrada tekstualnih dokumenata",
+      "Izrada tablica i grafikona",
+      "Izrada prezentacija",
+      "Obrada fotografija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati različite operativne sustave",
+       "dobar": "Razlikovati različite operativne sustave i usporediti ih"
+      },
+      {
+       "ishod": "Razlikovati računalne programe za izradu različitih vrsta dokumenata",
+       "dobar": "Razlikovati računalne programe za izradu različitih vrsta dokumenata navodeći primjere"
+      },
+      {
+       "ishod": "Izraditi tekstualne dokumente u skladu sa zahtjevima graditeljske struke",
+       "dobar": "Izraditi tekstualne dokumente u skladu sa zahtjevima graditeljske struke"
+      },
+      {
+       "ishod": "Izraditi organigrame, grafikone i proračunske tablice u skladu sa zahtjevima graditeljske struke",
+       "dobar": "Izraditi organigrame, grafikone i proračunske tablice u skladu sa zahtjevima graditeljske struke"
+      },
+      {
+       "ishod": "Izraditi prezentaciju u računalnom programu prema _ zadanoj temi",
+       "dobar": "Izraditi prezentaciju u računalnom programu prema zadanoj temi koristeći različite elemente"
+      },
+      {
+       "ishod": "Koristiti računalne programe za obradu fotografija",
+       "dobar": "Koristiti i usporediti računalne programe za obradu fotografija"
+      }
+     ]
+    },
+    {
+     "id": "racunalstvo-u-graditeljstvu-siu2",
+     "naziv": "Računalno crtanje u graditeljstvu",
+     "csvet": 2,
+     "teme": [
+      "Računalni programi za crtanje",
+      "Naredbe za crtanje",
+      "Naredbe za modificiranje crteža",
+      "Slojevi (layeri)",
+      "Blokovi",
+      "Kotni stil i kotiranje",
+      "Priprema i ispis crteža"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Pripremiti osnovne korisničke postavke u računalnom programu",
+       "dobar": "Pripremiti osnovne korisničke postavke u različitim računalnim programima"
+      },
+      {
+       "ishod": "Koristiti osnovne naredbe za izradu nacrta u računalnom programu",
+       "dobar": "Primijeniti osnovne i složenije naredbe u izradi nacrta u različitim računalnim programima"
+      },
+      {
+       "ishod": "Izraditi slojeve (layere) potrebne za izradu arhitektonskih nacrta",
+       "dobar": "Primijeniti slojeve (layere) u izradi arhitektonskih nacrta"
+      },
+      {
+       "ishod": "zraditi biblioteku simbola arhitektonskoga nacrta",
+       "dobar": "Izraditi biblioteku simbola za arhitektonski nacrt koristeći različite izvore"
+      },
+      {
+       "ishod": "Prilagoditi stil kotiranja i kotirati zadani lik prema graditeljskim standardima",
+       "dobar": "Kreirati stil kotiranja i kotirati složeni lik prema graditeljskim standardima"
+      },
+      {
+       "ishod": "zraditi, pripremiti i ispisati nacrte zadanih likova u određenom mjerilu",
+       "dobar": "Izraditi, pripremiti i ispisati nacrte složenijih likova u određenom mjerilu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elementi-zgrade",
+   "naziv": "Elementi zgrade",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "elementi-zgrade-siu1",
+     "naziv": "Vrste i dijelovi zgrada",
+     "csvet": 2,
+     "teme": [
+      "Zgrada kao cjelina i njezini prostori",
+      "Elementi (dijelovi) zgrada",
+      "Konstruktivni elementi",
+      "Nekonstruktivni elementi",
+      "Konstruktivni sustavi zgrada",
+      "Načini izvođenja zgrada"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prepoznati građevine visokogradnje (zgrade)",
+       "dobar": "Prepoznati građevine visokogradnje (zgrade) uz primjere"
+      },
+      {
+       "ishod": "Razlikovati konstruktivne sustave zgrada",
+       "dobar": "Razlikovati konstruktivne sustave zgrada uz usporedbu"
+      },
+      {
+       "ishod": "Raščlaniti zgrade na sklopove i elemente",
+       "dobar": "Svrstati zadane elemente u pripadajuće sklopove"
+      },
+      {
+       "ishod": "Odrediti ulogu pojedinih elemenata zgrade i način njihova izvođenja",
+       "dobar": "Prezentirati ulogu, položaj i način izvođenja pojedinih elemenata zgrade"
+      },
+      {
+       "ishod": "Sastaviti smisleno osnovne elemente zgrade u jednu cjelinu",
+       "dobar": "Sastaviti smisleno osnovne elemente zgrade u jednu cjelinu (nacrtati)"
+      }
+     ]
+    },
+    {
+     "id": "elementi-zgrade-siu2",
+     "naziv": "Temeljenje zgrada",
+     "csvet": 2,
+     "teme": [
+      "Vrste i kategorije tla",
+      "Vrste temeljenja",
+      "Osnovni oblici temelja (temelji zidova, stupova i temeljne ploče)",
+      "Dubina temeljenja",
+      "Određivanje materijala i dimenzija temelja te oblika poprečnog presjeka",
+      "Zaštita zgrade od podzemnih voda i vlage",
+      "Grafički prikaz detalja temelja, vanjskoga zida i poda na tlu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nabrojiti kategorije tla i opisati njihova svojstva",
+       "dobar": "Nabrojiti kategorije tla i opisati njihova svojstva te objasniti njihov utjecaj na temeljenje zgrada"
+      },
+      {
+       "ishod": "Razlikovati vrste temeljenja i materijale za izradu temeljnih konstrukcija zgrada",
+       "dobar": "Primijeniti vrste temeljenja i materijale za izradu temeljnih konstrukcija zgrada"
+      },
+      {
+       "ishod": "Opisati dimenzioniranje temeljnih konstrukcija zgrada",
+       "dobar": "Objasniti dimenzioniranje temeljnih konstrukcija zgrada"
+      },
+      {
+       "ishod": "Opisati postupke zaštite zgrade od djelovanja podzemnih voda i vlage",
+       "dobar": "Opisati i usporediti postupke zaštite zgrade od djelovanja podzemnih voda i vlage"
+      },
+      {
+       "ishod": "Grafički prikazati postavljanje hidroizolacije i drenaže oko temelja",
+       "dobar": "Grafički prikazati postavljanje hidroizolacije i drenaže oko temelja na zadanom mjestu u zgradi"
+      }
+     ]
+    },
+    {
+     "id": "elementi-zgrade-siu3",
+     "naziv": "Zidni sustavi zgrada",
+     "csvet": 2,
+     "teme": [
+      "Vrste zidova (prema materijalu, načinu izvođenja, ulozi u zgradi)",
+      "Zidani, monolitni i montažni zidovi",
+      "Nosivi zidovi",
+      "Pregradni 0. zidovi",
+      "Određivanje dimenzija zidova",
+      "Ukrute zgrada - horizontalni i vertikalni serklaži",
+      "Grafički prikaz detalja različitih nosivih i pregradnih zidnih sustava"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati nosive i pregradne zidne sustave s obzirom na način izvođenja",
+       "dobar": "Razlikovati nosive i pregradne zidne sustave s obzirom na način izvođenja te ih međusobno kombinirati na primjeru"
+      },
+      {
+       "ishod": "Raščlaniti nosive i pregradne zidne sustave na osnovne elemente",
+       "dobar": "Raščlaniti nosive i pregradne zidne sustave na osnovne elemente"
+      },
+      {
+       "ishod": "Odrediti materijale za izvođenje različitih nosivih i pregradnih zidnih sustava",
+       "dobar": "Odrediti materijale za izvođenje različitih nosivih i pregradnih zidnih sustava na zadanoj shemi zgrade"
+      },
+      {
+       "ishod": "Odrediti dimenzije elemenata nosivih i pregradnih zidnih sustava",
+       "dobar": "Odrediti dimenzije elemenata nosivih i pregradnih zidnih sustava na zadanoj shemi zgrade"
+      },
+      {
+       "ishod": "Nacrtati presjeke kroz različite nosive i pregradne zidne sustave",
+       "dobar": "Nacrtati presjeke kroz nosive i pregradne zidne sustave na zadanoj shemi zgrade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zastita-na-radu-u-graditeljstvu",
+   "naziv": "Zaštita na radu u graditeljstvu",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "zastita-na-radu-u-graditeljstvu-siu1",
+     "naziv": "Zaštita na radu u poslovima gradnje",
+     "csvet": 1,
+     "teme": [
+      "Osnove zaštite na radu i zakonska regulativa",
+      "Organiziranje i provedba zaštite na radu",
+      "Opasnosti i štetnosti na mjestima rada u graditeljstvu i ispitivanje radnoga okoliša",
+      "Osobna zaštitna sredstva i oprema za radove u graditeljstvu",
+      "Osnove sigurnosti i zaštite od požara i eksplozija u graditeljstvu",
+      "Vrste štetnoga građevinskog otpada i mjere zaštite okoliša"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti pravila, obveze i odgovornosti poslodavaca i radnika u sustavu zaštite na radu",
+       "dobar": "Protumačiti odgovornosti, prava i obveze poslodavaca i radnika u sustavu ZNR-a"
+      },
+      {
+       "ishod": "Razlikovati vrste opasnosti i štetnosti za čovjeka tijekom gradnje",
+       "dobar": "Procijeniti najčešće opasnosti, štetnosti i napore u graditeljstvu"
+      },
+      {
+       "ishod": "Opisati postupke zaštite na radu tijekom gradnje",
+       "dobar": "Protumačiti pravila zaštite tijekom gradnje i načine otklanjanja opasnosti"
+      },
+      {
+       "ishod": "Nabrojati osobna zaštitna sredstva i opremu tijekom gradnje",
+       "dobar": "Identificirati osobna zaštitna sredstva i opremu koji se odnose na sigurnost tijekom gradnje"
+      },
+      {
+       "ishod": "Demonstrirati osnovne postupke pružanja prve pomoći",
+       "dobar": "Pokazati u praktičnoj izvedbi osnovne postupke pružanja prve pomoći kod ozljeda na radu"
+      },
+      {
+       "ishod": "Navesti osnovna pravila protupožarne zaštite",
+       "dobar": "Analizirati opasnosti od požara i eksplozija te osnovne mjere protupožarne zaštite"
+      },
+      {
+       "ishod": "Opisati postupke zaštite od požara tijekom gradnje i upotrebe građevine",
+       "dobar": "Ustanoviti temeljne zahtjeve i postupke zaštite od požara u gradnji i upotrebljavanju građevina"
+      },
+      {
+       "ishod": "Objasniti osnovne pojmove zaštite okoliša i prirode =",
+       "dobar": "Izdvojiti najčešće štetne čimbenike za okoliš i mjere zaštite prirode tijekom gradnje"
+      },
+      {
+       "ishod": "Predvidjeti utjecaj građevinskoga otpada i njegove obrade na čovjeka i okoliš",
+       "dobar": "Procijeniti najčešće vrste građevinskoga otpada pri gradnji i njegov utjecaj na čovjeka i okoliš"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gradevinska-regulativa",
+   "naziv": "Građevinska regulativa",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "gradevinska-regulativa-siu1",
+     "naziv": "Građevinska regulativa",
+     "csvet": 1,
+     "teme": [
+      "Institucije u RH-u nadležne za provedbu zakona vezanih za graditeljstvo",
+      "Propisi o građenju",
+      "Načela Zakona o građenju i Zakona o prostornom uređenju",
+      "Sudionici u građenju: investitor, projektant, izvoditelj, nadzor i revidenti",
+      "Inspekcije",
+      "Odnosi sudionika u građenju.",
+      "Tehnička svojstva bitna za građevinu",
+      "Tehnički propisi za građevinske proizvode",
+      "Pregled hrvatskih normi u gradnji"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Ovladati osnovnim pojmovima Zakona o gradnji i Zakona o prostornom uređenju",
+       "dobar": "Analizirati Zakon o gradnji i Zakon o prostornom uređenju"
+      },
+      {
+       "ishod": "Nabrojiti bitne zahtjeve za građevinu i identificirati njihovu primjenu u procesu gradnje",
+       "dobar": "Izdvojiti sve važeće zakone i propise koji se primjenjuju u procesu gradnje"
+      },
+      {
+       "ishod": "Objasniti i povezati uloge svih sudionika u gradnji",
+       "dobar": "Navesti sve sudionike u gradnji i objasniti njihovu pojedinačnu ulogu i međusobne odnose"
+      },
+      {
+       "ishod": "Prepoznati primjenu ostalih zakona i propisa u graditeljstvu",
+       "dobar": "Protumačiti primjenu pojedinih zakona i propisa u graditeljstvu"
+      }
+     ]
+    },
+    {
+     "id": "gradevinska-regulativa-siu2",
+     "naziv": "Dozvole za gradnju i uporabu građevine",
+     "csvet": 1,
+     "teme": [
+      "Dokumenti prostornoga planiranja",
+      "Lokacijska dozvola",
+      "Građevinsko zemljište",
+      "Zemljišne knjige",
+      "Katastar",
+      "Glavni i izvedbeni projekt",
+      "Građevinska dozvola",
+      "Uporabna dozvola",
+      "Dokumentacija na gradilištu",
+      "Građevinski dnevnik",
+      "Nadzor",
+      "Ovlaštenja za projektiranje i nadzor",
+      "Jamstva za stabilnost građevine",
+      "Ugovori o građenju, nadzoru i projektiranju"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati investicijsko-tehničku dokumentaciju potrebnu za gradnju građevine",
+       "dobar": "Pripremiti potrebnu investicijsko-tehničku dokumentaciju za gradnju građevine"
+      },
+      {
+       "ishod": "Odrediti uvjete i način dobivanja lokacijske dozvole",
+       "dobar": "Ustanoviti pojedine uvjete i načine dobivanja lokacijske dozvole"
+      },
+      {
+       "ishod": "Odrediti uvjete i način dobivanja građevinske dozvole",
+       "dobar": "Ustanoviti pojedine uvjete i načine dobivanja građevinske dozvole"
+      },
+      {
+       "ishod": "Objasniti uvjete za obavljanje i način obavljanja tehničkoga pregleda građevine",
+       "dobar": "Ustanoviti uvjete i načine obavljanja tehničkoga pregleda građevine"
+      },
+      {
+       "ishod": "Odrediti uvjete i način dobivanja uporabne dozvole",
+       "dobar": "Ustanoviti pojedine uvjete i način dobivanja uporabne dozvole"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gradevni-materijali-i-proizvodi",
+   "naziv": "Građevni materijali i proizvodi",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "gradevni-materijali-i-proizvodi-siu1",
+     "naziv": "Građevni materijali i proizvodi",
+     "csvet": 3,
+     "teme": [
+      "Beton i komponente",
+      "Čelik",
+      "Kamen",
+      "Drvo",
+      "Prefabricirani elementi",
+      "Keramički proizvodi",
+      "Organska veziva",
+      "Boje i lakovi",
+      "Staklo",
+      "Polimerni materijali",
+      "Izolacijski materijali"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prepoznati osnovne građevne materijale i proizvode u graditeljstvu",
+       "dobar": "Opisati vrste građevnih materijala"
+      },
+      {
+       "ishod": "Objasniti upotrebu građevnih materijala i proizvoda u_ graditeljstvu",
+       "dobar": "Klasificirati obilježja različitih upotreba građevnih materijala i proizvoda"
+      },
+      {
+       "ishod": "Opisati osnovna svojstva građevnih materijala i proizvoda",
+       "dobar": "Opisati fizikalna svojstva te odnos poroznosti, gustoće i vodoupojnosti građevinskih materijala"
+      },
+      {
+       "ishod": "Usporediti različite materijale i proizvode za izvedbu istih konstrukcijskih elemenata",
+       "dobar": "Analizirati prednosti i nedostatke različitih materijala za istovjetne konstruktivne elemente"
+      },
+      {
+       "ishod": "Navesti postupke zaštite i održavanja građevnih materijala i proizvoda",
+       "dobar": "Objasniti i razumjeti važnost zaštite i održavanja građevnih materijala i proizvoda"
+      },
+      {
+       "ishod": "zadovoljavajuće AA",
+       "dobar": "dobro"
+      },
+      {
+       "ishod": "Opisati fizikalna svojstva građevnih materijala",
+       "dobar": "Učenik opisuje osnovna fizikalna svojstva građevnih materijala uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Nabrojati prednosti i nedostatke različitih materijala za istovjetne konstruktivne elemente",
+       "dobar": "Učenik nabraja prednosti i nedostatke različitih materijala za istovjetne konstruktivne elemente uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Opisati načine zaštite i održavanja građevnih materijala i proizvoda",
+       "dobar": "Učenik opisuje načine zaštite građevnih materijala i proizvoda uz pomoć nastavnika = ili učenika u timu."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sustavi-opterecenja",
+   "naziv": "Sustavi opterećenja",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "sustavi-opterecenja-siu1",
+     "naziv": "Ravninski sustav opterećenja",
+     "csvet": 4,
+     "teme": [
+      "Sila",
+      "Sile na pravcu",
+      "Sile koje imaju zajedničko hvatište, a djeluju na različitim zrakama",
+      "Opći sustav sila",
+      "Ravnoteža sila",
+      "Rastavljanje sila"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Definirati silu i elemente kojima je sila potpuno definirana kao fizikalna veličina",
+       "dobar": "Analizirati sve elemente kojima je sila potpuno definirana kao fizikalna veličina"
+      },
+      {
+       "ishod": "Nacrtati silu u obliku vektora i rastaviti je na komponente",
+       "dobar": "Nacrtati silu u obliku vektora i rastaviti je na komponente grafički i analitički"
+      },
+      {
+       "ishod": "Nacrtati i izračunati rezultantu sustava sila grafički i računski",
+       "dobar": "Komentirati rezultantu općega sustava sila"
+      },
+      {
+       "ishod": "Definirati statički moment sile",
+       "dobar": "Objasniti statički moment sile na primjeru"
+      },
+      {
+       "ishod": "Primijeniti poučak o momentu sila",
+       "dobar": "Primijeniti poučak o momentu sila na opći sustav sila"
+      },
+      {
+       "ishod": "Rješavati praktične primjere ravnoteže sila koristeći = grafičke i analitičke uvjete ravnoteže",
+       "dobar": "Usporediti grafičke i analitičke rezultate ravnoteže općega sustava sila."
+      },
+      {
+       "ishod": "zadovoljavajuće",
+       "dobar": "dobro"
+      },
+      {
+       "ishod": "Prenošenje dimenzija elemenata konstrukcije s modela",
+       "dobar": "Učenik je izmjerio konstrukciju uz pomoć nastavnika ili učenika u timu."
+      },
+      {
+       "ishod": "Određivanje položaja sila",
+       "dobar": "Učenik je odredio sve vanjske sile na nosaču uz pomoć nastavnika."
+      },
+      {
+       "ishod": "Određivanje rezultante",
+       "dobar": "Učenik je odredio rezultantu sila grafički uz pomoć nastavnika ili učenika u timu."
+      }
+     ]
+    },
+    {
+     "id": "sustavi-opterecenja-siu2",
+     "naziv": "Stabilnost građevine",
+     "csvet": 1,
+     "teme": [
+      "Težište",
+      "Stabilnost na prevrtanje",
+      "Stabilnost na klizanje",
+      "Stabilnost na slijeganje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti težište različitih poprečnih presjeka",
+       "dobar": "Odrediti težište različitih poprečnih presjeka grafički i analitički"
+      },
+      {
+       "ishod": "Analizirati stabilnost konstrukcije na prevrtanje",
+       "dobar": "Izračunati stabilnost konstrukcije na prevrtanje"
+      },
+      {
+       "ishod": "Analizirati stabilnost konstrukcije na klizanje",
+       "dobar": "Odrediti stabilnost konstrukcije na klizanje"
+      },
+      {
+       "ishod": "Opisati stabilnost konstrukcije na slijeganje",
+       "dobar": "Obrazložiti stabilnost konstrukcije na slijeganje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fizikalne-velicine-i-mjerenja",
+   "naziv": "Fizikalne veličine i mjerenja",
+   "razred": 1,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "fizikalne-velicine-i-mjerenja-siu1",
+     "naziv": "Fizikalne veličine i mjerenja u mehanici",
+     "csvet": 2,
+     "teme": [
+      "Pojam i osnovne karakteristike tijela",
+      "Odabrana svojstva tijela u mehanici",
+      "Odabrana svojstva materijalne točke u mehanici",
+      "Pojam tlaka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati osnovne karakteristike tijela s obzirom na agregacijska stanja",
+       "dobar": "Objasniti osnovne karakteristike tijela s obzirom na agregacijska stanja (kruto, tekuće, plinovito)"
+      },
+      {
+       "ishod": "Opisati sastavnice procesa mjerenja fizikalnih veličina",
+       "dobar": "Demonstrirati sastavnice procesa mjerenja fizikalnih veličina"
+      },
+      {
+       "ishod": "Mjeriti odabrana svojstva tijela u mehanici: geometrijska svojstva tijela, masu, gustoću mase",
+       "dobar": "Mjeriti odabrana svojstva tijela u mehanici: geometrijska svojstva tijela (duljina, visina, širina, polumjer, površina, obujam, težište), masu, gustoću mase"
+      },
+      {
+       "ishod": "Mjeriti odabrana svojstva u mehanici za materijalnu točku: položaj, brzinu, akceleraciju, odabrane primjere sila (sila teže, elastična sila, sila pritiska, sila napetosti, sila trenja), kinetičku energiju, količinu gibanja, rad i snagu",
+       "dobar": "Odrediti odabrana svojstva u mehanici za materijalnu točku: položaj, brzinu, akceleraciju, odabrane primjere sila (sila teže, elastična sila, sila pritiska, sila napetosti, sila trenja), kinetičku energiju, količinu gibanja, rad i snagu"
+      },
+      {
+       "ishod": "Mjeriti tlak u tekućinama i plinovima",
+       "dobar": "Odrediti tlak u tekućinama i plinovima"
+      }
+     ]
+    },
+    {
+     "id": "fizikalne-velicine-i-mjerenja-siu2",
+     "naziv": "Električna mjerljiva svojstva i temperatura",
+     "csvet": 1,
+     "teme": [
+      "Električna svojstva tijela",
+      "Temperatura i aš vlažnost"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Mjeriti električni napon, električnu struju, električni otpor, električnu otpornost, rad i snagu električne struje",
+       "dobar": "Odrediti električni napon, električnu struju, električni otpor, električnu otpornost, rad i snagu električne struje"
+      },
+      {
+       "ishod": "Mjeriti temperaturu tijela i relativnu vlažnost te promjenu električnih i geometrijskih svojstava tijela uslijed promjene temperature i vlage",
+       "dobar": "Odrediti temperaturu tijela i relativnu vlažnost te promjenu električnih i geometrijskih svojstava tijela uslijed promjene temperature i vlage"
+      }
+     ]
+    },
+    {
+     "id": "fizikalne-velicine-i-mjerenja-siu3",
+     "naziv": "Mjerljiva svojstva zvuka i svjetlosti",
+     "csvet": 1,
+     "teme": [
+      "Odabrana svojstva zvuka",
+      "Odabrana svojstva svjetlosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Mjeriti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, intenzitet i razina zvuka)",
+       "dobar": "Odrediti odabrana svojstva zvuka (frekvencija, valna duljina, brzina, intenzitet i razina zvuka)"
+      },
+      {
+       "ishod": "Mjeriti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, intenzitet, svjetlosni tok)",
+       "dobar": "Odrediti odabrana svojstva svjetlosti (brzina, valna duljina, frekvencija, intenzitet, svjetlosni tok)"
+      },
+      {
+       "ishod": "Demonstrirati razlaganje i sastavljanje svjetlosti u boje kroz pokuse",
+       "dobar": "Objasniti razlaganje i sastavljanje svjetlosti u boje kroz pokuse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vrste-projekata",
+   "naziv": "Vrste projekata",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "vrste-projekata-siu1",
+     "naziv": "Sadržaj arhitektonske projektne dokumentacije",
+     "csvet": 1,
+     "teme": [
+      "Projektna dokumentacija",
+      "Idejni projekt",
+      "Glavni projekt",
+      "Izvedbeni projekt",
+      "Tipski projekt",
+      "Projekt uklanjanja građevine"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Koristiti se pravilnicima i propisima za izradu projektne dokumentacije",
+       "dobar": "Koristiti se pravilnicima i propisima za izradu projektne dokumentacije"
+      },
+      {
+       "ishod": "Odrediti svrhu i elemente idejnog projekta",
+       "dobar": "Odrediti svrhu i elemente idejnog projekta"
+      },
+      {
+       "ishod": "Odrediti svrhu i elemente glavnog projekta",
+       "dobar": "Odrediti svrhu i elemente glavnog projekta uz usporedbu s idejnim projektom"
+      },
+      {
+       "ishod": "Odrediti svrhu i elemente izvedbenog projekta",
+       "dobar": "Odrediti svrhu i elemente izvedbenog projekta uz usporedbu s idejnim i glavnim projektom"
+      },
+      {
+       "ishod": "Odrediti svrhu i elemente tipskog projekta",
+       "dobar": "Odrediti svrhu i elemente tipskog projekta"
+      },
+      {
+       "ishod": "Odrediti svrhu i elemente projekta uklanjanja građevine",
+       "dobar": "Odrediti svrhu i elemente projekta uklanjanja građevine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "razrada-nacrta-na-racunalu",
+   "naziv": "Razrada nacrta na računalu",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "razrada-nacrta-na-racunalu-siu1",
+     "naziv": "2D računalno crtanje građevina",
+     "csvet": 4,
+     "teme": [
+      "Tlocrt, presjek, pročelja, situacija - sadržaj nacrta",
+      "Primjena naredbi za crtanje (Draw)",
+      "Primjena naredbi za mijenjanje crteža (Modify)",
+      "Materijali i konstrukcije (primjena)",
+      "Kotiranje crteža prema pravilima struke",
+      "Opremanje nacrta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati idejni nacrt obiteljske kuće pomoću računalnog programa (tlocrte, presjek, pročelja, situacijski nacrt)",
+       "dobar": "Nacrtati idejni nacrt složenije obiteljske kuće (individualni zadatci) pomoću računalnog programa (tlocrte, presjek, pročelja, situacijski nacrt)"
+      },
+      {
+       "ishod": "Sastaviti idejne nacrte u elektronički zapis",
+       "dobar": "Sastaviti idejne nacrte u elektronički zapis"
+      },
+      {
+       "ishod": "Odabrati tip konstrukcije i materijale za elemente = kuće",
+       "dobar": "Odabrati tip konstrukcije i materijale za elemente kuće (individualni zadatci)"
+      },
+      {
+       "ishod": "Nacrtati glavni nacrt obiteljske kuće pomoću računalnog programa (tlocrte, presjeke i pročelja) =",
+       "dobar": "Nacrtati glavni nacrt složenije obiteljske kuće (individualni zadatci) pomoću računalnog programa (tlocrte, presjeke i pročelja)"
+      },
+      {
+       "ishod": "Sastaviti glavne nacrte u elektronički zapis",
+       "dobar": "Sastaviti glavne nacrte u elektronički zapis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arhitektura-i-umjetnost-starog-i-srednjeg-vijeka",
+   "naziv": "Arhitektura i umjetnost starog i srednjeg vijeka",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "arhitektura-i-umjetnost-starog-i-srednjeg-vijeka-siu1",
+     "naziv": "Arhitektura i umjetnost starog vijeka",
+     "csvet": 1,
+     "teme": [
+      "Uvod u likovnu umjetnost",
+      "Osnovni pojmovi u likovnom govoru",
+      "Kompozicija i promatranje likovnoga djela",
+      "Slikarstvo - elementi forme",
+      "Ikonografija i ikonologija",
+      "Perspektive",
+      "Kiparstvo",
+      "Arhitektura",
+      "Omjeri i proporcije",
+      "Urbanizam",
+      "Počeci likovnoga i arhitektonskoga stvaranja",
+      "Arhitektura i umjetnost starih civilizacija:",
+      "Egipat, Mezopotamija, američke civilizacije, Kreta i Mikena",
+      "Antička arhitektura i umjetnost: Grčka, helenizam, grčki lokaliteti na našoj obali, Etruščani, Rim, Rimska arhitektura na tlu Hrvatske"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati vrste i obilježja likovne umjetnosti",
+       "dobar": "Analizirati vrste i obilježja likovne umjetnosti iz usporedbu različitih razdoblja"
+      },
+      {
+       "ishod": "Opisati likovna i arhitektonska ostvarenja u prapovijesno doba i u vrijeme drevnih civilizacija",
+       "dobar": "Opisati likovna i arhitektonska ostvarenja u prapovijesno doba i u vrijeme drevnih civilizacija i navesti primjere"
+      },
+      {
+       "ishod": "Ustanoviti doprinos antičke arhitekture i umjetnosti",
+       "dobar": "Ustanoviti doprinos antičke arhitekture i umjetnosti i navesti primjere u Hrvatskoj"
+      },
+      {
+       "ishod": "Opisati likovna i arhitektonska ostvarenja antičke Grčke i Rima",
+       "dobar": "Opisati likovna i arhitektonska ostvarenja antičke Grčke i Rima kroz utvrđivanje razlika između njih"
+      },
+      {
+       "ishod": "Nacrtati grčke stilske redove",
+       "dobar": "Nacrtati grčke stilske redove uz opis dijelova"
+      }
+     ]
+    },
+    {
+     "id": "arhitektura-i-umjetnost-starog-i-srednjeg-vijeka-siu2",
+     "naziv": "Arhitektura i umjetnost srednjeg vijeka",
+     "csvet": 2,
+     "teme": [
+      "Ranokršćanska arhitektura i umjetnost",
+      "Bizant i islam",
+      "Predromanika",
+      "Romanika",
+      "Gotika",
+      "Romanika i gotika u Hrvatskoj"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati najznačajnija ostvarenja europske predromanike i starohrvatske umjetnosti",
+       "dobar": "iSkicirati i opisati najznačajnija ostvarenja europske predromanike i starohrvatske umjetnosti i opisati karakteristike"
+      },
+      {
+       "ishod": "Prepoznati likovni izraz i arhitekturu ranokršćanske,Prepoznati islamske i bizantske umjetnosti",
+       "dobar": "Prepoznati likovni izraz i arhitekturu ranokršćanske, islamske i jizantske umjetnosti uz međusobnu usporedbu"
+      },
+      {
+       "ishod": "Analizirati dijelove i konstruktivna obilježja romaničke arhitekture",
+       "dobar": "Analizirati dijelove i konstruktivna obilježja romaničke arhitekture i navesti primjere u Hrvatskoj"
+      },
+      {
+       "ishod": "Analizirati dijelove i konstruktivna obilježja gotičke arhitekture",
+       "dobar": "Analizirati dijelove i konstruktivna obilježja gotičke arhitekture na odgovarajućemu primjeru"
+      },
+      {
+       "ishod": "Prepoznati jezik kiparstva i slikarstva tog doba",
+       "dobar": "Prepoznati jezik kiparstva i slikarstva tog doba i povezanost s arhitekturom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prostorucno-crtanje",
+   "naziv": "Prostoručno crtanje",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "prostorucno-crtanje-siu1",
+     "naziv": "Crtanje i bojanje",
+     "csvet": 1,
+     "teme": [
+      "Elementi grafičkog predočavanja: točka, crta, boja, ploha",
+      "Kompozicija: teorija o kompoziciji crteža",
+      "Kompozicija pomoću točaka, linija, ploha",
+      "Boje: podjela, karakteristike, kontrasti, Oswaldov krug boja",
+      "Grafička i tonska modelacija",
+      "Kompozicija pomoću boja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati kompoziciju zadanih elemenata u ravnini",
+       "dobar": "Nacrtati složeniju kompoziciju zadanih elemenata u ravnini"
+      },
+      {
+       "ishod": "Nacrtati kompoziciju ravnih i zaobljenih geometrijskih tijela primjenom grafičke i tonske modelacije",
+       "dobar": "Nacrtati kompoziciju ravnih i zaobljenih geometrijskih tijela primjenom grafičke i tonske modelacije sa zadanom izvorom svjetla"
+      },
+      {
+       "ishod": "Objasniti značajke teorije boja",
+       "dobar": "Objasniti značajke teorije boja na primjeru"
+      },
+      {
+       "ishod": "Kreirati kompoziciju obojenih ploha primjenom teorije boja",
+       "dobar": "Kreirati kompoziciju obojenih ploha primjenom teorije boja u zadanom kontrastu"
+      }
+     ]
+    },
+    {
+     "id": "prostorucno-crtanje-siu2",
+     "naziv": "Crtanje perspektivnih prikaza građevina",
+     "csvet": 2,
+     "teme": [
+      "Perspektiva: frontalna, kutna",
+      "Perspektivni prikaz ravnih i zaobljenih geometrijskih tijela",
+      "Toniranje",
+      "Grafički prikaz vegetacije",
+      "Grafički prikaz ljudske figure u prostoru",
+      "Crtanje perspektivnog prikaza interijera i eksterijera",
+      "Crtanje pomoću viziranja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati složeni model primjenom tehnike viziranja =",
+       "dobar": "Nacrtati složeni model primjenom tehnike viziranja i toniranje"
+      },
+      {
+       "ishod": "Nacrtati promatrani prostor sukladno pravilima frontalne ili slobodne perspektive",
+       "dobar": "Nacrtati promatrani složeniji prostor sukladno pravilima frontalne ili slobodne perspektive"
+      },
+      {
+       "ishod": "Nacrtati zadanu prostornu situaciju sukladno pravilima frontalne ili slobodne perspektive",
+       "dobar": "Nacrtati zadanu složeniju prostornu situaciju sukladno pravilima frontalne ili slobodne perspektive"
+      },
+      {
+       "ishod": "Kreirati crtež zamišljenog interijera",
+       "dobar": "Kreirati crtež zamišljenog interijera i obojiti ili tonirati"
+      },
+      {
+       "ishod": "Nacrtati arhitekturu i urbani prostor sa stiliziranom vegetacijom ili siluetama osoba",
+       "dobar": "Nacrtati arhitekturu i urbani prostor (složeniji) sa stiliziranom vegetacijom i siluetama osoba"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nacrtna-geometrija",
+   "naziv": "Nacrtna geometrija",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "nacrtna-geometrija-siu1",
+     "naziv": "| Presjeci tijela ravninama",
+     "csvet": 2,
+     "teme": [
+      "Mongeov postupak",
+      "Dvocrtni postupak: tlocrt i nacrt",
+      "Projekcije točke, pravca, tragovi ravnine, probodište, presjek",
+      "Trocrtni postupak: tlocrt, nacrt i bokocrt",
+      "Prikazivanje tijela (prizma, piramida, valjak, stožac, kugla)",
+      "Probodište pravca i tijela",
+      "Presjek ravnine i tijela"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Konstruirati projekcije točke, pravca i kružnice u općoj ravnini",
+       "dobar": "Koristiti konstrukcijske metode za projekciju točke, pravca i kružnice u općoj ravnini"
+      },
+      {
+       "ishod": "Konstruirati projekcije i odrediti pravu veličinu lika u_ općoj ravnini",
+       "dobar": "Koristiti konstrukcijske metode za projekciju i određivanje prave veličinu lika u općoj ravnini"
+      },
+      {
+       "ishod": "Konstruirati geometrijska tijela s osnovicom u općoj ravnini",
+       "dobar": "Koristiti konstrukcijske metode predočavanja geometrijska tijela s osnovicom u općoj ravnini"
+      },
+      {
+       "ishod": "Konstruirati presjek tijela projicirajućom i općom ravninom",
+       "dobar": "Koristiti konstrukcijske metode presijecanja tijela projicirajućom i općom ravninom"
+      }
+     ]
+    },
+    {
+     "id": "nacrtna-geometrija-siu2",
+     "naziv": "Primjena nacrtne geometrije u graditeljstvu",
+     "csvet": 2,
+     "teme": [
+      "Temeljni pojmovi i pravila perspektive",
+      "Perspektiva s jednim nedogledom",
+      "Perspektiva s dva nedogleda",
+      "Perspektiva s tri nedogleda",
+      "Refleksija/zrcaljenje",
+      "Sjene tijela u perspektivi",
+      "Aksonometrija, kosa projekcija",
+      "Primjena CAD-a i drugih softvera u dinamičkoj vizualizaciji"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Konstruirati krovove jednostavnog i složenog tlocrta",
+       "dobar": "Kreirati karakteristične tipove krovova od jednostavnijeg do složenijeg tlocrta"
+      },
+      {
+       "ishod": "Konstruirati aksonometriju građevine",
+       "dobar": "Kreirati prikaz konstrukcije građevine u kosoj aksonometriji"
+      },
+      {
+       "ishod": "Konstruirati centralnu projekciju interijera i eksterijera građevine",
+       "dobar": "Kreirati centralnu projekciju interijera i eksterijera građevine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "betonski-i-zidarski-radovi-na-gradilistu",
+   "naziv": "Betonski i zidarski radovi na gradilištu",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "betonski-i-zidarski-radovi-na-gradilistu-siu1",
+     "naziv": "Tehnologija izvođenja zidarskih radova u graditeljstvu",
+     "csvet": 2,
+     "teme": [
+      "Izvođenje zidarskih radova",
+      "Strojevi, oprema, alati i pribor za izvođenje zidarskih radova",
+      "Građevinske norme za zidarskih radova",
+      "Građevinski dnevnik"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti radove koji pripadaju skupini zidarskih radova u skladu s normama u graditeljstvu",
+       "dobar": "Analizirati radove koji pripadaju skupini radova za izvođenje zidarskih radova u skladu s normama u graditeljstvu, te objasniti način rada s građevinskim normama."
+      },
+      {
+       "ishod": "Identificirati čimbenike važne za odabir tehnologije izvođenja zidarskih radova",
+       "dobar": "Klasificirati čimbenike važne za odabir tehnologije izvođenja zidarskih radova"
+      },
+      {
+       "ishod": "Opisati strojeve, opremu, alate i pribor za izvođenje zidarskih radova",
+       "dobar": "Usporediti strojeve, opremu, alate i pribor za izvođenje zidarskih radova"
+      },
+      {
+       "ishod": "Opisati privremene tehničke konstrukcije potrebne za izvođenje zidarskih radova",
+       "dobar": "Skicirati privremene tehničke konstrukcije potrebne za izvođenje zidarskih radova"
+      },
+      {
+       "ishod": "Izračunati količinu jednostavnih zidarskih radova na zadanom primjeru koristeći normative u graditeljstvu",
+       "dobar": "Izračunati količinu svih zidarskih radova na zadanom primjeru koristeći normative u graditeljstvu"
+      },
+      {
+       "ishod": "Ispuniti predložak građevinskog dnevnika za svaki = dan proveden na gradilištu",
+       "dobar": "Komentirati predložak građevinskog dnevnika za svaki dan proveden na gradilištu"
+      },
+      {
+       "ishod": "Izraditi obračun izvedenih radova na gradilištu",
+       "dobar": "Prezentirati obračun izvedenih radova na gradilištu"
+      },
+      {
+       "ishod": "Prikupiti i arhivirati izjave o svojstvima ugrađenih proizvoda:",
+       "dobar": "Usporediti svojstva različitih proizvoda"
+      },
+      {
+       "ishod": "zadovoljavajuće",
+       "dobar": "dobro"
+      },
+      {
+       "ishod": "Navesti radove koji pripadaju skupini radova za izvođenje zidarskih radova u skladu s normama u graditeljstvu",
+       "dobar": "Navesti najvažnije radove koji pripadaju skupini radova za izvođenje zidarskih radova u skladu s normama u graditeljstvu"
+      },
+      {
+       "ishod": "Odrediti čimbenike važne za odabir tehnologije izvođenja zidarskih radova",
+       "dobar": "Odrediti najvažnije čimbenike važne za odabir tehnologije izvođenja zidarskih radova"
+      },
+      {
+       "ishod": "Opisati strojeve, opremu, alate i pribor za izvođenje zidarskih radova",
+       "dobar": "Opisati najvažnije strojeve, opremu, alate i pribor za izvođenje zidarskih radova"
+      },
+      {
+       "ishod": "Izračunati količinu zidarskih radova na zadanom primjeru koristeći normative u graditeljstvu",
+       "dobar": "Izračunati količinu zidarskih radova na zadanom primjeru koristeći normative u graditeljstvu s manjim pogreškama uz pomoć nastavnika"
+      },
+      {
+       "ishod": "Ispuniti predložak građevinskog dnevnika za svaki dan proveden na gradilištu",
+       "dobar": "Ispuniti predložak građevinskog dnevnika za svaki dan proveden na radilištu uz veću pomoć nastavnika"
+      }
+     ]
+    },
+    {
+     "id": "betonski-i-zidarski-radovi-na-gradilistu-siu2",
+     "naziv": "Tehnologija izvođenja betonskih i AB konstrukcija u graditeljstvu",
+     "csvet": 3,
+     "teme": [
+      "Izvođenje betonskih i AB konstrukcija",
+      "Građevinske norme za betonske radove",
+      "Građevinski dnevnik",
+      "Uzimanje uzoraka betona"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti radove koji pripadaju skupini radova za izvođenje betonskih i AB konstrukcija u skladu s normama u graditeljstvu",
+       "dobar": "Navesti radove koji pripadaju skupini radova za izvođenje betonskih i AB konstrukcija u skladu s normama u graditeljstvu te znati objasniti način rada s građevinskim normama."
+      },
+      {
+       "ishod": "Odrediti čimbenike važne za odabir tehnologije izvođenja betonskih i AB konstrukcija",
+       "dobar": "Samostalno odrediti i analizirati čimbenike važne za odabir tehnologije izvođenja betonskih i AB konstrukcija"
+      },
+      {
+       "ishod": "Opisati strojeve, opremu, alate i pribor za izvođenje betonskih i AB konstrukcija",
+       "dobar": "Samostalno opisati, analizirati i predvidjeti strojeve, opremu, alate i pribor za izvođenje betonskih i AB konstrukcija"
+      },
+      {
+       "ishod": "Izračunati količinu tesarskih, betonskih i armiračkih radova na zadanom primjeru koristeći normative u graditeljstvu",
+       "dobar": "Samostalno izračunati količinu tesarskih, betonskih i armiračkih radova na zadanom primjeru koristeći i analizirajući normative u graditeljstvu"
+      },
+      {
+       "ishod": "Izraditi tehnološku kartu izvođenja AB konstrukcije prema zadatku",
+       "dobar": "Samostalno izraditi, predvidjeti i preporučiti tehnološku kartu izvođenja AB konstrukcije prema zadatku"
+      },
+      {
+       "ishod": "Ispuniti predložak građevinskog dnevnika za svaki dan proveden na gradilištu",
+       "dobar": "Samostalno ispuniti i kritički prosuditi predložak građevinskog dnevnika za svaki dan proveden na radilištu"
+      },
+      {
+       "ishod": "Uzeti uzorke svježeg betona za ispitivanje zadovoljavajuće",
+       "dobar": "Uzeti uzorke svježeg betona za ispitivanje te odrediti mjesto uzimanja uzorka. dobro"
+      },
+      {
+       "ishod": "Navesti radove koji pripadaju skupini radova za izvođenje betonskih i AB konstrukcija u skladu s normama u graditeljstvu",
+       "dobar": "Navesti najvažnije radove koji pripadaju skupini radova za izvođenje betonskih i AB konstrukcija u skladu s normama u graditeljstvu"
+      },
+      {
+       "ishod": "Odrediti čimbenike važne za odabir tehnologije izvođenja betonskih i AB konstrukcija",
+       "dobar": "Odrediti najvažnije čimbenike važne za odabir tehnologije izvođenja betonskih i AB konstrukcija"
+      },
+      {
+       "ishod": "Opisati strojeve, opremu, alate i pribor za izvođenje betonskih i AB konstrukcija",
+       "dobar": "Opisati najvažnije strojeve, opremu, alate i pribor za izvođenje betonskih i AB konstrukcija"
+      },
+      {
+       "ishod": "Izračunati količinu tesarskih, betonskih i armiračkih radova na zadanom primjeru koristeći normative u graditeljstvu",
+       "dobar": "Izračunati količinu tesarskih, betonskih i armiračkih radova na zadanom primjeru koristeći normative u graditeljstvu s manjim pogreškama uz pomoć nastavnika"
+      },
+      {
+       "ishod": "Izraditi tehnološku kartu izvođenja AB konstrukcije prema zadatku",
+       "dobar": "Izraditi tehnološku kartu izvođenja AB konstrukcije prema zadatku uz veću pomoć nastavnika"
+      },
+      {
+       "ishod": "Ispuniti predložak građevinskog dnevnika za svaki dan proveden na gradilištu",
+       "dobar": "Ispuniti predložak građevinskog dnevnika za svaki dan proveden na gradilištu uz veću pomoć nastavnika"
+      },
+      {
+       "ishod": "Uzeti uzorke svježeg betona za ispitivanje",
+       "dobar": "Uzeti uzorke svježeg betona za ispitivanje uz veću pomoć nastavnika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arhitektonske-konstrukcije",
+   "naziv": "Arhitektonske konstrukcije",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "arhitektonske-konstrukcije-siu1",
+     "naziv": "Međukatne konstrukcije",
+     "csvet": 3,
+     "teme": [
+      "Monolitne MK (ravne ploče, ploče s gredama)",
+      "Polumontažne MK (razni tipovi)",
+      "Montažne MK (razni tipovi)",
+      "Podovi “",
+      "Slojevi poda, plivajući pod",
+      "Stropovi",
+      "Tlocrti, presjeci i detalji različitih MK-a"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati međukatne konstrukcije s obzirom na način izvođenja",
+       "dobar": "Razlikovati međukatne konstrukcije s obzirom na način izvođenja te ih usporediti"
+      },
+      {
+       "ishod": "Raščlaniti međukatne konstrukcije na osnovne elemente",
+       "dobar": "Raščlaniti međukatne konstrukcije na osnovne elemente uz prijedlog materijala izrade svakog"
+      },
+      {
+       "ishod": "Odrediti materijale za izvođenje različitih međukatnih konstrukcija",
+       "dobar": "Odrediti materijale za izvođenje različitih međukatnih konstrukcija za zadani prostor"
+      },
+      {
+       "ishod": "Odrediti dimenzije elemenata međukatnih konstrukcija",
+       "dobar": "Odrediti dimenzije elemenata različitih vrsta međukatnih konstrukcija"
+      },
+      {
+       "ishod": "Nacrtati tlocrte i presjeke različitih međukatnih konstrukcija",
+       "dobar": "Nacrtati tlocrte i presjeke različitih međukatnih konstrukcija na složenijem zadatku"
+      }
+     ]
+    },
+    {
+     "id": "arhitektonske-konstrukcije-siu2",
+     "naziv": "Vertikalne komunikacije",
+     "csvet": 2,
+     "teme": [
+      "Podjela vertikalnih komunikacija",
+      "Vrste stubišta (prema obliku, broju krakova, materijalu, načinu izvedbe)",
+      "Elementi stubišta",
+      "Propisi za stubišta",
+      "Dimenzioniranje stubišta",
+      "Obloge stubišta",
+      "Armirano-betonska stubišta",
+      "Drvena stubišta",
+      "Grafički prikaz stubišta kroz tlocrte, presjeke i detalje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati vrste vertikalnih komunikacija",
+       "dobar": "Usporediti vrste vertikalnih komunikacija uz skiciranje"
+      },
+      {
+       "ishod": "Razlikovati vrste stubišta prema načinu izvođenja, materijalu i obliku",
+       "dobar": "Razlikovati vrste stubišta prema načinu izvođenja, materijalu i obliku (pronaći primjere za svaku vrstu)"
+      },
+      {
+       "ishod": "Raščlaniti stubišta na osnovne elemente",
+       "dobar": "Objasniti osnovne elemente stubišta"
+      },
+      {
+       "ishod": "Dimenzionirati elemente stubišta",
+       "dobar": "Dimenzionirati elemente stubišta zadane zgrade"
+      },
+      {
+       "ishod": "Grafički prikazati različite vrste stubišta kroz tlocrte i presjek",
+       "dobar": "Grafički prikazati različite vrste stubišta kroz tlocrte, presjek i detalje"
+      }
+     ]
+    },
+    {
+     "id": "arhitektonske-konstrukcije-siu3",
+     "naziv": "Ravni krovovi",
+     "csvet": 1,
+     "teme": [
+      "Podjela krovova",
+      "Osnovne karakteristike ravnih krovova",
+      "Vrste ravnih krovova (prohodni i neprohodni krovovi)",
+      "Ventilirani i neventilirani krov, obrnuti krov",
+      "Slojevi ravnog krova i njihova funkcija",
+      "Presjeci i detalji različitih krovova",
+      "Načini odvodnje vode, proračun pada krova"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste ravnih krovova",
+       "dobar": "Razlikovati i usporediti vrste ravnih krovova"
+      },
+      {
+       "ishod": "Raščlaniti ravne krovove na osnovne elemente i odrediti materijale za njihovu izvedbu",
+       "dobar": "Prezentirati osnovne elemente ravnih krovova i odrediti materijale za njihovu izvedbu"
+      },
+      {
+       "ishod": "Dimenzionirati elemente ravnih krovova",
+       "dobar": "Dimenzionirati elemente ravnih krovova uz skiciranje"
+      },
+      {
+       "ishod": "Nacrtati presjeke kroz različite ravne krovne sustave",
+       "dobar": "Nacrtati presjek kroz ravni krovni sustav na zadanoj zgradi"
+      },
+      {
+       "ishod": "Riješiti odvodnju ravnih krovova",
+       "dobar": "Riješiti odvodnju ravnog krova na zadanoj shemi zgrade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nosive-konstrukcije",
+   "naziv": "Nosive konstrukcije",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "nosive-konstrukcije-siu1",
+     "naziv": "Osnove građevinske statike",
+     "csvet": 2,
+     "teme": [
+      "Nosači",
+      "Ležajevi",
+      "Opterećenja",
+      "Ležajne reakcije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razmotriti vrste nosača i njihove oslonce",
+       "dobar": "Opisati vrste nosača prema obliku"
+      },
+      {
+       "ishod": "Razlikovati vrste opterećenja nosača",
+       "dobar": "Objasniti vrste opterećenja prema učestalosti"
+      },
+      {
+       "ishod": "Pretpostaviti i odrediti reaktivne sile u osloncima nosača s ravnom i izlomljenom osi",
+       "dobar": "Odrediti reaktivne sile u osloncima nosača s ravnom i izlomljenom osi analitički i grafički"
+      },
+      {
+       "ishod": "Rješavati statički određen gredni nosač i odrediti unutarnje sile u nosaču",
+       "dobar": "Analizirati statički određen gredni nosač sa kontinuiranim opterećenjem i kombiniranim opterećenjem te odrediti unutarnje sile u nosaču"
+      }
+     ]
+    },
+    {
+     "id": "nosive-konstrukcije-siu2",
+     "naziv": "Unutarnje sile",
+     "csvet": 3,
+     "teme": [
+      "Nosač opterećen koncentriranim silama",
+      "Nosač opterećen kontinuiranim opterećenjem",
+      "Nosač opterećen kombiniranim opterećenjem",
+      "Gerberov nosač"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razmotriti statički određene i neodređene nosače",
+       "dobar": "Opisati razlike statički određenih i neodređenih sustava"
+      },
+      {
+       "ishod": "Odrediti zakonitosti uzdužnih i poprečnih unutarnjih sila",
+       "dobar": "Primijeniti zakonitosti uzdužnih i poprečnih unutarnjih sila"
+      },
+      {
+       "ishod": "Analizirati zakonitosti momenata sila",
+       "dobar": "Primijeniti zakonitosti momenta sile"
+      },
+      {
+       "ishod": "Nacrtati dijagrame unutarnjih sila u nosaču",
+       "dobar": "Nacrtati u mjerilu dijagrame unutarnjih sila sa potrebnim konstrukcijama 3 parabole"
+      },
+      {
+       "ishod": "zadovoljavajuće",
+       "dobar": "dobro"
+      },
+      {
+       "ishod": "Analiza opterećenja",
+       "dobar": "Odrediti sve vanjske sile na nosaču uz pomoć nastavnika"
+      },
+      {
+       "ishod": "Odrediti reakcije",
+       "dobar": "Odrediti reakcije slobodno položenih nosača opterećenih koncentriranim silama uz pomoć nastavnika ili učenika u timu"
+      },
+      {
+       "ishod": "Odrediti poprečne sile",
+       "dobar": "Odrediti poprečne sile u presjecima slobodno položenih nosača opterećenih koncentriranim silama uz pomoć nastavnika ili učenika u timu"
+      },
+      {
+       "ishod": "Odrediti momente sile",
+       "dobar": "Odrediti momente sile u presjecima slobodno položenih nosača opterećenih oncentriranim silama uz pomoć nastavnika ili učenika u timu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-mehanike-i-materijalne-tocke",
+   "naziv": "Osnove mehanike i materijalne točke",
+   "razred": 2,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "osnove-mehanike-i-materijalne-tocke-siu1",
+     "naziv": "Uvod u kinematiku",
+     "csvet": 1,
+     "teme": [
+      "Jednoliko gibanje po pravcu",
+      "Pravocrtna gibanja sa stalnom akceleracijom",
+      "Složena gibanja",
+      "Jednoliko gibanje po kružnici"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički",
+       "dobar": "Analizirati jednoliko, jednoliko ubrzano i jednoliko usporeno pravocrtno gibanje, algebarski i grafički"
+      },
+      {
+       "ishod": "Grafički prikazati nejednoliko pravocrtno gibanje",
+       "dobar": "Grafički analizirati nejednoliko pravocrtno gibanje"
+      },
+      {
+       "ishod": "Povezati slobodni pad s jednoliko ubrzanim gibanjem",
+       "dobar": "Primijeniti jednoliko ubrzano gibanje na slobodni pad"
+      },
+      {
+       "ishod": "Objasniti gibanje složeno od dva jednolika gibanja",
+       "dobar": "Analizirati gibanje složeno od dva jednolika gibanja"
+      },
+      {
+       "ishod": "Opisati vertikalni i horizontalni hitac",
+       "dobar": "Primijeniti vertikalni i horizontalni hitac"
+      },
+      {
+       "ishod": "Opisati jednoliko gibanje po kružnici",
+       "dobar": "Objasniti jednoliko gibanje po kružnici"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-i-materijalne-tocke-siu2",
+     "naziv": "Uvod u dinamiku",
+     "csvet": 1,
+     "teme": [
+      "Newtonovi zakoni gibanja",
+      "Primjeri sila",
+      "Zbrajanje i rastavljanje sila",
+      "Referentni sustavi",
+      "Impuls sile, količina gibanja i očuvanje količine gibanja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Iskazati Newtonove zakone gibanja",
+       "dobar": "Primijeniti Newtonove zakone gibanja"
+      },
+      {
+       "ishod": "Opisati silu težu, elastičnu silu, reakciju podloge, napetost niti, silu trenja te pojam centripetalne sile",
+       "dobar": "Odrediti iznos sile teže, elastične sile, reakcije podloge, napetosti niti, sile trenja i centripetalne sile"
+      },
+      {
+       "ishod": "Zbrojiti sile i rastaviti silu na dvije komponente",
+       "dobar": "Odrediti rezultantnu silu i komponente sile"
+      },
+      {
+       "ishod": "Objasniti inercijski, akcelerirani sustav i inercijsku silu",
+       "dobar": "Razlikovati inercijski i akcelerirani sustav, uz određivanje inercijske sile u primjerima"
+      },
+      {
+       "ishod": "Opisati impuls sile te kako se određuje računski i grafički iz (F, t) grafa",
+       "dobar": "Odrediti impuls sile, računski i grafički iz (F, £) grafa"
+      },
+      {
+       "ishod": "Navesti količinu gibanja i vezu impulsa sile i promjene količine gibanja",
+       "dobar": "Analizirati količinu gibanja i vezu impulsa sile i promjene količine gibanja"
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja količine gibanja",
+       "dobar": "Primijeniti zakon očuvanja količine gibanja"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-i-materijalne-tocke-siu3",
+     "naziv": "Rad, energija i snaga",
+     "csvet": 1,
+     "teme": [
+      "Rad sile",
+      "Kinetička energija",
+      "Gravitacijska potencijalna energija i elastična potencijalna energija",
+      "Zakon očuvanja energije",
+      "Snaga i korisnost"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati rad sile, odrediti rad računski i grafički iz (F, s) grafa te vezu rada i energije",
+       "dobar": "Odrediti rad sile, računski i grafički iz (F, s) grafa te promjenu energije tijela radom"
+      },
+      {
+       "ishod": "Iskazati kinetičku energiju",
+       "dobar": "Analizirati kinetičku energiju"
+      },
+      {
+       "ishod": "Iskazati gravitacijsku potencijalnu i elastičnu potencijalnu energiju",
+       "dobar": "Analizirati gravitacijsku potencijalnu i elastičnu potencijalnu energiju"
+      },
+      {
+       "ishod": "Objasniti snagu i korisnost",
+       "dobar": "Primijeniti snagu i korisnost"
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja energije",
+       "dobar": "Primijeniti zakon očuvanja energije"
+      }
+     ]
+    },
+    {
+     "id": "osnove-mehanike-i-materijalne-tocke-siu4",
+     "naziv": "Gravitacija",
+     "csvet": 1,
+     "teme": [],
+     "ishodi": [
+      {
+       "ishod": "Opisati Newtonov zakon gravitacije",
+       "dobar": "Primijeniti Newtonov zakon gravitacije"
+      },
+      {
+       "ishod": "Iskazati Keplerove zakone",
+       "dobar": "Primijeniti Keplerove zakone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "razrada-arhitektonske-projektne-dokumentacije",
+   "naziv": "Razrada arhitektonske projektne dokumentacije",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 8,
+   "siu": [
+    {
+     "id": "razrada-arhitektonske-projektne-dokumentacije-siu1",
+     "naziv": "Osnove 3D računalnog crtanja u graditeljstvu",
+     "csvet": 2,
+     "teme": [
+      "Priprema sučelja za crtanje 3D modela građevina u računalnom programu",
+      "Osnovne naredbe za crtanje 3D modela",
+      "Pripremanje 2D nacrta kao podloge za izradu 3D modela",
+      "3D modeliranje osnovnih dijelova građevine",
+      "3D modeliranje detalja građevine",
+      "Kotiranje 3D modela građevine",
+      "Generiranje 3D modela",
+      "Priprema za ispis"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Pripremiti osnovne korisničke postavke u računalnom programu",
+       "dobar": "Pripremiti složenije korisničke postavke u računalnom programu"
+      },
+      {
+       "ishod": "Koristiti osnovne naredbe za izradu 3D modela u računalnom programu",
+       "dobar": "Koristiti složene naredbe za izradu 3D modela u računalnom programu"
+      },
+      {
+       "ishod": "Izraditi slojeve (layere) potrebne za izradu 3D modela građevine",
+       "dobar": "Izraditi slojeve (layere) potrebne za izradu 3D modela građevine"
+      },
+      {
+       "ishod": "Koristiti biblioteku opreme u izradi 3D modela građevine",
+       "dobar": "Koristiti biblioteku opreme u izradi 3D modela građevine"
+      },
+      {
+       "ishod": "Prilagoditi stil kotiranja i kotirati 3D model prema graditeljskim standardima",
+       "dobar": "Prilagoditi stil kotiranja i kotirati 3D model prema graditeljskim standardima"
+      },
+      {
+       "ishod": "Generirati i ispisati nacrte zadanog 3D modela",
+       "dobar": "Generirati i ispisati nacrte zadanog 3D modela"
+      }
+     ]
+    },
+    {
+     "id": "razrada-arhitektonske-projektne-dokumentacije-siu2",
+     "naziv": "Razrada projektne dokumentacije - idejni projekt",
+     "csvet": 1,
+     "teme": [
+      "BIM modeliranje",
+      "Tlocrt, presjek, pročelja, situacija - sadržaj nacrta na razini idejnog projekta",
+      "Primjena naredbi za crtanje",
+      "Primjena naredbi za mijenjanje crteža",
+      "Kotiranje crteža prema pravilima struke",
+      "Priprema nacrta za spremanje u elektronički zapis"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi BIM model obiteljske kuće prema predlošku na razini idejnog arhitektonskog projekta",
+       "dobar": "Izraditi složeniji BIM model obiteljske kuće prema predlošku na razini idejnog arhitektonskog projekta"
+      },
+      {
+       "ishod": "Generirati tlocrte, presjek i pročelja kuće iz BIM = modela",
+       "dobar": "Generirati tlocrte, presjek i pročelja kuće iz BIM modela"
+      },
+      {
+       "ishod": "Pripremiti nacrte za idejni projekt",
+       "dobar": "Pripremiti nacrte za idejni projekt"
+      },
+      {
+       "ishod": "Izraditi tekstualne dijelove idejnog projekta",
+       "dobar": "Izraditi tekstualne dijelove idejnog projekta"
+      },
+      {
+       "ishod": "Pretvoriti tekstualne i grafičke dijelove idejnog projekta u elektronički zapis",
+       "dobar": "Pretvoriti tekstualne i grafičke dijelove idejnog projekta u elektronički zapis"
+      },
+      {
+       "ishod": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis idejnog projekta",
+       "dobar": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis idejnog projekta"
+      }
+     ]
+    },
+    {
+     "id": "razrada-arhitektonske-projektne-dokumentacije-siu3",
+     "naziv": "Razrada projektne dokumentacije - glavni projekt",
+     "csvet": 3,
+     "teme": [
+      "BIM modeliranje",
+      "Tlocrt, presjek, pročelja, situacija - sadržaj nacrta na razini glavnoga projekta",
+      "Primjena naredbi za crtanje",
+      "Primjena naredbi za mijenjanje crteža",
+      "Primjena različitih materijala i vrste konstrukcija",
+      "Kotiranje crteža prema pravilima struke",
+      "Priprema nacrta za spremanje u elektronički zapis"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odabrati tip konstrukcije i materijale za izradu osnovnih elemenata kuće",
+       "dobar": "Odabrati više tipova konstrukcije i materijala za izradu osnovnih elemenata kuće"
+      },
+      {
+       "ishod": "Razraditi BIM model obiteljske kuće na razini glavnog arhitektonskog projekta",
+       "dobar": "Razraditi BIM model obiteljske kuće na razini glavnog arhitektonskog projekta"
+      },
+      {
+       "ishod": "Generirati tlocrte, presjek i pročelja kuće iz BIM modela",
+       "dobar": "Generirati tlocrte, presjek i pročelja kuće iz BIM modela"
+      },
+      {
+       "ishod": "Pripremiti nacrte za glavni projekt",
+       "dobar": "Pripremiti nacrte za glavni projekt"
+      },
+      {
+       "ishod": "Izraditi tekstualne dijelove glavnog projekta",
+       "dobar": "Izraditi tekstualne dijelove glavnog projekta"
+      },
+      {
+       "ishod": "Pretvoriti tekstualne i grafičke dijelove glavnog projekta u elektronički zapis",
+       "dobar": "Pretvoriti tekstualne i grafičke dijelove glavnog projekta u elektronički zapis"
+      }
+     ]
+    },
+    {
+     "id": "razrada-arhitektonske-projektne-dokumentacije-siu4",
+     "naziv": "Razrada projektne dokumentacije - izvedbeni projekt",
+     "csvet": 2,
+     "teme": [
+      "BIM modeliranje cijele građevine",
+      "BIM modeliranje detalja građevine",
+      "Generiranje oplatnih planova",
+      "Primjena naredbi za crtanje",
+      "Primjena naredbi za mijenjanje crteža",
+      "Tlocrt, presjek, pročelja, situacija - sadržaj nacrta na razini izvedbenog projekta",
+      "Kotiranje crteža prema pravilima struke",
+      "Tehnički opis projekta na razini izvedbenog projekta",
+      "Priprema nacrta i tekstualnih dijelova za spremanje u elektronički zapis"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razraditi BIM model obiteljske kuće na razini izvedbenog arhitektonskog projekta",
+       "dobar": "Razraditi BIM model složenije obiteljske kuće na razini izvedbenog arhitektonskog projekta"
+      },
+      {
+       "ishod": "Generirati tlocrte, presjek i pročelja kuće iz BIM modela",
+       "dobar": "Generirati tlocrte, presjek i pročelja kuće iz BIM modela"
+      },
+      {
+       "ishod": "Izraditi planove oplate za obiteljsku kuću",
+       "dobar": "Izraditi planove oplate za složeniju obiteljsku kuću"
+      },
+      {
+       "ishod": "Izraditi detaljne nacrte za obiteljsku kuću",
+       "dobar": "Izraditi detaljne nacrte za obiteljsku kuću"
+      },
+      {
+       "ishod": "Pripremiti nacrte za izvedbeni projekt",
+       "dobar": "Pripremiti nacrte za izvedbeni projekt"
+      },
+      {
+       "ishod": "Generirati i ispisati nacrte zadanog 3D modela",
+       "dobar": "Generirati i ispisati nacrte zadanog 3D modela"
+      },
+      {
+       "ishod": "Izraditi tekstualne dijelove izvedbenog projekta =",
+       "dobar": "Izraditi tekstualne dijelove izvedbenog projekta"
+      },
+      {
+       "ishod": "Pretvoriti tekstualne dijelove i grafičke dijelove izvedbenog projekta u elektronički zapis",
+       "dobar": "Pretvoriti tekstualne dijelove i grafičke dijelove izvedbenog projekta u elektronički zapis"
+      },
+      {
+       "ishod": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis izvedbenog projekta",
+       "dobar": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis izvedbenog projekta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "otpornost-gradiva",
+   "naziv": "Otpornost gradiva",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "otpornost-gradiva-siu1",
+     "naziv": "Analiza naprezanja i deformacija",
+     "csvet": 4,
+     "teme": [
+      "Naprezanje i deformacije",
+      "Hookov zakon",
+      "Mehaničke vlastitosti osnovnih gradiva u graditeljstvu",
+      "Osno opterećeni nosivi sklopovi",
+      "Geometrijski podatci poprečnoga presjeka",
+      "Nosivi sklopovi opterećeni okomito na svoju os"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Definirati i objasniti pojmove vezane uz naprezanje i deformacije elemenata konstrukcije",
+       "dobar": "Analizirati, povezati i valorizirati pojmove vezane uz naprezanje i deformacije elemenata konstrukcije"
+      },
+      {
+       "ishod": "Odrediti dimenzije štapova opterećenih na tlak i vlak",
+       "dobar": "Kombinirati i usporediti dimenzije štapova opterećenih na vlak i na tlak s izvijanjem ili bez izvijanja"
+      },
+      {
+       "ishod": "Odrediti geometrijske karakteristike poprečnog presjeka elementa konstrukcije",
+       "dobar": "Izraditi i analizirati geometrijske karakteristike poprečnog presjeka elementa konstrukcije"
+      },
+      {
+       "ishod": "Odrediti naprezanja i deformacije nosača opterećenih na savijanje",
+       "dobar": "Odrediti naprezanja i deformacije, analizirati i usporediti jednostavne nosače opterećene na savijanje"
+      },
+      {
+       "ishod": "Upotrebljavati tablice za određivanje karakteristika = materijala i poprečnih presjeka elemenata",
+       "dobar": "Upotrebljavati tablice za određivanje karakteristika materijala i poprečnih presjeka elemenata te uspoređivanje različitih rezultata."
+      },
+      {
+       "ishod": "Interpretirati razlike između radnog i proračunskog dijagrama naprezanja i deformacije",
+       "dobar": "Analizirati i uspoređivati razlike između radnog i proračunskog dijagrama naprezanja i deformacije"
+      },
+      {
+       "ishod": "Objasniti Hookov zakon",
+       "dobar": "Analizirati Hookov zakon s karakterističnim točkama"
+      },
+      {
+       "ishod": "zadovoljavajuće",
+       "dobar": "dobro"
+      },
+      {
+       "ishod": "Definirati i objasniti pojmove vezane uz naprezanje i deformacije elemenata konstrukcije",
+       "dobar": "Definirati i objasniti elementarne pojmove vezane uz naprezanje i deformacije elemenata konstrukcije uz pomoć nastavnika"
+      },
+      {
+       "ishod": "Odrediti dimenzije štapova opterećenih na tlak i vlak",
+       "dobar": "Odrediti dimenzije štapova opterećenih na vlak uz pomoć nastavnika"
+      },
+      {
+       "ishod": "Odrediti geometrijske karakteristike poprečnog presjeka elementa konstrukcije",
+       "dobar": "Odrediti geometrijske karakteristike najjednostavnijih poprečnih presjeka elementa konstrukcije uz pomoć nastavnika"
+      },
+      {
+       "ishod": "Odrediti naprezanja i deformacije nosača opterećenih na savijanje",
+       "dobar": "Odrediti naprezanja i deformacije slobodno položenih nosača opterećenih na savijanje uz pomoć nastavnika ili učenika u timu"
+      },
+      {
+       "ishod": "Upotrebljavati tablice za određivanje karakteristika materijala i poprečnih presjeka elemenata",
+       "dobar": "Upotrebljavati tablice za određivanje karakteristika materijala i poprečnih presjeka elemenata uz pomoć nastavnika ili učenika u timu"
+      },
+      {
+       "ishod": "Interpretirati razlike između radnogi proračunskog dijagrama naprezanja i deformacije",
+       "dobar": "Poznavati radni proračunski dijagram naprezanja i deformacija"
+      },
+      {
+       "ishod": "Objasniti Hookov zakon",
+       "dobar": "Objasniti Hookov zakon uz pomoć nastavnika"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krovne-konstrukcije",
+   "naziv": "Krovne konstrukcije",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "krovne-konstrukcije-siu1",
+     "naziv": "Krovišta",
+     "csvet": 3,
+     "teme": [
+      "Vrste konstrukcija kosih krovova",
+      "Materijali i povezivanja pojedinih dijelova konstrukcije (detalji)",
+      "Tlocrt, presjek nacrta",
+      "Načini odvodnje s kosog krova",
+      "Rješavanje odvodnje s kosog krova"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati vrste kosih krovova",
+       "dobar": "Razlikovati vrste složenijih kosih krovova"
+      },
+      {
+       "ishod": "Raščlaniti kose krovne konstrukcije na elemente i odrediti materijale za njihovu izvedbu",
+       "dobar": "Raščlaniti kose krovne konstrukcije na elemente, objasniti njihovo međusobno povezivanje i odrediti materijale za njihovu izvedbu"
+      },
+      {
+       "ishod": "Odrediti dimenzije elemenata kosih krovnih konstrukcija",
+       "dobar": "Odrediti dimenzije elemenata kosih krovnih konstrukcija"
+      },
+      {
+       "ishod": "Izraditi grafički prikaz krovne konstrukcije",
+       "dobar": "Izraditi grafički prikaz krovne konstrukcije"
+      },
+      {
+       "ishod": "Riješiti odvodnju kosih krovova",
+       "dobar": "Riješiti odvodnju kosih krovova"
+      },
+      {
+       "ishod": "Razlikovati vrste dimnjaka s obzirom na način izvođenja i materijale od kojih se izvode",
+       "dobar": "Razlikovati vrste dimnjaka s obzirom na način izvođenja i materijale od kojih se izvode"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "otvori-u-zgradama",
+   "naziv": "Otvori u zgradama",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "otvori-u-zgradama-siu1",
+     "naziv": "Konstrukcije za zatvaranje otvora",
+     "csvet": 1,
+     "teme": [
+      "Vrste konstrukcija za zatvaranje otvora",
+      "Oblici prozora prema obliku i načinu otvaranja",
+      "Vrste ugradnje prozora",
+      "Oblici vrata prema obliku i načinu otvaranja",
+      "Vrste ugradnje vrata",
+      "Osnovni dijelovi vrata i prozora i njihova svojstva",
+      "Grafičko prikazivanje konstrukcija za zatvaranje otvora",
+      "Vrste zaštite od sunca i njihova svojstva"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Raščlaniti konstrukcije za zatvaranje otvora s obzirom na materijale od kojih se izvode",
+       "dobar": "Raščlaniti konstrukcije za zatvaranje otvora s obzirom na materijale od kojih se izvode"
+      },
+      {
+       "ishod": "Raščlaniti jednostavne konstrukcije za zatvaranje otvora na osnovne elemente i RIN opisati njihova svojstva",
+       "dobar": "Raščlaniti složene konstrukcije za zatvaranje otvora na osnovne elemente i opisati njihova svojstva"
+      },
+      {
+       "ishod": "Opisati i grafički prikazati načine ugradnje konstrukcija za zatvaranje otvora",
+       "dobar": "Opisati i grafički prikazati načine ugradnje konstrukcija za zatvaranje otvora"
+      },
+      {
+       "ishod": "Nabrojati vrste zaštite od osunčanja",
+       "dobar": "Nabrojati njih vrste zaštite od osunčanja) i objasniti) funkcioniranje Je poj pojedine od"
+      },
+      {
+       "ishod": "Nacrtati sheme stolarije i bravarije na individualnim zadatcima",
+       "dobar": "Nacrtati i opisati sheme stolarije i bravarije na individualnim zadatcima"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "geodezija-u-graditeljstvu",
+   "naziv": "Geodezija u graditeljstvu",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "geodezija-u-graditeljstvu-siu1",
+     "naziv": "Geodetski radovi u fazi razvoja projekta",
+     "csvet": 2,
+     "teme": [
+      "Primjena geodezije kod prometnica",
+      "Zakonska regulativa u geodeziji",
+      "Geodetske podloge",
+      "Katastar",
+      "Zemljišne knjige",
+      "Zemljišno-knjižni izvadak"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Usporediti stvarno stanje na terenu sa zemljišno – knjižnim stanjem",
+       "dobar": "Usporediti stvarno stanje na terenu sa zemljišno - knjižnim stanjem katastarskih čestica prometnice"
+      },
+      {
+       "ishod": "Objasniti izradu geodetske podloge za potrebe projektiranja i izvođenja građevinskih radova",
+       "dobar": "Izraditi geodetske podloge za potrebe projektiranja i izvođenja građevinskih radova"
+      },
+      {
+       "ishod": "Objasniti razliku između katastra i zemljišne knjige",
+       "dobar": "Objasniti razliku između katastra i zemljišne knjige utvrđene nekretnine:"
+      },
+      {
+       "ishod": "Objasniti primjenu geodezije u graditeljstvu",
+       "dobar": "Objasniti primjenu geodezije u graditeljstvu kod projektiranja prometnice"
+      },
+      {
+       "ishod": "Interpretirati zakonsku regulativu u graditeljstvu i geodeziji ii",
+       "dobar": "Razlikovati zakonsku regulativu u graditeljstvu i geodeziji"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arhitektura-i-umjetnost-novog-vijeka-i-najnovijeg-doba",
+   "naziv": "Arhitektura i umjetnost Novog vijeka i najnovijeg doba",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "arhitektura-i-umjetnost-novog-vijeka-i-najnovijeg-doba-siu1",
+     "naziv": "Arhitektura i umjetnost Novog vijeka",
+     "csvet": 2,
+     "teme": [
+      "Renesansa",
+      "Manirizam",
+      "Barok",
+      "Rokoko i klasicizam",
+      "Arhitektura i urbanizam 19. stoljeća",
+      "Umjetnost 19. stoljeća u Hrvatskoj"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Prepoznati djela renesansne arhitekture u Europi",
+       "dobar": "Prepoznati djela renesansne arhitekture u Europi i navesti karakteristike"
+      },
+      {
+       "ishod": "Opisati djela renesansne i manirističke umjetnosti",
+       "dobar": "Opisati djela renesansne i manirističke umjetnosti uz usporedbu s antičkim razdobljem"
+      },
+      {
+       "ishod": "Opisati djela barokne arhitekture i umjetnosti",
+       "dobar": "Opisati djela barokne arhitekture i umjetnosti kroz primjere"
+      },
+      {
+       "ishod": "Prepoznati renesansna i barokna arhitektonska djela na tlu Hrvatske",
+       "dobar": "Prepoznati renesansna i barokna arhitektonska djela na tlu Hrvatske kroz utvrđivanje razlika između njih"
+      },
+      {
+       "ishod": "Skicirati najvažnije primjere građevina",
+       "dobar": "Skicirati najvažnije primjere građevina uz opis"
+      }
+     ]
+    },
+    {
+     "id": "arhitektura-i-umjetnost-novog-vijeka-i-najnovijeg-doba-siu2",
+     "naziv": "Arhitektura i umjetnost najnovijeg doba",
+     "csvet": 2,
+     "teme": [
+      "Arhitektura i umjetnost 20. stoljeća",
+      "Arhitektura prve polovice 20. stoljeća",
+      "Arhitektura druge polovice 20. stoljeća",
+      "Urbanizam 20. stoljeća",
+      "Hrvatska umjetnost 20. stoljeća",
+      "Suvremena arhitektura i umjetnost"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati razvoj arhitekture i umjetničke pravce XIX. stoljeća",
+       "dobar": "Analizirati razvoj arhitekture i umjetničke pravce XIX. stoljeća uz opis novih materijala i umjetničkih medija i tehnike"
+      },
+      {
+       "ishod": "Analizirati razvoj arhitekture i umjetničke pravce XX. stoljeća i suvremenog doba",
+       "dobar": "Analizirati razvoj arhitekture i umjetničke pravce XX. stoljeća i suvremenog doba uz međusobnu usporedbu"
+      },
+      {
+       "ishod": "Samostalno analizirati likovno djelo",
+       "dobar": "Samostalno analizirati likovno djelo uz opis likovnih elemenata, umjetničkih medija i tehnike"
+      },
+      {
+       "ishod": "Kritički prosuđivati suvremeno arhitektonsko ostvarenje",
+       "dobar": "Kritički prosuđivati suvremeno arhitektonsko ostvarenje i navesti primjere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stambene-zgrade-i-javne-zgrade",
+   "naziv": "Stambene zgrade i javne zgrade",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "stambene-zgrade-i-javne-zgrade-siu1",
+     "naziv": "Struktura i tipologija individualne stambene izgradnje",
+     "csvet": 1,
+     "teme": [
+      "Arhitektonsko projektiranje",
+      "Predradnje prije projektiranja i faze projekata",
+      "Struktura stambenog prostora:",
+      "Stan i njegove funkcije",
+      "Grupe prostorija u stanu",
+      "Tipovi obiteljskih kuća",
+      "Podjela obiteljskih kuća prema orijentaciji ulaza",
+      "Značajna arhitektonska ostvarenja suvremene stambene obiteljske gradnje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati proces arhitektonskog projektiranja",
+       "dobar": "Opisati proces arhitektonskog projektiranja navodeći kronološki predradnje i faze projektiranja"
+      },
+      {
+       "ishod": "Analizirati strukturu stambenog prostora te namjenu, veze i opremu svih prostorija stana",
+       "dobar": "Analizirati strukturu stambenog prostora te namjenu, veze i opremu svih prostorija stana i usporediti sheme različite organizacije funkcionalnih grupa"
+      },
+      {
+       "ishod": "Nacrtati tlocrt stana s potrebnim uređajima i opremom",
+       "dobar": "Nacrtati tlocrt stana s potrebnim uređajima i opremom primjenjujući pravilan tijek korištenja uređaja i opreme"
+      },
+      {
+       "ishod": "Analizirati tipologiju suvremenih obiteljskih kuća",
+       "dobar": "Analizirati tipologiju suvremenih obiteljskih kuća i navesti njihove karakteristike"
+      },
+      {
+       "ishod": "Usporediti značajna arhitektonska ostvarenja suvremene stambene obiteljske gradnje",
+       "dobar": "Usporediti značajna arhitektonska ostvarenja suvremene stambene obiteljske gradnje i navesti slične primjere u svojem okruženju"
+      }
+     ]
+    },
+    {
+     "id": "stambene-zgrade-i-javne-zgrade-siu2",
+     "naziv": "Izrada idejnog rješenja obiteljske kuće",
+     "csvet": 1,
+     "teme": [
+      "Analiza prostornoga plan naselja",
+      "Odrednice prostornoga plana za projektiranje obiteljske kuće",
+      "Idejni nacrt obiteljske kuće",
+      "Izrada idejnoga nacrta obiteljske kuće",
+      "Izrada situacijskoga nacrta obiteljske kuće",
+      "Tehnički opis obiteljske kuće"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati prostorni plan naselja",
+       "dobar": "Analizirati prostorni plan naselja i objasniti važnost njegove izrade"
+      },
+      {
+       "ishod": "Odrediti smjernice za projektiranje obiteljske kuće prema prostornom planu",
+       "dobar": "Odrediti smjernice za projektiranje obiteljske kuće prema prostornom planu i objasniti ih"
+      },
+      {
+       "ishod": "Izraditi idejno rješenje obiteljske kuće na zadanoj čestici",
+       "dobar": "Izraditi idejno rješenje obiteljske kuće na zadanoj čestici"
+      },
+      {
+       "ishod": "Smjestiti obiteljsku kuću na zadanu česticu sukladno odrednicama prostornog plana",
+       "dobar": "Smjestiti obiteljsku kuću na zadanu česticu sukladno odrednicama prostornog plana, nacrtati prilaze i parkirališna mjesta"
+      }
+     ]
+    },
+    {
+     "id": "stambene-zgrade-i-javne-zgrade-siu3",
+     "naziv": "Izrada arhitektonske snimke izvedenog stanja",
+     "csvet": 1,
+     "teme": [
+      "Faze izrade arhitektonske snimke izvedenoga stanja",
+      "Dokumentiranje postojećega stanja i postupci dokumentiranja",
+      "Tekstualni dio arhitektonske snimke izvedenoga stanja",
+      "Grafički dio arhitektonske snimke izvedenoga stanja",
+      "Fotodokumentacija izvedenoga stanja",
+      "Legalizacija postojećih građevina"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Utvrditi postojeće stanje građevine nakon izmjere i fotodokumentiranja",
+       "dobar": "Izraditi fotodokumentaciju, izmjeriti i utvrditi postojeće stanje građevine"
+      },
+      {
+       "ishod": "Izraditi grafičke dijelove arhitektonske snimke izvedenog stanja",
+       "dobar": "Izraditi grafičke dijelove arhitektonske snimke izvedenog stanja"
+      },
+      {
+       "ishod": "Izraditi tekstualne dijelove arhitektonske snimke postojećeg stanja",
+       "dobar": "Izraditi tekstualne dijelove arhitektonske snimke postojećeg stanja i izračunati površinu i volumen građevine"
+      },
+      {
+       "ishod": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis",
+       "dobar": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis i prezentirati"
+      }
+     ]
+    },
+    {
+     "id": "stambene-zgrade-i-javne-zgrade-siu4",
+     "naziv": "Izrada projekta uklanjanja građevine",
+     "csvet": 1,
+     "teme": [
+      "Projekt uklanjanja građevine - pojam i zakonske odredbe",
+      "Opći uvjeti uklanjanja građevina",
+      "Tehnologija i redoslijed uklanjanja građevine",
+      "Sadržaj projekta uklanjanja građevine",
+      "Izrada projekta uklanjanja građevine",
+      "Tekstualni dio projekta uklanjanja građevine",
+      "Grafički dio projekta uklanjanja građevine"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi fotodokumentaciju, izmjeriti i utvrditi postojeće stanje građevine",
+       "dobar": "Izraditi fotodokumentaciju, izmjeriti i utvrditi postojeće stanje građevine uz prijedlog faza rušenja"
+      },
+      {
+       "ishod": "Izraditi grafičke dijelove projekta uklanjanja građevine",
+       "dobar": "Izraditi grafičke dijelove projekta uklanjanja građevine"
+      },
+      {
+       "ishod": "Izraditi tekstualne dijelove projekta uklanjanja građevine",
+       "dobar": "Izraditi tekstualne dijelove projekta uklanjanja građevine"
+      },
+      {
+       "ishod": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis",
+       "dobar": "Sastaviti tekstualne i grafičke dijelove u elektronički zapis"
+      }
+     ]
+    },
+    {
+     "id": "stambene-zgrade-i-javne-zgrade-siu5",
+     "naziv": "Tipologija višestambenih zgrada",
+     "csvet": 1,
+     "teme": [
+      "Prednosti i nedostatci višestambene izgradnje",
+      "Komunikacije u višestambenim zgradama (integrirane i odvojene), propisi",
+      "Funkcionalna shema stanova",
+      "Struktura i standard stana (konstruktivni sustavi, standardizacija)",
+      "Tipovi višestambene izgradnje",
+      "Arhitektonske barijere",
+      "Zajedničke prostorije u višestambenim zgradama: vjetrobrani, ulazni prostori, spremišta, kotlovnice, garaže, odlaganje otpada, prostorija za stanare...)",
+      "Analiza izvedenih primjera višestambenih zgrada"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Raščlaniti strukturu višestambenih zgrada",
+       "dobar": "Raščlaniti strukturu višestambenih zgrada uz opis prostora"
+      },
+      {
+       "ishod": "Analizirati tipologiju višestambenih zgrada",
+       "dobar": "Analizirati tipologiju višestambenih zgrada navodeći primjere"
+      },
+      {
+       "ishod": "Identificirati konstrukciju i oblikovanje izvedenih primjera višestambenih i stambeno-poslovnih zgrada",
+       "dobar": "Identificirati konstrukciju i oblikovanje izvedenih primjera suvremenih višestambenih i stambeno-poslovnih zgrada"
+      },
+      {
+       "ishod": "Usporediti značajna arhitektonska ostvarenja suvremene višestambene gradnje",
+       "dobar": "Usporediti značajna arhitektonska ostvarenja suvremene višestambene gradnje navodeći primjere"
+      }
+     ]
+    },
+    {
+     "id": "stambene-zgrade-i-javne-zgrade-siu6",
+     "naziv": "Zgrade javne namjene",
+     "csvet": 1,
+     "teme": [
+      "Analiza izvedenih javnih zgrada (tlocrti, oblikovanje, konstrukcija)",
+      "Klasifikacija javnih zgrada",
+      "Komunalne zgrade",
+      "Ugostiteljske i turističke zgrade",
+      "Zgrade za trgovinu",
+      "Zgrade za odgoj i obrazovanje",
+      "Zgrade za kulturu",
+      "Administrativno-poslovne zgrade",
+      "Zgrade za sport i slobodno vrijeme",
+      "Zdravstvene ustanove",
+      "Socijalne ustanove"
+     ],
+     "ishodi": [
+      {
+       "ishod": "dentificirati tlocrtna rješenja, oblikovanje i konstrukciju istaknutih primjera javnih zgrada",
+       "dobar": "Identificirati tlocrtna rješenja, oblikovanje i konstrukciju istaknutih primjera javnih zgrada u vlastitom okruženju"
+      },
+      {
+       "ishod": "Identificirati značajke zgrada za odgoj i obrazovanje te objekata socijalne skrbi",
+       "dobar": "Identificirati značajke zgrada za odgoj i obrazovanje te objekata socijalne skrbi i predložiti modernizaciju fasade"
+      },
+      {
+       "ishod": "dentificirati značajke administrativno-poslovnih zgrada",
+       "dobar": "Identificirati značajke administrativno-poslovnih zgrada navodeći prednosti i nedostatke"
+      },
+      {
+       "ishod": "Identificirati temeljne značajke zgrada zdravstvenih ustanova",
+       "dobar": "Identificirati temeljne značajke zgrada zdravstvenih ustanova i argumentirati razloge za primjenu"
+      },
+      {
+       "ishod": "Identificirati temeljne značajke sportskih objekata",
+       "dobar": "Identificirati temeljne značajke sportskih objekata uz osvrt na njihovu korisnost za društvo"
+      },
+      {
+       "ishod": "dentificirati značajke ugostiteljskih i turističkih objekata",
+       "dobar": "Identificirati značajke ugostiteljskih i turističkih objekata i njihovu ulogu u promoviranju svojega kraja"
+      },
+      {
+       "ishod": "Identificirati značajke zgrada za kulturu",
+       "dobar": "Identificirati značajke zgrada za kulturu i navesti svjetske primjere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "urbanizam",
+   "naziv": "Urbanizam",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "urbanizam-siu1",
+     "naziv": "Urbanizam i prostorno planiranje",
+     "csvet": 2,
+     "teme": [
+      "Što je prostorno planiranje?",
+      "Akteri prostornog planiranja",
+      "Vrste prostornih planova",
+      "Sadržaj prostornih planova",
+      "Procedura izrade i donošenja prostornog plana",
+      "Izrada UPU-a stambenog naselja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti odrednice Zakona o prostornom uređenju",
+       "dobar": "Navesti odrednice Zakona o prostornom uređenju"
+      },
+      {
+       "ishod": "Objasniti vrste, sadržaj i opremu prostornih planova",
+       "dobar": "Objasniti vrste, sadržaj i opremu prostornih planova"
+      },
+      {
+       "ishod": "Nacrtati segment urbanističkog plana uređenja stambenog naselja",
+       "dobar": "Nacrtati segment urbanističkog plana uređenja kompleksnijeg stambenog naselja"
+      },
+      {
+       "ishod": "Utvrditi prostorne parametre za zadanu česticu",
+       "dobar": "Utvrditi prostorne parametre za više zadanih čestica"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-mehanike-fluida",
+   "naziv": "Osnove mehanike fluida",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "osnove-mehanike-fluida-siu1",
+     "naziv": "Mehanika fluida",
+     "csvet": 1,
+     "teme": [
+      "Statika fluida",
+      "Dinamika fluida"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti tlak, hidraulički tlak i Pascalov zakon",
+       "dobar": "Primijeniti tlak, hidraulički tlak i Pascalov zakon"
+      },
+      {
+       "ishod": "Opisati nastanak hidrostatičkog i atmosferskog tlaka",
+       "dobar": "Objasniti nastanak hidrostatičkog i atmosferskog tlaka na primjerima primijene"
+      },
+      {
+       "ishod": "Raspraviti ii uzgon te ravnotežu i tijela uronjenog; u fluid.,",
+       "dobar": "Primijeniti uzgon, ravnotežu tijela uronjenog u fluid i zakone statike fluida: na primjerima NA"
+      },
+      {
+       "ishod": "Opisati protok za stacionarni tok fluida i jednadžbu kontinuiteta",
+       "dobar": "Primijeniti protok za stacionarni tok fluida i jednadžbu kontinuiteta"
+      },
+      {
+       "ishod": "Opisati statički i dinamički tlak te Bernoullijevu jednadžbu",
+       "dobar": "Objasniti statički i dinamički tlak, na primjerima primjene Bernoullijeve jednadžbe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-mehanike-krutog-tijela",
+   "naziv": "Osnove mehanike krutog tijela",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "osnove-mehanike-krutog-tijela-siu1",
+     "naziv": "Mehanika krutog tijela",
+     "csvet": 1,
+     "teme": [
+      "Jednadžba gibanja za rotaciju",
+      "Očuvanje kutne količine gibanja",
+      "Rad, snaga i energija pri rotaciji",
+      "Ravnoteža"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Iskazati jednadžbu gibanja za rotaciju",
+       "dobar": "Primijeniti moment sile, moment tromosti tijela te jednadžbu gibanja rotacije"
+      },
+      {
+       "ishod": "Iskazati zakon očuvanja kutne količine gibanja",
+       "dobar": "Primijeniti kutnu količinu gibanja i zakon očuvanja kutne količine gibanja"
+      },
+      {
+       "ishod": "Odrediti rad, snagu i kinetičku energiju za tijelo koje rotira",
+       "dobar": "Primijeniti rad, snagu i kinetičku energiju za tijelo koje rotira"
+      },
+      {
+       "ishod": "Opisati ravnotežu tijela",
+       "dobar": "Primijeniti težište tijela te translacijske i rotacijske uvjete ravnoteže"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "osnove-termodinamike",
+   "naziv": "Osnove termodinamike",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 1,
+   "siu": [
+    {
+     "id": "osnove-termodinamike-siu1",
+     "naziv": "Termodinamički sustavi i procesi",
+     "csvet": 1,
+     "teme": [
+      "Unutarnja energija i toplina",
+      "Rad u termodinamici",
+      "Prvi zakon termodinamike",
+      "Toplinski strojevi",
+      "Drugi zakon termodinamike"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Razlikovati unutarnju energiju i toplinu",
+       "dobar": "Odrediti unutarnju energiju idealnog plina te promjenu unutarnje energije tijela hlađenjem ili zagrijavanjem"
+      },
+      {
+       "ishod": "Navesti vezu srednje kinetičke energije nasumičnog _ gibanja čestica plina s temperaturom plina",
+       "dobar": "Primijeniti vezu srednje kinetičke energije nasumičnog gibanja čestica plina s temperaturom plina"
+      },
+      {
+       "ishod": "Opisati promjene agregacijskih stanja",
+       "dobar": "Analizirati promjene agregacijskih stanja"
+      },
+      {
+       "ishod": "Opisati rad plina",
+       "dobar": "Odrediti rad plina pri izobarnom procesu, u kružnom procesu te iz (p,V) prikaza promjene stanja plina"
+      },
+      {
+       "ishod": "Navesti prvi zakon termodinamike",
+       "dobar": "Primijeniti prvi zakon termodinamike"
+      },
+      {
+       "ishod": "Navesti drugi zakon termodinamike",
+       "dobar": "Objasniti načelo rada toplinskih i rashladnih strojeva te drugi zakon termodinamike"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "covjek-i-zdravlje",
+   "naziv": "Čovjek i zdravlje",
+   "razred": 3,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "covjek-i-zdravlje-siu1",
+     "naziv": "Održavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Stanica",
+      "Organizam",
+      "Homeostaza",
+      "Energetske potrebe organizma u održavanju homeostaze"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu.",
+       "dobar": "Opisati uloge organa i organskih sustava u održavanju homeostaze povezujući ih s njihovim položajem u ljudskom tijelu i energetskim potrebama organizma pri različitim aktivnostima."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu2",
+     "naziv": "Narušavanje homeostaze čovjeka",
+     "csvet": 1,
+     "teme": [
+      "Narušavanje homeostaze",
+      "Utjecaj životnih navika na održavanje homeostaze",
+      "Prevencija bolesti i ozljeda, prva pomoć i samopomoć"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati poznate primjere utjecaja različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje te osnovne postupke pružanja prve pomoći i samopomoći",
+       "dobar": "Raspraviti o utjecaju različitih ekoloških čimbenika i životnih navika na čovjekovo zdravlje ističući odgovornost za vlastito zdravlje i važnost poznavanja osnovnih postupaka pružanja prve pomoći i samopomoći"
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka"
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu3",
+     "naziv": "Životni ciklus čovjeka",
+     "csvet": 1,
+     "teme": [],
+     "ishodi": [
+      {
+       "ishod": "Opisati uloge spolnog sustava u životnom ciklusu čovjeka. =",
+       "dobar": "Objasniti uloge spolnog sustava u životnom ciklusu čovjeka."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    },
+    {
+     "id": "covjek-i-zdravlje-siu4",
+     "naziv": "Spolno zdravlje",
+     "csvet": 1,
+     "teme": [
+      "Planiranje obitelji",
+      "Spolno prenosive bolesti i bolesti spolnog sustava",
+      "Očuvanje spolnog zdravlja i odgovorno spolno ponašanje",
+      "Suvremeni aspekti spolnosti"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati načine očuvanja spolnog zdravlja, metode planiranja obitelji te važnost izgradnje pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja.",
+       "dobar": "Povezati načine očuvanja spolnog zdravlja i metode planiranja obitelji s izgradnjom pozitivne slike o sebi u kontekstu odgovornog spolnog ponašanja."
+      },
+      {
+       "ishod": "Izvesti uz pomoć nastavnika i prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka.",
+       "dobar": "Izvesti prema uputama mjerenja i/ili postupke koji su dio pokusa i/ili aktivnosti i bilježiti opažanja uvažavajući etičnost postupka."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dizajn",
+   "naziv": "Dizajn",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "dizajn-siu1",
+     "naziv": "|Osnove dizajna",
+     "csvet": 2,
+     "teme": [
+      "Povijesni razvoj dizajna",
+      "Industrijski dizajn",
+      "Grafički dizajn",
+      "Dizajn uporabnih predmeta",
+      "Najuspjelija dizajnerska rješenja",
+      "Izrada skice i opisa uporabnog predmeta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati povijesni razvoj dizajna",
+       "dobar": "Definirati početak i detaljno opisati povijesni razvoj dizajna"
+      },
+      {
+       "ishod": "Objasniti pojmove industrijski i grafički dizajn",
+       "dobar": "Objasniti pojmove industrijski i grafički dizajn"
+      },
+      {
+       "ishod": "Identificirati najuspjelija dizajnerska rješenja uporabnih predmeta",
+       "dobar": "Identificirati najuspjelija dizajnerska rješenja uporabnih predmeta"
+      },
+      {
+       "ishod": "Opisati prijedlog realizacije manjeg uporabnog predmeta",
+       "dobar": "Skicirati i opisati prijedlog realizacije manjeg uporabnog predmeta"
+      }
+     ]
+    },
+    {
+     "id": "dizajn-siu2",
+     "naziv": "Dizajn interijera",
+     "csvet": 2,
+     "teme": [
+      "Trendovi u dizajnu interijera",
+      "Oblikovanje namještaja za pojedinu namjenu prostorija",
+      "Boje u interijeru",
+      "Prirodno i umjetno osvjetljenje u interijeru",
+      "Obrade površina (boje i materijali)",
+      "Izrada idejnoga rješenja interijera dnevnoga boravka"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti odabir primjereno oblikovanog namještaja prostore različite namjene",
+       "dobar": "Objasniti odabir primjereno oblikovanog namještaja za prostore različite namjene"
+      },
+      {
+       "ishod": "Opisati utjecaj obojenja, prirodnog osvjetljenja i rasvjete u suvremenim interijerima",
+       "dobar": "Opisati utjecaj obojenja, prirodnog osvjetljenja i rasvjete u suvremenim kompleksnijim interijerima"
+      },
+      {
+       "ishod": "Navesti mogućnosti i utjecaj obrade zidnih, stropnih i = podnih površina u interijerima",
+       "dobar": "Navesti mogućnosti i utjecaj obrade zidnih, stropnih i podnih površina u kompleksnijim interijerima"
+      },
+      {
+       "ishod": "Izraditi idejno rješenje interijera dnevnog boravka obiteljske kuće",
+       "dobar": "Izraditi idejno rješenje interijera dnevnog boravka obiteljske kuće"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vizualizacije-u-graditeljstvu",
+   "naziv": "Vizualizacije u graditeljstvu",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "vizualizacije-u-graditeljstvu-siu1",
+     "naziv": "Modeliranje građevina pomoću 3D printera",
+     "csvet": 2,
+     "teme": [
+      "Osnove 3D modeliranja",
+      "Priprema nacrta za 3D modeliranje",
+      "Načini prikazivanja geometrijskih tijela i građevina",
+      "Osnove korištenja 3D printera",
+      "Priprema za 3D print",
+      "Završna obrada fizičkog modela"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi jednostavni model tijela u računalnom programu prema zadanom zadatku",
+       "dobar": "Izraditi jednostavni model tijela u računalnom programu prema zadanom zadatku"
+      },
+      {
+       "ishod": "Ispisati model tijela pomoću 3D printera",
+       "dobar": "Ispisati model tijela pomoću 3D printera"
+      },
+      {
+       "ishod": "Izraditi model građevine u računalnom programu",
+       "dobar": "Izraditi model građevine u računalnom programu"
+      },
+      {
+       "ishod": "Ispisati model građevine pomoću 3D printera",
+       "dobar": "Ispisati model građevine pomoću 3D printera"
+      }
+     ]
+    },
+    {
+     "id": "vizualizacije-u-graditeljstvu-siu2",
+     "naziv": "Izrada 3D vizualizacija građevina",
+     "csvet": 2,
+     "teme": [
+      "Priprema nacrta za izradu 3D modela",
+      "3D modeliranje",
+      "Apliciranje materijala i tekstura",
+      "Prirodno i umjetno svjetlo u sceni",
+      "Priprema za izradu animacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "zraditi vizualizaciju jednostavnog modela tijela u računalnom programu prema zadanom zadatku",
+       "dobar": "Izraditi vizualizaciju složenijeg modela tijela u računalnom programu prema zadanom zadatku"
+      },
+      {
+       "ishod": "Izraditi vizualizaciju eksterijera građevine",
+       "dobar": "Izraditi detaljniju vizualizaciju eksterijera"
+      },
+      {
+       "ishod": "Izraditi vizualizaciju interijera građevine",
+       "dobar": "Izraditi detaljniju vizualizaciju interijera građevine"
+      },
+      {
+       "ishod": "zraditi animaciju građevine u prostoru",
+       "dobar": "Izraditi animaciju građevine u prostoru"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "odrzivi-razvoj-u-graditeljstvu",
+   "naziv": "Održivi razvoj u graditeljstvu",
+   "razred": 3,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "odrzivi-razvoj-u-graditeljstvu-siu1",
+     "naziv": "Ekologija i zaštita okoliša u graditeljstvu",
+     "csvet": 4,
+     "teme": [
+      "Osnove ekologije i zaštite okoliša",
+      "Podjela i sastavnice okoliša",
+      "Vrste onečišćenja i prekomjernog iskorištavanja prirodnih resursa",
+      "Ekološko vrednovanje radova u graditeljstvu (CO2 otisak)",
+      "Utjecaj pojedinih materijala i tehnologija u graditeljstvu na okoliš",
+      "Vrste i kategorizacija građevinskog otpada i odlagališta otpada",
+      "Mjere zaštite okoliša prigodom projektiranja, građenja i korištenja građevine",
+      "Sudionici i obveze sudionika u gospodarenju otpadom",
+      "Ekološki pristup gospodarenja prirodnim resursima i građevinskim otpadom",
+      "Metode gospodarenja otpadom i evaluacije sustava GO"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Objasniti što je ekologija, a što zaštita okoliša",
+       "dobar": "Ustanoviti razliku ekologije i zaštite okoliša"
+      },
+      {
+       "ishod": "Definirati osnove zaštite okoliša u graditeljstvu",
+       "dobar": "Navesti osnove zaštite okoliša u graditeljstvu"
+      },
+      {
+       "ishod": "Opisati sastavnice okoliša (tlo, voda, zrak...) te prepoznati njihove mjere zaštite",
+       "dobar": "Protumačiti sastavnice okoliša (tlo, voda, zrak...) te načine i mjere zaštite svake od njih"
+      },
+      {
+       "ishod": "Analizirati utjecaj pojedinih materijala i radova u graditeljstvu na okoliš i zdravlje čovjeka",
+       "dobar": "Procijeniti ekološki utjecaj pojedinih materijala i radova u graditeljstvu (CO2 otisak)"
+      },
+      {
+       "ishod": "Identificirati izvore onečišćenja u graditeljstvu i načine sprječavanja",
+       "dobar": "Kategorizirati izvore onečišćenja u graditeljstvu i načine sprječavanja"
+      },
+      {
+       "ishod": "Kategorizirati vrste otpada prema nastanku i svojstvima",
+       "dobar": "Razlikovati vrste odlagališta otpada, te ustanoviti svojstva pojedinih vrsta otpada"
+      },
+      {
+       "ishod": "Navesti primjere održivog gospodarenja građevinskim otpadom",
+       "dobar": "Prepoznati uobičajene načine održivog gospodarenja građevinskim otpadom u bliskom okružju"
+      },
+      {
+       "ishod": "Utvrditi sve sudionike i njihove obveze u gospodarenju otpadom",
+       "dobar": "Rangirati glavne sudionike i preispitati njihove obveze u gospodarenju otpadom"
+      },
+      {
+       "ishod": "Analizirati ključne probleme utjecaja zahvata na okoliš i mjere očuvanja okoliša",
+       "dobar": "Predvidjeti najčešće probleme utjecaja zahvata na okoliš i mjere koje pri tom treba poduzeti"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "betonske-konstrukcije",
+   "naziv": "Betonske konstrukcije",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 6,
+   "siu": [
+    {
+     "id": "betonske-konstrukcije-siu1",
+     "naziv": "Tehnologija betona",
+     "csvet": 2,
+     "teme": [
+      "Beton kao konstrukcijski materijal",
+      "Komponente sastava betona",
+      "Svojstva betona",
+      "Faze u proizvodnji betona",
+      "Vrste betona",
+      "Projektiranje sastava betona",
+      "Tehnička dokumentacija i kontrola tvorničke proizvodnje betona",
+      "Uzroci oštećenja armiranobetonskih konstrukcija",
+      "Osiguranje trajnosti armiranobetonskih konstrukcija"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Opisati vrste betona i njegove komponente",
+       "dobar": "Istražiti vrste betona i ulogu sastavnih komponenata u betonu"
+      },
+      {
+       "ishod": "Opisati utjecaj komponenti na svojstva betona",
+       "dobar": "Povezati utjecaj komponenti sa svojstvima betona"
+      },
+      {
+       "ishod": "Opisati svojstva svježeg i očvrsnulog betona",
+       "dobar": "Povezati na koji način rezultati ispitnih svojstava svježeg betona utječu na svojstva a očvrsnulog c betona"
+      },
+      {
+       "ishod": "Projektirati sastav betona zadanih svojstava u uporabi",
+       "dobar": "Komentirati dobivene računske vrijednosti projektiranog sastava betona zadanih svojstava u uporabi"
+      },
+      {
+       "ishod": "Opisati postupak kontrole tvorničke proizvodnje betona",
+       "dobar": "Identificirati kontrolne radnje proizvođača betona u sklopu postupka kontrole tvorničke proizvodnje betona"
+      },
+      {
+       "ishod": "Protumačiti tehničku dokumentaciju betona",
+       "dobar": "Interpretirati tehničku dokumentaciju betona"
+      },
+      {
+       "ishod": "Navesti uzroke oštećenja armiranobetonskih konstrukcija i načine za osiguranje trajnosti armiranobetonskih konstrukcija",
+       "dobar": "Prezentirati uzroke oštećenja armiranobetonskih konstrukcija i načine za osiguranje trajnosti armiranobetonskih konstrukcija"
+      }
+     ]
+    },
+    {
+     "id": "betonske-konstrukcije-siu2",
+     "naziv": "Razrada AB sklopova",
+     "csvet": 4,
+     "teme": [
+      "Djelovanja na konstrukcije, granična stanja i koeficijenti sigurnosti",
+      "Mehanička svojstva betona i čelika",
+      "Proračunske čvrstoće betona i čelika",
+      "Zaštitni sloj i razmaci šipki",
+      "Sidrenje uzdužne armature, spona i ostale poprečne armature",
+      "Granično naprezanje prianjanja",
+      "Osnovna i proračunska duljina sidrenja",
+      "Preklopi i mehaničke spojke",
+      "Izračun potrebne ploštine armature za zadani AB element",
+      "Izrada plana i iskaz armature za zadani AB element"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati djelovanja na konstrukcije, granična stanja i koeficijente sigurnosti",
+       "dobar": "Interpretirati djelovanja na konstrukcije, granična stanja i koeficijente sigurnosti"
+      },
+      {
+       "ishod": "Razlikovati mehanička svojstva betona i čelika",
+       "dobar": "Usporediti mehanička svojstva betona i čelika uz analizu ostalih svojstava betona i čelika"
+      },
+      {
+       "ishod": "zračunati proračunske čvrstoće čelika i betona",
+       "dobar": "Identificirati razliku dobivenih vrijednosti proračunskih čvrstoća betona i čelika"
+      },
+      {
+       "ishod": "Proračunati zaštitni sloj za armaturu i razmak šipki = za zadani AB element",
+       "dobar": "Prikazati glavnu vlačnu armaturu na skici AB elementa sa proračunatom zaštitnom sloju i razmaku šipki"
+      },
+      {
+       "ishod": "dentificirati metode sidrenja uzdužne armature, spona i ostale poprečne armature",
+       "dobar": "Razlikovati metode sidrenja uzdužne armature, spona i ostale poprečne armature"
+      },
+      {
+       "ishod": "Izračunati proračunsku vrijednost graničnog naprezanja prianjanja s obzirom na zadanu debljinu i smjer betoniranja AB elementa",
+       "dobar": "Povezati učinak smjera betoniranja i debljine elementa na dobivenu proračunsku vrijednost graničnog naprezanja prianjanja"
+      },
+      {
+       "ishod": "zračunati osnovnu i proračunsku duljinu sidrenja zadanog AB elementa",
+       "dobar": "Usporediti proračunate vrijednosti osnovne i proračunske duljine sidrenja zadanog AB elementa"
+      },
+      {
+       "ishod": "Razlikovati pravila preklopa glavnih vlačnih šipki, uzdužne tlačne armature i zavarenih mreža od rebrastih žica",
+       "dobar": "Nacrtati preklope glavnih vlačnih šipki, uzdužne tlačne armature i zavarenih mreža s obzirom na zadane ulazne parametre"
+      },
+      {
+       "ishod": "Izračunati potrebnu ploštinu armature zadanog AB elementa",
+       "dobar": "Ustanoviti ulogu zadanih ulaznih parametara s obzirom na dobivenu računsku ploštinu armature u zadanom AB elementu"
+      },
+      {
+       "ishod": "zraditi plan i iskaz armature u računalnom programu na temelju zadanih ulaznih računskih parametara za određeni AB element",
+       "dobar": "Demonstrirani nacrtani plan i iskaz armature nacrtan u računalnom programu za zadani AB element"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "primjena-ikt-a-u-graditeljstvu",
+   "naziv": "Primjena IKT-a u graditeljstvu",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "primjena-ikt-a-u-graditeljstvu-siu1",
+     "naziv": "Poslovno komuniciranje u graditeljstvu",
+     "csvet": 1,
+     "teme": [
+      "Načela poslovne komunikacije",
+      "Načini komuniciranja s poslovnim partnerima",
+      "Dokumentacija natječaja za posao",
+      "Poslovna komunikacija",
+      "Verbalna i neverbalna komunikacija",
+      "Poslovni sastanak"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Utvrditi načela poslovne komunikacije",
+       "dobar": "Analizirati načela poslovne komunikacije s klijentima"
+      },
+      {
+       "ishod": "Izraditi e-portfelj, e-životopis i motivacijsko pismo",
+       "dobar": "Prezentirati izrađeni e-portfelj, e-životopis i motivacijsko pismo"
+      },
+      {
+       "ishod": "Primijeniti adekvatne komunikacijske kanale u ovisnosti o primatelju i strukturi informacija",
+       "dobar": "Primijeniti izabrane komunikacijske kanale u komunikaciji s poslovnim partnerima vodeći se poslovnom etikom"
+      },
+      {
+       "ishod": "Prezentirati izrađenu prezentaciju na zadanu temu poštujući pravila verbalne i neverbalne komunikacije",
+       "dobar": "Prezentirati izrađenu prezentaciju iz područja graditeljstva vodeći računa o pravilima izrade prezentacije i načinu komuniciranja s klijentima"
+      },
+      {
+       "ishod": "Održati pripremljeni simulirani poslovni sastanak uz poštivanje pravila organizacije poslovnog sastanka =",
+       "dobar": "Simulirati poslovni sastanak razgovora za posao uz poštivanje pravila poslovnog sastanka"
+      }
+     ]
+    },
+    {
+     "id": "primjena-ikt-a-u-graditeljstvu-siu2",
+     "naziv": "Građevinsko poslovanje",
+     "csvet": 1,
+     "teme": [
+      "Pravni oblici poslovnih subjekata",
+      "Natječajni postupak i način prijave na natječaj",
+      "Ponuda za građenje nove građevine ili rekonstrukciju i održavanje postojeće građevine",
+      "Ugovor za građenje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Koristiti osnovne ekonomske pojmove u svrhu poslovanja",
+       "dobar": "Koristiti ekonomske pojmove u svrhu poslovanja"
+      },
+      {
+       "ishod": "Opisati razlike između pravnih oblika poslovnih subjekata",
+       "dobar": "Analizirati razlike između pravnih oblika poslovnih subjekata"
+      },
+      {
+       "ishod": "Analizirati vrste natječajnih postupaka i način prijave na iste",
+       "dobar": "Usporediti vrste natječajnih postupaka i način prijave na iste"
+      },
+      {
+       "ishod": "Izraditi ponudu za poslove građenja na temelju tehničke dokumentacije",
+       "dobar": "Izraditi ponudu za građenje nove građevine ili rekonstrukciju i održavanje postojeće građevine na temelju tehničke dokumentacije"
+      },
+      {
+       "ishod": "Izraditi primjer ugovora za građenje",
+       "dobar": "Izraditi primjer ugovora za građenje primjenjujući zakonske propise u graditeljstvu"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kalkulacije-u-visokogradnji",
+   "naziv": "Kalkulacije u visokogradnji",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "kalkulacije-u-visokogradnji-siu1",
+     "naziv": "Kalkulacije cijena u građevinarstvu",
+     "csvet": 1,
+     "teme": [
+      "Građevinske norme",
+      "Dokaznica mjera",
+      "Kalkulacije cijena u građevinarstvu",
+      "Cjenici radnika, strojeva i materijala",
+      "Analize cijena",
+      "Troškovnik"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati ulogu i postupak primjene građevinskih normi u niskogradnji i visokogradnji",
+       "dobar": "Komentirati ulogu i postupak primjene građevinskih normi u niskogradnji i visokogradnji"
+      },
+      {
+       "ishod": "Ustanoviti elemente dokaznice mjera i svrhu njezine izrade",
+       "dobar": "Protumačiti elemente dokaznice mjera i svrhu njezine izrade"
+      },
+      {
+       "ishod": "Definirati osnovne pojmove kalkulacije, zadatke i podloge pri izradi kalkulacije",
+       "dobar": "Razlučiti osnovne pojmove kalkulacije, zadatke i podloge pri izradi kalkulacije"
+      },
+      {
+       "ishod": "Raščlaniti vrste kalkulacija u građevinarstvu",
+       "dobar": "Analizirati vrste kalkulacija u građevinarstvu"
+      },
+      {
+       "ishod": "Ustanoviti ažurne cijene za radnike, materijal i strojeve kod izvršenja procesa opisanog analizom",
+       "dobar": "Analizirati ažurne cijene za radnike, materijal i strojeve kod izvršenja procesa opisanog analizom"
+      },
+      {
+       "ishod": "Ustanoviti vrste i elemente analize cijena te svrhu njezine izrade",
+       "dobar": "Protumačiti vrste i elemente analize cijena te svrhu njezine izrade"
+      },
+      {
+       "ishod": "Ustanoviti vrste i elemente troškovnika te svrhu njegove izrade",
+       "dobar": "Protumačiti vrste i elemente troškovnika te svrhu njegove izrade"
+      }
+     ]
+    },
+    {
+     "id": "kalkulacije-u-visokogradnji-siu2",
+     "naziv": "Izrada kalkulacija cijena u visokogradnji",
+     "csvet": 2,
+     "teme": [
+      "Dokaznica mjera građevinskih radova obiteljske kuće",
+      "Analiza cijena građevinskih radova obiteljske kuće",
+      "Troškovnik građevinskih radova obiteljske kuće"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi dokaznicu mjera građevinskih radova obiteljske kuće",
+       "dobar": "Protumačiti izrađenu dokaznicu mjera građevinskih radova obiteljske kuće po pozicijskim stavkama"
+      },
+      {
+       "ishod": "Izraditi analize cijena građevinskih radova obiteljske kuće",
+       "dobar": "Protumačiti izrađene analize cijena građevinskih radova obiteljske kuće po pozicijskim stavkama"
+      },
+      {
+       "ishod": "Izraditi troškovnik građevinskih radova obiteljske kuće",
+       "dobar": "Protumačiti izrađeni troškovnik građevinskih radova obiteljske kuće po pozicijskim stavkama"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "planiranje-gradenja",
+   "naziv": "Planiranje građenja",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 2,
+   "siu": [
+    {
+     "id": "planiranje-gradenja-siu1",
+     "naziv": "Metode planiranja građenja",
+     "csvet": 1,
+     "teme": [
+      "Projekt organizacije građenja",
+      "Slijed rada u organizaciji građenja",
+      "Podloge za organiziranje građenja",
+      "Metode linijskog planiranja",
+      "Gantogram",
+      "Histogram",
+      "Linija putokaza",
+      "S-krivulja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati zadaću i sadržaj projekta organizacije građenja (POG)",
+       "dobar": "Interpretirati analiziranu zadaću i elemente projekta organizacije građenja (POG)"
+      },
+      {
+       "ishod": "Analizirati slijed glavnih radnji pri izradi projekta organizacije građenja (POG)",
+       "dobar": "Interpretirati slijed glavnih radnji pri izradi projekta organizacije građenja (POG)"
+      },
+      {
+       "ishod": "Ustanoviti podloge za organiziranje građenja",
+       "dobar": "Komentirati podloge za organiziranje građenja"
+      },
+      {
+       "ishod": "Analizirati metode za izradu planova građenja",
+       "dobar": "Interpretirati analizirane metode za izradu planova građenja"
+      }
+     ]
+    },
+    {
+     "id": "planiranje-gradenja-siu2",
+     "naziv": "Izrada planova građenja",
+     "csvet": 1,
+     "teme": [
+      "Plan potrebnih radnika, strojeva i materijala",
+      "Plan troškova građenja u vremenu",
+      "Vremenski plan izvršenja građevinskih radova",
+      "Način x praćenja, A ANI kontrola izvršenja IIŠANIA i AA način XI raspodjele Ala informacija i nai iz plana",
+      "Postupak provedbe promjena",
+      "Analiza i način upravljanja vremenskim rizicima",
+      "Plan potrebe i isporuke opreme, poluproizvoda i preostale dokumentacije bitne za izvršenje"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi dinamički plan potrebnih radnika, strojeva i materijala",
+       "dobar": "Interpretirati izrađeni dinamički plan potrebnih radnika, strojeva i materijala"
+      },
+      {
+       "ishod": "Izraditi plan troškova građenja u vremenu",
+       "dobar": "Interpretirati izrađeni plan troškova građenja u vremenu"
+      },
+      {
+       "ishod": "Izraditi vremenski plan izvršenja građevinskih radova",
+       "dobar": "Interpretirati 10. vremenski. plan izvršenja u. građevinskih.. radova"
+      },
+      {
+       "ishod": "Opisati uz plan način praćenja, kontrolu izvršenja i način raspodjele informacija iz plana",
+       "dobar": "Komentirati način praćenja, kontrolu izvršenja i način raspodjele informacija iz plana"
+      },
+      {
+       "ishod": "Opisati postupak provedbe promjena te analizu i način upravljanja vremenskim rizicima",
+       "dobar": "Komentirati postupak provedbe promjena te analizu i način upravljanja vremenskim rizicima"
+      },
+      {
+       "ishod": "Prikazati uz vremenski plan posebno plan potrebe i isporuku opreme, poluproizvoda i preostale dokumentacije važne za izvršenje",
+       "dobar": "Komentirati plan potrebe i isporuke opreme, poluproizvoda i ostale tehničke dokumentacije važne za izvršenje"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gradevinska-fizika",
+   "naziv": "Građevinska fizika",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "gradevinska-fizika-siu1",
+     "naziv": "Osnove građevinske fizike",
+     "csvet": 1,
+     "teme": [
+      "Mehanizmi transporta topline, provođenje, konvekcija, zračenje",
+      "Koeficijent prolaza topline - metoda proračuna, toplinski gubitci",
+      "Temperaturne dilatacije i temperaturna naprezanja",
+      "Paropropusnost (osnovne veličine, preporuke, standardi)",
+      "Buka: izvori i tokovi buke, sprečavanje buke, preporuke, propisi",
+      "Svojstva vlažnoga zraka, Promjene stanja vlažnog zraka, izvori vlage",
+      "Kondenzacija vodene pare na zidovima građevinskih konstrukcija, Proračun kondenzacije i isušivanja vlage",
+      "Difuzija vlage",
+      "Kapilarno kretanje vlage, Difuzni proračun"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati zgradu sa stajališta potrošnje energije za grijanje i hlađenje",
+       "dobar": "Ustanoviti glavna mjesta i mehanizme toplinskih gubitaka/dobitaka u zgradi"
+      },
+      {
+       "ishod": "Objasniti osnovne pojmove iz područja građevinske fizike",
+       "dobar": "Protumačiti značenje osnovnih pojmova i veličina u izračunima fizike zgrada"
+      },
+      {
+       "ishod": "Prepoznati građevne materijale i proizvode koji se koriste kao toplinska i zvučna izolacija",
+       "dobar": "Usporediti po fizikalnim svojstvima pojedine građevne izolacijske materijale i proizvode"
+      },
+      {
+       "ishod": "Izraditi proračun gubitaka topline i difuzije vodene pare pojedinih konstrukcija uz primjenu važećih zakona i propisa",
+       "dobar": "Kreirati proračun gubitaka topline i difuzije vodene pare građevnih konstrukcija, koristeći važeće zakone i propise"
+      }
+     ]
+    },
+    {
+     "id": "gradevinska-fizika-siu2",
+     "naziv": "Računalni proračun toplinskih svojstava zgrade",
+     "csvet": 2,
+     "teme": [
+      "Definiranje građevinskih i arhitektonskih značajki objekta potrebnih za proračun",
+      "Definiranje zona - zoniranje zgrade",
+      "Postupci unosa projektnih vrijednosti u odabrani računalni program",
+      "Proračun vrijednosti prema HRN EN 10077-1:2000",
+      "Definiranje svih vrsta toplinskih gubitaka objekta",
+      "Generiranje rezultata proračuna i analiza energetske iskaznice"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati slojeve vanjskih konstrukcija obiteljske kuće",
+       "dobar": "Izdvojiti površine i slojeve konstrukcija u granicama grijano - negrijano na primjeru obiteljske kuće"
+      },
+      {
+       "ishod": "Odrediti parametre za proračun toplinskih svojstava obiteljske kuće",
+       "dobar": "Postaviti izračunate vrijednosti geometrije kuće u računalni program za proračun toplinskih svojstava"
+      },
+      {
+       "ishod": "Izraditi proračun toplinskih svojstava obiteljske = kuće u računalnom programu",
+       "dobar": "Generirati izračun potrebne toplinske energije za grijanje/hlađenje objekta u računalnom programu"
+      },
+      {
+       "ishod": "Izraditi iskaznicu energetskih svojstava obiteljske kuće",
+       "dobar": "Kreirati energetsku iskaznicu za obiteljsku kuću"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "instalacije-u-visokogradnji",
+   "naziv": "Instalacije u visokogradnji",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "instalacije-u-visokogradnji-siu1",
+     "naziv": "Kućne instalacije",
+     "csvet": 1,
+     "teme": [
+      "Vrste kućnih instalacija",
+      "Trošila kućnih instalacija",
+      "Osnovni elementi kućnih instalacija",
+      "Izvođenje kućnih instalacija",
+      "Zahtjevi za priključak kućnih instalacija na javnu mrežu"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Raščlaniti vrste kućnih instalacija",
+       "dobar": "Analizirati vrste kućnih instalacija"
+      },
+      {
+       "ishod": "Prepoznati trošila kućnih instalacija",
+       "dobar": "Opisati trošila kućnih instalacija"
+      },
+      {
+       "ishod": "Raščlaniti pojedine kućne instalacije na osnovne elemente",
+       "dobar": "Ustanoviti osnovne elemente pojedinih kućnih instalacija"
+      },
+      {
+       "ishod": "Opisati način izvođenja kućnih instalacija",
+       "dobar": "Opisati način izvođenja kućnih instalacija u skladu s pravilima struke"
+      },
+      {
+       "ishod": "Analizirati zahtjeve za priključak kućnih instalacija na iavnu mrežu",
+       "dobar": "Protumačiti zahtjeve za priključak kućnih instalacija na javnu mrežu"
+      }
+     ]
+    },
+    {
+     "id": "instalacije-u-visokogradnji-siu2",
+     "naziv": "Projektiranje kućnih instalacija vodovoda i kanalizacije",
+     "csvet": 3,
+     "teme": [
+      "Izrada razvoda vodovodnih instalacija u obiteljskoj kući primjenom računalnoga programa",
+      "Proračun i dimenzioniranje instalacije vodovoda u obiteljskoj kući",
+      "Izrada razvoda instalacija kanalizacije na obiteljskoj kući primjenom računalnoga programa",
+      "Proračun i dimenzioniranje instalacije kanalizacija u obiteljskoj kući",
+      "Izometrijska shema instalacija vodovoda i kanalizacije",
+      "Pretvorba tekstualnih i grafičkih dijelova u elektronički zapis na razini glavnog projekta"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Nacrtati u računalnom programu razvod vodovodnih instalacija u obiteljskoj kući",
+       "dobar": "Izložiti razvod vodovodnih instalacija u obiteljskoj kući nacrtan u računalnom programu"
+      },
+      {
+       "ishod": "Proračunati i dimenzionirati instalacije vodovoda u obiteljskoj kući",
+       "dobar": "Analizirati postupak proračuna i dimenzioniranja instalacije vodovoda u obiteljskoj kući."
+      },
+      {
+       "ishod": "Nacrtati u računalnom programu razvod instalacija = kanalizacije na obiteljskoj kući",
+       "dobar": "Interpretirati razvod instalacija kanalizacije na obiteljskoj kući nacrtan u računalnom programu"
+      },
+      {
+       "ishod": "Proračunati i dimenzionirati instalacije kanalizacije u obiteljskoj kući",
+       "dobar": "Analizirati postupak proračuna i dimenzioniranja instalacije kanalizacija u obiteljskoj kući."
+      },
+      {
+       "ishod": "Nacrtati izometrijsku shemu instalacija vodovoda i = kanalizacije",
+       "dobar": "Interpretirati nacrtanu izometrijsku shemu instalacija vodovoda i kanalizacije"
+      },
+      {
+       "ishod": "Pretvoriti tekstualne i grafičke dijelove u elektronički zapis na razini glavnog projekta",
+       "dobar": "Sortirati tekstualne i grafičke dijelove u elektroničkom zapisu na razini glavnog projekta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zavrsni-radovi-na-gradilistu",
+   "naziv": "Završni radovi na gradilištu",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 3,
+   "siu": [
+    {
+     "id": "zavrsni-radovi-na-gradilistu-siu1",
+     "naziv": "Tehnologija izvođenja završnih radova u graditeljstvu",
+     "csvet": 3,
+     "teme": [
+      "Tehnologije izvođenja završnih radova",
+      "Radilište",
+      "Oprema, alati i pribor za izvođenje završnih radova",
+      "Građevinske norme",
+      "Tehničke upute za ugradnju proizvoda",
+      "Izjave o svojstvima ugrađenih proizvoda",
+      "Građevinski dnevnik",
+      "Građevinska knjiga",
+      "Obračun izvedenih radova - situacija za naplatu radova"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti čimbenike važne za odabir tehnologije = izvođenja završnih radova",
+       "dobar": "Analizirati čimbenike važne za odabir tehnologije izvođenja završnih radova"
+      },
+      {
+       "ishod": "Opisati opremu, alate i pribor za izvođenje završnih ni radova",
+       "dobar": "Interpretirati opremu, alate i pribor za izvođenje završnih radova"
+      },
+      {
+       "ishod": "Navesti radove koji pripadaju skupini završnih radova u skladu s građevinskim normama",
+       "dobar": "Opisati radove koji pripadaju skupini završnih radova u skladu s građevinskim normama"
+      },
+      {
+       "ishod": "Izračunati količinu jednostavnih završnih radova na zadanom primjeru koristeći se građevinskim normama",
+       "dobar": "Interpretirati izračunatu količinu jednostavnih završnih radova na zadanom primjeru koristeći se građevinskim normama"
+      },
+      {
+       "ishod": "Prikupiti izjave o svojstvima i tehnička uputstva ugrađenih proizvoda uz arhiviranje",
+       "dobar": "Analizirati prikupljene izjave i tehnička uputstva ugrađenih proizvoda uz arhiviranje"
+      },
+      {
+       "ishod": "Ispuniti predložak građevinskog dnevnika za svali dan proveden na gradilištu",
+       "dobar": "Analizirati ispunjen predložak građevinskog dnevnika za svaki dan proveden na gradilištu"
+      },
+      {
+       "ishod": "Izraditi obračun izvedenih radova na gradilištu",
+       "dobar": "Interpretirati izrađeni obračun izvedenih radova na gradilištu"
+      },
+      {
+       "ishod": "Popuniti list građevinske knjige",
+       "dobar": "Analizirati popunjen list građevinske knjige"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "visestambene-zgrade",
+   "naziv": "Višestambene zgrade",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 5,
+   "siu": [
+    {
+     "id": "visestambene-zgrade-siu1",
+     "naziv": "Izrada glavnoga projekta višestambene zgrade",
+     "csvet": 4,
+     "teme": [
+      "Analiza zadane čestice",
+      "Smjernice za izradu idejnog rješenja",
+      "Idejno rješenje karakterističnog kata višestambene zgrade - izrada",
+      "Crtanje glavnoga projekta višestambene zgrade: situacija, svih tlocrta od temelja do krova, presjeka, pročelja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati prostorni plan naselja",
+       "dobar": "Analizirati prostorni plan naselja"
+      },
+      {
+       "ishod": "Odrediti smjernice za projektiranje višestambene = zgrade prema prostornom planu",
+       "dobar": "Odrediti smjernice za projektiranje višestambene zgrade prema prostornom planu navodeći primjere iz vlastitog okruženja"
+      },
+      {
+       "ishod": "Izraditi idejno rješenje višestambene zgrade na zadanoj čestici",
+       "dobar": "Izraditi idejno rješenje višestambene zgrade na zadanoj čestici uz vanjsko uređenje parcele"
+      },
+      {
+       "ishod": "Smjestiti višestambenu zgradu na zadanu česticu = sukladno odrednicama prostornog plana",
+       "dobar": "Smjestiti višestambenu zgradu na zadanu česticu sukladno odrednicama prostornog plana te odrediti prilazne prometnice"
+      },
+      {
+       "ishod": "Nacrtati sve dijelove glavnog projekta",
+       "dobar": "Nacrtati sve dijelove glavnog projekta i katalog stanova"
+      }
+     ]
+    },
+    {
+     "id": "visestambene-zgrade-siu2",
+     "naziv": "Zgrade javne namjene",
+     "csvet": 1,
+     "teme": [
+      "Analiza izvedenih javnih zgrada (tlocrti, oblikovanje, konstrukcija)",
+      "Klasifikacija javnih zgrada",
+      "Komunalne zgrade",
+      "Ugostiteljske i turističke zgrade",
+      "Zgrade za trgovinu",
+      "Zgrade za odgoj i obrazovanje",
+      "Zgrade za kulturu",
+      "Administrativno - poslovne zgrade",
+      "Zgrade za sport i slobodno vrijeme",
+      "Zdravstvene ustanove",
+      "Socijalne ustanove"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Identificirati tlocrtna rješenja, oblikovanje i konstrukciju istaknutih primjera javnih zgrada",
+       "dobar": "dentificirati tlocrtna rješenja, oblikovanje i konstrukciju istaknutih primjera javnih zgrada u vlastitom okruženju"
+      },
+      {
+       "ishod": "Identificirati značajke zgrada za odgoj i obrazovanje te objekata socijalne skrbi",
+       "dobar": "Identificirati značajke zgrada za odgoj i obrazovanje te objekata socijalne skrbi i predložiti modernizaciju fasade"
+      },
+      {
+       "ishod": "Identificirati značajke administrativno-poslovnih zgrada",
+       "dobar": "Identificirati značajke administrativno-poslovnih zgrada navodeći prednosti i nedostatke"
+      },
+      {
+       "ishod": "Identificirati temeljne značajke zgrada zdravstvenih ustanova",
+       "dobar": "dentificirati temeljne značajke zgrada zdravstvenih ustanova i argumentirati razloge za primjenu"
+      },
+      {
+       "ishod": "Identificirati temeljne značajke sportskih objekata",
+       "dobar": "Identificirati temeljne značajke sportskih objekata uz osvrt na njihovu korisnost za društvo"
+      },
+      {
+       "ishod": "Identificirati značajke ugostiteljskih i turističkih objekata",
+       "dobar": "Identificirati značajke ugostiteljskih i turističkih objekata i njihovu ulogu u promoviranju svojega kraja"
+      },
+      {
+       "ishod": "Identificirati značajke zgrada za kulturu",
+       "dobar": "Identificirati značajke zgrada za kulturu i navesti svjetske primjere"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "energetski-ucinkovita-gradnja",
+   "naziv": "Energetski učinkovita gradnja",
+   "razred": 4,
+   "status": "obvezni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "energetski-ucinkovita-gradnja-siu1",
+     "naziv": "Niskoenergetska i pasivna kuća",
+     "csvet": 2,
+     "teme": [
+      "Energetski pokazatelji zgrade - ocjena potrošnje energije u zgradi",
+      "Analiza ukupnih energetskih potreba objekta",
+      "Principi izvedbe energetski neovisnih građevina, pasivne kuće",
+      "Potrošnja energije niskoenergetske, pasivne kuće, nul-energetske zgrade",
+      "Analiza energetski učinkovitih sustava grijanja/hlađenja, ventilacije - dizalice topline, aktivni sunčani sustavi, sustavi daljinskoga / blokovskog grijanja / hlađenja",
+      "Analiza potrošnje vode i sanitarne tople vode",
+      "Analiza potreba i potrošnje električne energije",
+      "Sustavi povrata otpadne topline (rekuperacija, regeneracija)",
+      "Sustav regulacije (centralne, automatske) i nove tehnologije za uštedu energije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti temeljna načela i značajke energetski učinkovite i = održive gradnje",
+       "dobar": "Razmotriti primjere izvedbi energetski učinkovite i održive gradnje"
+      },
+      {
+       "ishod": "Opisati svojstva niskoenergetske kuće, pasivne kuće, kuće = nulte energije, autonomne kuće i kuće s viškom energije",
+       "dobar": "Prezentirati izvedbe niskoenergetske kuće, kuće nulte energije, autonomne kuće i kuće s viškom energije"
+      },
+      {
+       "ishod": "Analizirati potrošnju energije niskoenergetske i pasivne kuće",
+       "dobar": "Generirati izračun potrebne toplinske energije u niskoenergetskoj i pasivnoj kući"
+      },
+      {
+       "ishod": "Analizirati izvedbe učinkovitih sustava grijanja niskoenergetske i pasivne kuće",
+       "dobar": "Predložiti tehnički učinkovite sustave niskoenergetskih i pasivnih kuća - dizalice topline"
+      },
+      {
+       "ishod": "Analizirati projektiranje pasivne solarne kuće",
+       "dobar": "Osmisliti primjer projekta pasivne solarne kuće"
+      },
+      {
+       "ishod": "Analizirati projekte uštede energije i pametnog upravljačkog sustava obiteljske kuće",
+       "dobar": "Predložiti primjer tehničke izvedbe uštede energije i pametnog upravljačkog sustava obiteljske kuće"
+      }
+     ]
+    },
+    {
+     "id": "energetski-ucinkovita-gradnja-siu2",
+     "naziv": "Energetsko vrednovanje zgrada",
+     "csvet": 2,
+     "teme": [
+      "Indikatori održivosti zgrada, sustavi klasifikacije i certificiranja zgrada",
+      "Uloga i značaj provedbe EC zgrada, propisi iz energetske učinkovitosti",
+      "Faze i postupci provedbe energetskoga audita zgrade",
+      "Metode definiranja temperaturnih zona i granica grijanoga prostora objekta",
+      "Analiza građevinsko/arhitektonskih značajki objekta potrebnih za proračun",
+      "Priprema i unos podataka za izračun energetskoga certifikata",
+      "Izrada energetskoga proračuna - generiranje energetskog certifikata",
+      "Dokumentiranje i postupak izrade izvješća energetskog pregleda zgrade"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Analizirati indikatore održivosti zgrada - energetsko, ekonomsko i ekološko valoriziranje",
+       "dobar": "Ustanoviti indikatore održivosti zgrada te kriterije energetskog, ekonomskog i ekološkog vrednovanja zgrada"
+      },
+      {
+       "ishod": "Odrediti svrhu i načine provedbe energetskog vrednovanja i energetskog certificiranja zgrada",
+       "dobar": "Ustanoviti zakonske obveze investitora za energetsko certificiranje zgrada i načine provedbe istog"
+      },
+      {
+       "ishod": "Analizirati postupke audita na objektima u svrhu utvrđivanja energetskog stanja objekta",
+       "dobar": "Planirati ogovarajuće postupke audita građevinskog dijela zgrade u svrhu utvrđivanja energetskog stanja objekta"
+      },
+      {
+       "ishod": "Izraditi energetski certifikat s jednostavnim tehničkim sustavom",
+       "dobar": "Generirati energetski certifikat zgrade u dijelu koji se odnosi na građevinski dio zgrade"
+      },
+      {
+       "ishod": "Izraditi izvješće o energetskom pregledu zgrade",
+       "dobar": "Sastaviti izvješće o provedenom dijelu energetskog pregleda zgrade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "racunalno-modeliranje-instalacija-i-kalkulacija",
+   "naziv": "Računalno modeliranje instalacija i kalkulacija",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "racunalno-modeliranje-instalacija-i-kalkulacija-siu1",
+     "naziv": "3D računalno modeliranje instalacija zgrade",
+     "csvet": 2,
+     "teme": [
+      "BIM model",
+      "Instalacije vodovoda i kanalizacije"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Izraditi BIM model instalacije vodovoda na zadanom modelu obiteljske kuće na razini glavnog projekta",
+       "dobar": "Prezentirati izrađeni BIM model instalacije vodovoda na zadanom modelu obiteljske kuće na razini glavnog projekta"
+      },
+      {
+       "ishod": "Izraditi BIM model instalacije kanalizacije na zadanom modelu obiteljske kuće na razini glavnog projekta",
+       "dobar": "Prezentirati izrađeni BIM model instalacije kanalizacije na zadanom modelu obiteljske kuće na razini glavnog projekta"
+      },
+      {
+       "ishod": "Izraditi izometrijsku shemu instalacija vodovoda i kanalizacije",
+       "dobar": "Prezentirati izrađenu izometrijsku shemu instalacija vodovoda i kanalizacije"
+      },
+      {
+       "ishod": "Pripremiti i pretvoriti nacrte u elektronički zapis",
+       "dobar": "Prezentirati pripremljene nacrte koristeći se digitalnim alatima"
+      },
+      {
+       "ishod": "Generirati specifikaciju opreme i materijala iz BIM modela",
+       "dobar": "Kreirati specifikaciju opreme i materijala iz BIM modela"
+      }
+     ]
+    },
+    {
+     "id": "racunalno-modeliranje-instalacija-i-kalkulacija-siu2",
+     "naziv": "Računalno modeliranje kalkulacija građevina",
+     "csvet": 2,
+     "teme": [
+      "Elementi BIM modela",
+      "Analize cijena",
+      "Troškovnik građevine",
+      "Sudionici u procesu projektiranja"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Generirati količine radova iz BIM modela zadane građevine",
+       "dobar": "Interpretirati generirane količine radova iz BIM modela zadane građevine"
+      },
+      {
+       "ishod": "Analizirati cijene BIM modela zadane građevine",
+       "dobar": "Interpretirati analizirane cijene BIM modela zadane građevine"
+      },
+      {
+       "ishod": "Izraditi troškovnik građevine",
+       "dobar": "Prezentirati izrađeni troškovnik građevine"
+      },
+      {
+       "ishod": "Prilagoditi BIM model za praćenje radova na gradilištu",
+       "dobar": "Interpretirati prilagođeni BIM model za praćenje radova na gradilištu sa svim sudionicima projekta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "graditeljsko-nasljede-i-krajobrazna-arhitektura",
+   "naziv": "Graditeljsko nasljeđe i krajobrazna arhitektura",
+   "razred": 4,
+   "status": "izborni",
+   "grupa": null,
+   "csvet": 4,
+   "siu": [
+    {
+     "id": "graditeljsko-nasljede-i-krajobrazna-arhitektura-siu1",
+     "naziv": "Graditeljsko nasljeđe",
+     "csvet": 2,
+     "teme": [
+      "Pojam graditeljskoga nasljeđa",
+      "Vrijednost graditeljskoga nasljeđa",
+      "Vrste graditeljskoga nasljeđa - graditeljske cjeline, povijesne građevine, arheološka nalazišta",
+      "Konzervacija i održavanje",
+      "Adaptacija",
+      "Revitalizacija",
+      "Rekompozicija (anastiloza)",
+      "Restauracija",
+      "Rekonstrukcija; faksimilska rekonstrukcija; nova izgradnja",
+      "Interpolacije",
+      "Dislokacija",
+      "Replika i muzeji na otvorenom"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Navesti odrednice Zakona o zaštiti i očuvanju kulturnih dobara",
+       "dobar": "Primijeniti odrednice Zakona o zaštiti i očuvanju kulturnih dobara"
+      },
+      {
+       "ishod": "Objasniti pojmove valorizacija, kategorizacija, konzerviranje, obnova i rekonstrukcija te revitalizacija graditeljske baštine",
+       "dobar": "Primijeniti valorizaciju, kategorizaciju, konzerviranje, obnovu i rekonstrukciju te revitalizaciju graditeljske baštine na primjerima"
+      },
+      {
+       "ishod": "Analizirati primijenjene materijale povijesne konstrukcije od drveta, opeke i kamena",
+       "dobar": "Analizirati primijenjene materijale i skicirati postojeće povijesne konstrukcije od drveta, opeke i kamena na licu mjesta"
+      },
+      {
+       "ishod": "Navesti uzroke propadanja i metode zaštite i obnove = građevina",
+       "dobar": "Objasniti uzroke propadanja i metode zaštite i obnove građevina na primjerima"
+      },
+      {
+       "ishod": "Priedložiti građevinske radove na revitalizaciji ili obnovi objekta nakon fotodokumentiranja",
+       "dobar": "Načiniti fotodokumentaciju i sastaviti prijedlog građevinskih radova na revitalizaciji ili obnovi objekta"
+      }
+     ]
+    },
+    {
+     "id": "graditeljsko-nasljede-i-krajobrazna-arhitektura-siu2",
+     "naziv": "Krajobrazna arhitektura",
+     "csvet": 2,
+     "teme": [
+      "Pojam: krajobraz",
+      "Krajobrazno oblikovanje, ekološko oblikovanje",
+      "Vrtovi i parkovi",
+      "Elementi projekta krajobrazne arhitekture",
+      "Drveće, grmlje, cvjetne vrste i travnjaci - primjena",
+      "Materijali i konstrukcije",
+      "Idejno rješenje krajobraznog uređenja vrta (čestice)"
+     ],
+     "ishodi": [
+      {
+       "ishod": "Odrediti elemente projekata krajobrazne arhitekture",
+       "dobar": "Analizirati elemente projekata krajobrazne arhitekture"
+      },
+      {
+       "ishod": "Nabrojiti obilježja i primjenu drveća, grmlja, cvjetnih = vrsta i travnjaka",
+       "dobar": "Objasniti obilježja i primjenu drveća, grmlja, cvjetnih vrsta i travnjaka"
+      },
+      {
+       "ishod": "Navesti konstrukcije i materijale primjenjive u krajobraznoj arhitekturi",
+       "dobar": "Navesti konstrukcije i materijale primjenjive u krajobraznoj arhitekturi za određeni primjer"
+      },
+      {
+       "ishod": "Izraditi idejno rješenje krajobraznog uređenja vrta obiteljske kuće",
+       "dobar": "Izraditi idejno rješenje krajobraznog uređenja vrta obiteljske kuće na složenijem primjeru (individualni zadatci)"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
