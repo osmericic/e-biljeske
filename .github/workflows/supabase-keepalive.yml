@@ -21,4 +21,7 @@ jobs:
             -w "\nHTTP %{http_code}\n"
 
       - name: Drži zakazani workflow uključenim
-        uses: gautamkrishnar/keepalive-workflow@v2
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X PUT "repos/${{ github.repository }}/actions/workflows/supabase-keepalive.yml/enable"
