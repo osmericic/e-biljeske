@@ -631,3 +631,74 @@ input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; }
   body { background: #E8E8ED; }
   .navbar { border-radius: 0; }
 }
+
+/* ============================================================
+   Kurikul – odabir zanimanja, modula, SIU i ishoda
+   ============================================================ */
+.kur-select {
+  width: 100%;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--text);
+  background: var(--gray6);
+  border: 1px solid var(--gray5);
+  border-radius: 10px;
+  padding: 9px 12px;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--text3) 50%),
+                    linear-gradient(135deg, var(--text3) 50%, transparent 50%);
+  background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  padding-right: 32px;
+  text-overflow: ellipsis;
+}
+.kur-select:disabled { color: var(--text4); }
+.kur-select:focus { border-color: var(--blue); }
+.kur-status {
+  font-size: 13px;
+  color: var(--text3);
+  padding: 0 16px 12px;
+}
+.kur-status:empty { display: none; }
+.kur-status.error { color: var(--red); }
+
+.ishod-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 12px 16px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--text);
+  border-bottom: 0.5px solid var(--sep);
+  transition: background 0.15s;
+}
+.ishod-item:active { background: var(--gray6); }
+.ishod-mark {
+  flex-shrink: 0;
+  min-width: 82px;
+  margin-top: 1px;
+  padding: 3px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text4);
+  background: var(--gray6);
+  border: 1px solid var(--gray5);
+}
+.ishod-item[data-state="1"] .ishod-mark { color: #fff; background: var(--green);  border-color: var(--green); }
+.ishod-item[data-state="2"] .ishod-mark { color: #fff; background: var(--orange); border-color: var(--orange); }
+.ishod-item[data-state="3"] .ishod-mark { color: #fff; background: var(--red);    border-color: var(--red); }
+.ishod-text { flex: 1; }
+.kur-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 16px 14px;
+}

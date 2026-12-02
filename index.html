@@ -31,6 +31,54 @@
 
   <main class="content">
 
+    <!-- Kurikul -->
+    <div class="section-label">Kurikul <span class="label-opt">(neobavezno)</span></div>
+    <div class="card">
+      <div class="cell">
+        <span class="cell-label">Ishodi iz kurikula</span>
+        <div class="segmented" id="kurModeControl" role="group">
+          <button type="button" class="seg-btn active" data-value="off">Ne</button>
+          <button type="button" class="seg-btn" data-value="on">Da</button>
+        </div>
+      </div>
+      <div id="kurPanel" style="display:none">
+        <div class="cell-sep"></div>
+        <div class="cell cell-col">
+          <span class="cell-label">Zanimanje</span>
+          <select id="kurZanimanje" class="kur-select"></select>
+        </div>
+        <div class="cell-sep"></div>
+        <div class="cell cell-col">
+          <span class="cell-label">Razred</span>
+          <select id="kurRazred" class="kur-select"></select>
+        </div>
+        <div class="cell-sep"></div>
+        <div class="cell cell-col">
+          <span class="cell-label">Modul</span>
+          <select id="kurModul" class="kur-select"></select>
+        </div>
+        <div class="cell-sep"></div>
+        <div class="cell cell-col">
+          <span class="cell-label">Skup ishoda učenja (SIU)</span>
+          <select id="kurSiu" class="kur-select"></select>
+        </div>
+        <p id="kurStatus" class="kur-status"></p>
+      </div>
+    </div>
+
+    <!-- Ishodi odabranog SIU -->
+    <div id="ishodiSection" style="display:none">
+      <div class="section-label">Ishodi učenja</div>
+      <p class="results-hint">Dodir na ishod: ostvaren → djelomično → nije ostvaren → bez oznake. U bilješku ulaze samo označeni.</p>
+      <div class="card">
+        <div id="ishodiList"></div>
+        <div class="kur-actions">
+          <button type="button" class="type-btn" id="ishodiAllBtn">Sve ostvareno</button>
+          <button type="button" class="type-btn" id="ishodiClearBtn">Očisti oznake</button>
+        </div>
+      </div>
+    </div>
+
     <!-- Tema -->
     <div class="section-label">Tema / Sadržaj</div>
     <div class="card">
