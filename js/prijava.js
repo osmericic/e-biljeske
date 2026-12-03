@@ -62,6 +62,21 @@
       .catch(function(e) { gate(true, e.message); })
       .then(function() { btn.disabled = false; btn.textContent = 'Prijava'; authBusy = false; });
   });
+  /* Chrome ne smije sam upisati spremljene podatke: polja su zaključana dok ih korisnik
+     ne klikne ili ne počne tipkati, a sve što preglednik ipak upiše briše se */
+  var tipkano = false;
+  ['gateEmail', 'gatePass'].forEach(function(id) {
+    var el = byId(id);
+    function otkljucaj() { tipkano = true; el.removeAttribute('readonly'); }
+    el.addEventListener('pointerdown', otkljucaj);
+    el.addEventListener('keydown', otkljucaj);
+  });
+  function ocisti() {
+    if (tipkano) return;
+    byId('gateEmail').value = ''; byId('gatePass').value = '';
+  }
+  [150, 600, 1500].forEach(function(t) { setTimeout(ocisti, t); });
+
   byId('gateEmail').addEventListener('keydown', function(e) { if (e.key === 'Enter') { e.preventDefault(); byId('gatePass').focus(); } });
   byId('gateEye').addEventListener('click', function() {
     var p = byId('gatePass'), on = p.type === 'password';
