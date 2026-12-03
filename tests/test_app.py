@@ -45,7 +45,7 @@ async def main():
         await pg.goto(BASE + "/index.html")
         await pg.wait_for_selector("#authGate", state="visible")
         provjeri(True, "bez prijave prikazuje se zaslon za prijavu")
-        await pg.fill("#gateEmail", "admin@x"); await pg.fill("#gatePass", "krivo"); await pg.click("#gateBtn")
+        await pg.click("#gateEmail"); await pg.fill("#gateEmail", "admin@x"); await pg.click("#gatePass"); await pg.fill("#gatePass", "krivo"); await pg.click("#gateBtn")
         await pg.wait_for_timeout(300)
         provjeri("Pogrešan" in await pg.inner_text("#gateError"), "kriva lozinka javlja grešku")
 
@@ -111,6 +111,8 @@ async def main():
         # --- Odjava
         await pg.click("#navLogout"); await pg.wait_for_timeout(3000)
         provjeri(await pg.is_visible("#authGate"), "nakon odjave ponovno je potrebna prijava")
+        provjeri(await pg.input_value("#gateEmail") == "" and await pg.get_attribute("#gateEmail", "readonly") is not None,
+                 "polja za prijavu su prazna i preglednik ih ne popunjava sam")
         await b.close()
 
     print("\n" + ("SVI TESTOVI PROŠLI" if not greske else "NEUSPJELO: %d" % len(greske)))
