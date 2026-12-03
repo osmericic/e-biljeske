@@ -164,10 +164,33 @@ byId('generateBtn').addEventListener('click', function() {
   }
 
   renderNotes(notes);
+  otvoriBiljeske();
+});
+
+/* ============================================================
+   Ploča s bilješkama (klizi s desne strane)
+   ============================================================ */
+function otvoriBiljeske() {
+  var n = byId('noteCards').children.length;
   byId('resultsSection').style.display = '';
-  setTimeout(function() {
-    byId('resultsSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }, 80);
+  byId('notesBackdrop').style.display = '';
+  byId('showNotesCount').textContent = n ? '(' + n + ')' : '';
+  byId('showNotesBtn').style.display = n ? '' : 'none';
+  byId('resultsSection').scrollTop = 0;
+}
+function zatvoriBiljeske() {
+  byId('resultsSection').style.display = 'none';
+  byId('notesBackdrop').style.display = 'none';
+}
+function skriBiljeske() {           /* nova postavka: stare bilješke više ne vrijede */
+  zatvoriBiljeske();
+  byId('showNotesBtn').style.display = 'none';
+}
+byId('closeNotesBtn').addEventListener('click', zatvoriBiljeske);
+byId('notesBackdrop').addEventListener('click', zatvoriBiljeske);
+byId('showNotesBtn').addEventListener('click', otvoriBiljeske);
+document.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape' && byId('resultsSection').style.display !== 'none') zatvoriBiljeske();
 });
 
 /* ============================================================

@@ -19,7 +19,7 @@
     var iz = izbor(), sv = svijetlaSad(iz);
     document.documentElement.classList.toggle('tamna', !sv);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', sv ? '#7A5BB8' : '#1E1537');
+    if (meta) meta.setAttribute('content', sv ? '#14325A' : '#0B1626');
     var gumbi = document.querySelectorAll('[data-tema]');
     for (var i = 0; i < gumbi.length; i++) {
       gumbi[i].classList.toggle('active', gumbi[i].getAttribute('data-tema') === iz);

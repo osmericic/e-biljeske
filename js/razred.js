@@ -35,7 +35,7 @@ function setWorkMode(mode) {
   byId('scoreGot').style.display = raz ? 'none' : '';
   byId('scoreSep').style.display = raz ? 'none' : '';
   byId('scoreLabel').textContent = raz ? 'Ukupno bodova' : 'Ostvareno / Ukupno';
-  byId('resultsSection').style.display = 'none';
+  skriBiljeske();
   byId('emptyState').style.display = '';
   if (!raz) byId('uceniciBlock').style.display = 'none';
   else if (razredUcenici.length) byId('uceniciBlock').style.display = '';
@@ -434,10 +434,7 @@ function generateRazred(topic) {
   });
   if (!items.length) { showToast('Nijednom učeniku nije odabrana ocjena ni ishod.'); return; }
   renderNotes(items);
-  byId('resultsSection').style.display = '';
-  setTimeout(function() {
-    byId('resultsSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
-  }, 80);
+  otvoriBiljeske();
 }
 
 /* -- Promjena prijave u drugoj kartici: osvježi prikaz razreda -- */
