@@ -1,0 +1,28 @@
+name: Testovi
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  testovi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalacija
+        run: |
+          pip install playwright openpyxl
+          python -m playwright install --with-deps chromium
+      - name: Provjera JSON datoteka
+        run: |
+          for f in data/predlosci.json data/kurikuli/*.json; do python -m json.tool "$f" > /dev/null || exit 1; done
+      - name: Testovi aplikacije
+        run: |
+          python -m http.server 8765 &
+          sleep 2
+          python tests/test_app.py
