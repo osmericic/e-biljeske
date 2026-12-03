@@ -503,7 +503,7 @@ function renderNotes(notes) {
       footer.className = 'note-footer';
       var count = document.createElement('span');
       count.className = 'note-count';
-      function upd() { count.textContent = body.innerText.trim().length + ' znakova'; }
+      function upd() { var n = body.innerText.trim().length; count.textContent = n + ' ' + znakova(n); }
       upd();
       body.addEventListener('input', upd);
 
@@ -524,6 +524,14 @@ function renderNotes(notes) {
     })(notes[i], i);
   }
   if (tracked) updateCopyProgress();
+}
+
+/* Hrvatski množinski oblik: 1, 21 znak · 2–4, 22 znaka · 5–20, 25 znakova */
+function znakova(n) {
+  var d = n % 10, s = n % 100;
+  if (d === 1 && s !== 11) return 'znak';
+  if (d >= 2 && d <= 4 && (s < 12 || s > 14)) return 'znaka';
+  return 'znakova';
 }
 
 var COPY_ICON =
