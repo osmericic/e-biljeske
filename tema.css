@@ -28,6 +28,13 @@ body.dash {
   --r-xl:        14px;
   --shadow:      none;
   --font:        'Inter', 'Segoe UI', -apple-system, Arial, sans-serif;
+  --acc-text:    var(--acc-text);
+  --link:        #60A5FA;
+  --ok-text:     var(--ok-text);
+  --ok-bg:       #131A16;
+  --fade:        rgba(10,11,14,0);
+  --line2:       #363A42;
+  --seg-shadow:  0 1px 2px rgba(0,0,0,0.4);
   background: var(--bg);
   color: var(--text);
   color-scheme: dark;
@@ -99,7 +106,7 @@ body.dash .content { max-width: 1400px; padding: 18px 32px 0; margin: 0; }
   body.dash .layout { grid-template-columns: 440px minmax(0, 1fr); gap: 24px; }
   body.dash .col-left { top: 18px; max-height: calc(100vh - 36px); }
 }
-body.dash .gen-wrap { background: linear-gradient(to bottom, rgba(10,11,14,0), var(--bg) 35%); }
+body.dash .gen-wrap { background: linear-gradient(to bottom, var(--fade), var(--bg) 35%); }
 
 /* ---------- Kartice i oznake ---------- */
 body.dash .card {
@@ -121,7 +128,7 @@ body.dash .type-btn.active { background: var(--blue); border-color: var(--blue);
 /* Segmentirani prekidači */
 body.dash .segmented { background: var(--bg); border: 1px solid var(--sep); }
 body.dash .seg-btn { color: var(--text3); }
-body.dash .segmented .seg-btn.active { background: var(--surface3); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,0.4); }
+body.dash .segmented .seg-btn.active { background: var(--surface3); color: var(--text); box-shadow: var(--seg-shadow); }
 
 /* Polja za unos */
 body.dash .topic-input, body.dash .score-input, body.dash .bod-input, body.dash .kur-select, body.dash .login-input {
@@ -151,12 +158,12 @@ body.dash .btn-generate {
 }
 body.dash .btn-generate:hover { background: linear-gradient(90deg, #1D4ED8, #2563EB); box-shadow: 0 10px 26px rgba(37,99,235,0.38); }
 
-body.dash .link-btn { color: #60A5FA; }
-body.dash kbd { background: var(--surface3); color: var(--text2); border-color: #363A42; }
+body.dash .link-btn { color: var(--link); }
+body.dash kbd { background: var(--surface3); color: var(--text2); border-color: var(--line2); }
 
 /* Prazno stanje */
 body.dash .empty-state {
-  border: 1px dashed #2C3038; border-radius: 14px; color: var(--text3); background: rgba(21,23,28,0.5);
+  border: 1px dashed var(--gray3); border-radius: 14px; color: var(--text3); background: transparent;
 }
 body.dash .empty-state b, body.dash .empty-state strong { color: var(--text); }
 
@@ -169,18 +176,18 @@ body.dash .note-text:focus { background: var(--surface2); box-shadow: inset 0 0 
 body.dash .note-footer { border-top: 1px solid var(--sep); }
 body.dash .note-count { color: var(--text4); }
 body.dash .note-student { color: var(--text); }
-body.dash .btn-copy { background: var(--accent-soft); border: 1px solid var(--accent-line); color: #93C5FD; }
+body.dash .btn-copy { background: var(--accent-soft); border: 1px solid var(--accent-line); color: var(--acc-text); }
 body.dash .btn-copy:hover { background: rgba(59,130,246,0.2); }
-body.dash .btn-copy.copied { background: rgba(34,197,94,0.14); border-color: rgba(34,197,94,0.4); color: #4ADE80; }
-body.dash .note-card.copied { border-color: rgba(34,197,94,0.45); background: #131A16; }
-body.dash .note-card.copied .note-header::after { color: #4ADE80; }
+body.dash .btn-copy.copied { background: rgba(34,197,94,0.14); border-color: rgba(34,197,94,0.4); color: var(--ok-text); }
+body.dash .note-card.copied { border-color: rgba(34,197,94,0.45); background: var(--ok-bg); }
+body.dash .note-card.copied .note-header::after { color: var(--ok-text); }
 body.dash .copy-progress { background: var(--surface); border-color: var(--sep); color: var(--text2); }
 body.dash .copy-progress.done { background: #16A34A; border-color: #16A34A; color: #fff; }
 
 /* ---------- Ishodi ---------- */
 body.dash .ishod-item { color: var(--text2); border-color: var(--sep); }
 body.dash .ishod-item:hover { background: var(--surface2); }
-body.dash .ishod-mark { border-color: #3A3E46; background: var(--bg); }
+body.dash .ishod-mark { border-color: var(--gray3); background: var(--bg); }
 body.dash .ishod-text { color: var(--text2); }
 
 /* ---------- Razred (tablica) ---------- */
@@ -192,9 +199,9 @@ body.dash .ucenik.focus { background: rgba(59,130,246,0.12); box-shadow: inset 3
 body.dash .ucenik-ime { color: var(--text); }
 body.dash .ucenik-rb { color: var(--text4); }
 body.dash .g-btn { background: var(--surface2); border: 1px solid var(--sep); color: var(--text2); }
-body.dash .g-btn:hover:not(.active) { border-color: var(--accent-line); color: #93C5FD; }
+body.dash .g-btn:hover:not(.active) { border-color: var(--accent-line); color: var(--acc-text); }
 body.dash .g-btn.active { color: #fff; border-color: transparent; }
-body.dash .ucenik-ishodi-btn { background: var(--accent-soft); color: #93C5FD; }
+body.dash .ucenik-ishodi-btn { background: var(--accent-soft); color: var(--acc-text); }
 body.dash .ucenik-ishodi { background: var(--bg); }
 
 /* ---------- Modal i obavijest ---------- */
@@ -202,7 +209,7 @@ body.dash .modal-sheet { background: var(--surface); border: 1px solid var(--sep
 body.dash .modal-title { color: var(--text); }
 body.dash .modal-desc, body.dash .modal-school { color: var(--text3); }
 body.dash .modal-handle { background: var(--gray4); }
-body.dash .toast { background: var(--surface3); color: var(--text); border: 1px solid #363A42; }
+body.dash .toast { background: var(--surface3); color: var(--text); border: 1px solid var(--line2); }
 
 /* Uske širine: bočna traka postaje traka na vrhu */
 @media (max-width: 900px) {
@@ -234,9 +241,72 @@ body.dash.admin .icon-btn:hover { background: var(--surface2); color: var(--text
 body.dash.admin .content { max-width: 860px; margin: 0 auto; padding: 24px 24px 0; }
 body.dash .file-input { color: var(--text2); }
 body.dash .file-input::file-selector-button {
-  color: #93C5FD; background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 8px;
+  color: var(--acc-text); background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 8px;
 }
 body.dash .x-group { color: var(--text3); border-color: var(--sep); }
 body.dash.admin .ucenik { border-color: var(--sep); }
 body.dash.admin .type-btn.active { background: var(--blue); border-color: var(--blue); color: #fff; }
-body.dash.admin .card a { color: #60A5FA; }
+body.dash.admin .card a { color: var(--link); }
+
+/* ---------- Svijetla tema (danju) ---------- */
+html.svijetla body.dash {
+  --blue:        #2563EB;
+  --accent-soft: rgba(37,99,235,0.08);
+  --accent-line: rgba(37,99,235,0.28);
+  --bg:          #F3F5F8;
+  --side:        #FFFFFF;
+  --surface:     #FFFFFF;
+  --surface2:    #F3F5F8;
+  --surface3:    #E8ECF1;
+  --text:        #14171C;
+  --text2:       #353C46;
+  --text3:       #687180;
+  --text4:       #9AA2AD;
+  --sep:         #E2E6EB;
+  --gray3:       #C9CFD7;
+  --gray4:       #D6DBE1;
+  --gray5:       #E4E8ED;
+  --gray6:       #F3F5F8;
+  --acc-text:    #1D4ED8;
+  --link:        #2563EB;
+  --ok-text:     #15803D;
+  --ok-bg:       #F1FAF4;
+  --fade:        rgba(243,245,248,0);
+  --line2:       #D3D9E0;
+  --seg-shadow:  0 1px 3px rgba(16,24,40,0.12);
+  color-scheme: light;
+}
+html.svijetla body.dash .card,
+html.svijetla body.dash .note-card { box-shadow: 0 1px 2px rgba(16,24,40,0.04); }
+html.svijetla body.dash .segmented .seg-btn.active { background: #fff; }
+html.svijetla body.dash .topic-input, html.svijetla body.dash .score-input,
+html.svijetla body.dash .bod-input, html.svijetla body.dash .kur-select,
+html.svijetla body.dash .login-input { background-color: #F7F8FA; }
+html.svijetla body.dash .modal-backdrop { background: rgba(15,23,42,0.35); }
+html.svijetla body.dash .ucenik.focus { background: rgba(37,99,235,0.07); }
+html.svijetla body * { scrollbar-color: #C9CFD7 transparent; }
+
+/* ---------- Prekidač teme ---------- */
+.tema-switch {
+  display: flex; gap: 2px; padding: 3px; border-radius: 10px;
+  background: var(--bg); border: 1px solid var(--sep);
+}
+body.dash .tema-switch button {
+  flex: 1; display: flex; align-items: center; justify-content: center; gap: 6px;
+  height: 30px; padding: 0 8px; border-radius: 7px; border: 0; background: none;
+  color: var(--text3); font-size: 12.5px; font-weight: 500; cursor: pointer;
+}
+body.dash .tema-switch button:hover { color: var(--text); }
+body.dash .tema-switch button.active { background: var(--surface3); color: var(--text); box-shadow: var(--seg-shadow); }
+html.svijetla body.dash .tema-switch button.active { background: #fff; }
+.sb-tema { margin-top: auto; padding: 0 2px 12px; }
+.sb-tema .sb-label { padding: 0 8px 8px; }
+.sb-tema + .sb-user { margin-top: 0; }
+body.dash.admin .navbar-inner { gap: 14px; }
+body.dash.admin .tema-switch { margin-left: auto; }
+body.dash.admin .tema-switch button span { display: none; }
+html.svijetla body.dash .kur-status.error, html.svijetla body.dash .topic-error { color: #DC2626; }
+html.svijetla body.dash .nav-logout:hover { color: #DC2626; }
+body.dash.admin .navbar-title { color: var(--text); }
+body.dash.admin .navbar-school { color: var(--text3); }
+html.svijetla body.dash .sb-logo, html.svijetla body.dash.admin .school-logo { box-shadow: 0 0 0 1px var(--sep); }

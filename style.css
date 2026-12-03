@@ -974,6 +974,14 @@ body.admin .content, body.admin .navbar-inner { max-width: 860px; }
 .gate-field input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent;
   font: inherit; font-size: 14.5px; color: #15181D; }
 .gate-field input::placeholder { color: #8A929C; }
+.gate-field input:-webkit-autofill,
+.gate-field input:-webkit-autofill:hover,
+.gate-field input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #15181D; caret-color: #15181D;
+  -webkit-box-shadow: 0 0 0 40px transparent inset;
+  transition: background-color 600000s 0s, color 600000s 0s;
+}
+.gate-field input::selection { background: rgba(37,99,235,0.2); }
 .gate-eye { display: flex; border: 0; background: none; padding: 4px; color: #7A828C; cursor: pointer; border-radius: 6px; }
 .gate-eye:hover { color: #15181D; }
 .gate-eye .eye-on, .gate-eye.on .eye-off { display: none; }
