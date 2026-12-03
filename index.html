@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#1C1C1E">
   <title>e-bilješke</title>
-  <link rel="stylesheet" href="style.css?v=20261203-3">
+  <link rel="stylesheet" href="style.css?v=20261203-4">
 </head>
 <body>
 
@@ -270,32 +270,41 @@
 
   <div id="toast" class="toast" role="alert"></div>
 
-  <!-- Activation Overlay -->
   <!-- Prijava (obvezna) -->
   <div id="authGate" style="display:none">
-    <div class="activation-sheet">
-      <div class="activation-logo">
-        <img src="skola-logo.png" alt="Tehnička škola Slavonski Brod" width="72" height="72" style="display:block;">
+    <div class="gate-sky" aria-hidden="true"><span class="gate-arc a1"></span><span class="gate-arc a2"></span><span class="gate-cloud c1"></span><span class="gate-cloud c2"></span><span class="gate-cloud c3"></span></div>
+    <form class="gate-card" id="gateForm" autocomplete="on" onsubmit="return false">
+      <div class="gate-icon">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>
       </div>
-      <h1 class="activation-title">e-bilješke</h1>
-      <p class="activation-sub">Prijava nastavnika</p>
-      <input type="email" id="gateEmail" class="activation-input gate-input" placeholder="e-mail" autocomplete="username">
-      <input type="password" id="gatePass" class="activation-input gate-input" placeholder="lozinka" autocomplete="current-password">
-      <p id="gateError" class="activation-error" style="display:none"></p>
-      <button type="button" class="btn-generate" id="gateBtn">Prijava</button>
-      <p class="activation-help">Nemaš korisnički račun ili si zaboravio lozinku?<br>
-        <a href="mailto:slaven.osmericic@gmail.com">slaven.osmericic@gmail.com</a>
-      </p>
-    </div>
+      <h1 class="gate-title">Prijava u e-bilješke</h1>
+      <p class="gate-sub">Tehnička škola Slavonski Brod<br>Bilješke za e-Dnevnik brzo i na jednom mjestu</p>
+      <label class="gate-field">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5v2.2z"/></svg>
+        <input type="email" id="gateEmail" placeholder="E-mail" autocomplete="username">
+      </label>
+      <label class="gate-field">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 8h-1V6a5 5 0 0 0-10 0v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm3.1-9H8.9V6a3.1 3.1 0 0 1 6.2 0v2z"/></svg>
+        <input type="password" id="gatePass" placeholder="Lozinka" autocomplete="current-password">
+        <button type="button" class="gate-eye" id="gateEye" title="Prikaži lozinku" aria-label="Prikaži lozinku">
+          <svg class="eye-off" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17.9 17.9A10.4 10.4 0 0 1 12 20C5 20 1 12 1 12a18.5 18.5 0 0 1 5.1-5.9M9.9 4.2A9.6 9.6 0 0 1 12 4c7 0 11 8 11 8a18.6 18.6 0 0 1-2.2 3.2M14.1 14.1a3 3 0 1 1-4.2-4.2"/><path d="M1 1l22 22"/></svg>
+          <svg class="eye-on" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        </button>
+      </label>
+      <a class="gate-forgot" href="mailto:slaven.osmericic@gmail.com?subject=e-bilje%C5%A1ke%20-%20lozinka">Zaboravljena lozinka?</a>
+      <p id="gateError" class="gate-error" style="display:none"></p>
+      <button type="submit" class="gate-btn" id="gateBtn">Prijava</button>
+      <p class="gate-help">Korisničke račune otvara administrator škole.</p>
+    </form>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js?v=20261203-3"></script>
-  <script src="db.js?v=20261203-3"></script>
-  <script src="js/osnovno.js?v=20261203-3"></script>
-  <script src="js/predlosci.js?v=20261203-3"></script>
-  <script src="js/kurikul.js?v=20261203-3"></script>
-  <script src="js/razred.js?v=20261203-3"></script>
-  <script src="js/prijava.js?v=20261203-3"></script>
+  <script src="config.js?v=20261203-4"></script>
+  <script src="db.js?v=20261203-4"></script>
+  <script src="js/osnovno.js?v=20261203-4"></script>
+  <script src="js/predlosci.js?v=20261203-4"></script>
+  <script src="js/kurikul.js?v=20261203-4"></script>
+  <script src="js/razred.js?v=20261203-4"></script>
+  <script src="js/prijava.js?v=20261203-4"></script>
 </body>
 </html>

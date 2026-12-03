@@ -940,10 +940,53 @@ body.admin .content, body.admin .navbar-inner { max-width: 860px; }
 
 /* Obvezna prijava */
 #authGate {
-  position: fixed; inset: 0; z-index: 1000; background: var(--bg);
+  position: fixed; inset: 0; z-index: 1000; overflow: hidden;
   display: flex; align-items: center; justify-content: center; padding: 24px;
+  background: linear-gradient(180deg, #8FCBEF 0%, #B9DFF5 45%, #E3F2FB 100%);
+  font-family: var(--font);
 }
-.gate-input { text-transform: none; letter-spacing: 0; font-family: var(--font); margin-bottom: 10px; }
+.gate-sky { position: absolute; inset: 0; pointer-events: none; }
+.gate-arc { position: absolute; left: 50%; top: 58%; border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,0.55); transform: translate(-50%, -50%); }
+.gate-arc.a1 { width: 900px; height: 900px; }
+.gate-arc.a2 { width: 1300px; height: 1300px; border-color: rgba(255,255,255,0.35); }
+.gate-cloud { position: absolute; border-radius: 50%; background: #fff; filter: blur(38px); opacity: .85; }
+.gate-cloud.c1 { width: 520px; height: 200px; left: -120px; bottom: -40px; }
+.gate-cloud.c2 { width: 640px; height: 240px; right: -160px; bottom: -70px; }
+.gate-cloud.c3 { width: 420px; height: 150px; left: 35%; bottom: -90px; opacity: .7; }
+.gate-card {
+  position: relative; width: 100%; max-width: 380px; padding: 32px 32px 26px; text-align: center;
+  border-radius: 28px; border: 1px solid rgba(255,255,255,0.9);
+  background: linear-gradient(180deg, rgba(214,242,252,0.92) 0%, rgba(255,255,255,0.96) 55%);
+  box-shadow: 0 20px 50px rgba(40,90,140,0.18), inset 0 1px 0 #fff;
+  backdrop-filter: blur(12px);
+}
+.gate-icon { width: 58px; height: 58px; margin: 0 auto 18px; border-radius: 16px; background: #fff;
+  display: flex; align-items: center; justify-content: center; color: #1C1F24;
+  box-shadow: 0 8px 20px rgba(40,90,140,0.15); }
+.gate-title { font-size: 22px; font-weight: 700; color: #15181D; margin: 0 0 8px; letter-spacing: -0.01em; }
+.gate-sub { font-size: 14px; line-height: 1.5; color: #6B7280; margin: 0 0 24px; }
+.gate-field { display: flex; align-items: center; gap: 10px; height: 44px; padding: 0 12px;
+  margin-bottom: 12px; border-radius: 10px; background: #EEF1F4; color: #7A828C;
+  border: 1px solid transparent; transition: border-color .15s, background .15s; cursor: text; }
+.gate-field:focus-within { background: #fff; border-color: #9DB7D3; }
+.gate-field input { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent;
+  font: inherit; font-size: 14.5px; color: #15181D; }
+.gate-field input::placeholder { color: #8A929C; }
+.gate-eye { display: flex; border: 0; background: none; padding: 4px; color: #7A828C; cursor: pointer; border-radius: 6px; }
+.gate-eye:hover { color: #15181D; }
+.gate-eye .eye-on, .gate-eye.on .eye-off { display: none; }
+.gate-eye.on .eye-on { display: block; }
+.gate-forgot { display: block; text-align: right; font-size: 13px; color: #2A2F36; text-decoration: none; margin: -2px 2px 16px; }
+.gate-forgot:hover { text-decoration: underline; }
+.gate-error { font-size: 13px; color: #B42318; background: #FDECEA; border-radius: 8px; padding: 8px 10px; margin: -4px 0 12px; text-align: left; }
+.gate-btn { width: 100%; height: 46px; border: 0; border-radius: 10px; cursor: pointer;
+  font: inherit; font-size: 15px; font-weight: 600; color: #fff;
+  background: linear-gradient(180deg, #3A3E45 0%, #16181C 100%);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.15); }
+.gate-btn:hover { background: linear-gradient(180deg, #474C54 0%, #1E2126 100%); }
+.gate-btn:disabled { opacity: .7; cursor: default; }
+.gate-help { font-size: 12.5px; color: #8A929C; margin: 16px 0 0; }
 .nav-user-box { display: flex; align-items: center; gap: 10px; margin-right: 6px; }
 .nav-user { color: rgba(255,255,255,0.8); font-size: 13.5px; }
 .nav-logout {
