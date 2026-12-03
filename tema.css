@@ -211,8 +211,10 @@ body.sk .type-btn:hover:not(.active) { background: var(--surface2); color: var(-
 body.sk .type-btn.active { background: var(--blue); border-color: var(--blue); color: #fff; }
 body.sk .segmented { background: var(--surface2); border: 1px solid var(--sep); border-radius: 9px; padding: 3px; }
 body.sk .segmented .seg-btn { color: var(--text3); border-radius: 7px; }
-body.sk .segmented .seg-btn.active { background: var(--surface); color: var(--text); box-shadow: var(--seg-shadow); }
-html.tamna body.sk .segmented .seg-btn.active { background: var(--surface3); }
+body.sk .segmented .seg-btn { font-weight: 500; transition: background .15s, color .15s; }
+body.sk .segmented .seg-btn:hover:not(.active) { color: var(--text); }
+body.sk .segmented .seg-btn.active { background: var(--blue); color: #fff; font-weight: 600; box-shadow: 0 2px 6px rgba(31,95,168,0.30); }
+html.tamna body.sk .segmented .seg-btn.active { color: #0F1722; }
 
 /* Polja */
 body.sk .topic-input, body.sk .score-input, body.sk .bod-input, body.sk .kur-select, body.sk .login-input {
