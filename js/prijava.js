@@ -1,0 +1,74 @@
+/* ============================================================
+   e-bilješke – pristup samo uz prijavu (e-mail i lozinka)
+   Korisnike dodaje administrator u Supabaseu; isključen račun nema pristup.
+   ============================================================ */
+(function() {
+  function gate(show, msg) {
+    byId('authGate').style.display = show ? 'flex' : 'none';
+    document.body.style.overflow = show ? 'hidden' : '';
+    var err = byId('gateError');
+    err.textContent = msg || '';
+    err.style.display = msg ? 'block' : 'none';
+    if (show) setTimeout(function() { byId('gateEmail').focus(); }, 50);
+  }
+
+  function prikaziKorisnika(p, email) {
+    byId('navUser').textContent = (p && p.ime) || email || '';
+    byId('navUserBox').style.display = '';
+    byId('adminLink').style.display = (p && p.is_admin) ? '' : 'none';
+  }
+
+  function provjeri() {
+    if (!DB.ready()) { gate(true, 'Aplikacija nije podešena (config.js).'); return Promise.resolve(); }
+    return DB.session().then(function(sess) {
+      if (!sess) { byId('navUserBox').style.display = 'none'; gate(true); return; }
+      return DB.myProfile(sess.user.id).then(function(p) {
+        if (!p || p.aktivan === false) {
+          return DB.signOut().then(function() {
+            gate(true, 'Korisnički račun nije aktivan. Javi se administratoru.');
+          });
+        }
+        currentProfile = p;
+        prikaziKorisnika(p, sess.user.email);
+        gate(false);
+      });
+    }).catch(function(e) { gate(true, e.message); });
+  }
+
+  /* Lokalni podaci o razredima brišu se pri odjavi (zajednička računala) */
+  function obrisiLokalno() {
+    try {
+      Object.keys(localStorage).forEach(function(k) {
+        if (/^ebilje_(rs_|razred$|token$|device$)/.test(k)) localStorage.removeItem(k);
+      });
+    } catch (e) {}
+  }
+
+  byId('gateBtn').addEventListener('click', function() {
+    var email = byId('gateEmail').value.trim(), pass = byId('gatePass').value;
+    if (!email || !pass) { gate(true, 'Upiši e-mail i lozinku.'); return; }
+    var btn = byId('gateBtn');
+    btn.disabled = true; btn.textContent = 'Prijava…';
+    authBusy = true;
+    DB.signIn(email, pass)
+      .then(function() { byId('gatePass').value = ''; return provjeri(); })
+      .then(function() { if (workMode === 'razred') razredInit(); })
+      .catch(function(e) { gate(true, e.message); })
+      .then(function() { btn.disabled = false; btn.textContent = 'Prijava'; authBusy = false; });
+  });
+  byId('gatePass').addEventListener('keydown', function(e) { if (e.key === 'Enter') byId('gateBtn').click(); });
+  byId('gateEmail').addEventListener('keydown', function(e) { if (e.key === 'Enter') byId('gatePass').focus(); });
+
+  byId('navLogout').addEventListener('click', function() {
+    authBusy = true;
+    DB.signOut().then(function() { obrisiLokalno(); location.reload(); });
+  });
+
+  /* Odjava ili isključen račun u drugoj kartici */
+  DB.onAuthChange(function(uid) { if (!uid && !authBusy) { obrisiLokalno(); location.reload(); } });
+
+  /* stari aktivacijski ključ više se ne koristi */
+  try { localStorage.removeItem('ebilje_token'); } catch (e) {}
+
+  provjeri();
+})();
