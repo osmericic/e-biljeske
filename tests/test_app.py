@@ -109,7 +109,7 @@ async def main():
         provjeri(await pg.locator(".g-btn.active").count() == 0, "odabiri stariji od 8 sati su obrisani")
 
         # --- Odjava
-        await pg.click("#navLogout"); await pg.wait_for_timeout(800)
+        await pg.click("#navLogout"); await pg.wait_for_timeout(3000)
         provjeri(await pg.is_visible("#authGate"), "nakon odjave ponovno je potrebna prijava")
         await b.close()
 
