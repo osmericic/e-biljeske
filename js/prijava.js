@@ -56,8 +56,14 @@
       .catch(function(e) { gate(true, e.message); })
       .then(function() { btn.disabled = false; btn.textContent = 'Prijava'; authBusy = false; });
   });
-  byId('gatePass').addEventListener('keydown', function(e) { if (e.key === 'Enter') byId('gateBtn').click(); });
-  byId('gateEmail').addEventListener('keydown', function(e) { if (e.key === 'Enter') byId('gatePass').focus(); });
+  byId('gateEmail').addEventListener('keydown', function(e) { if (e.key === 'Enter') { e.preventDefault(); byId('gatePass').focus(); } });
+  byId('gateEye').addEventListener('click', function() {
+    var p = byId('gatePass'), on = p.type === 'password';
+    p.type = on ? 'text' : 'password';
+    this.classList.toggle('on', on);
+    this.title = on ? 'Sakrij lozinku' : 'Prikaži lozinku';
+    p.focus();
+  });
 
   byId('navLogout').addEventListener('click', function() {
     authBusy = true;
