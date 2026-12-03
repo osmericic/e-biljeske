@@ -114,7 +114,7 @@
   if (td) {
     var d = new Date();
     var dan = d.toLocaleDateString('hr-HR', { weekday: 'long' });
-    if (tdan) tdan.textContent = dan.charAt(0).toUpperCase() + dan.slice(1);
+    if (tdan) tdan.textContent = dan.charAt(0).toUpperCase() + dan.slice(1) + ',';
     td.textContent = d.toLocaleDateString('hr-HR', { day: 'numeric', month: 'long', year: 'numeric' });
   }
 
