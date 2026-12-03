@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#1C1C1E">
   <title>e-bilješke</title>
-  <link rel="stylesheet" href="style.css?v=20261203-2">
+  <link rel="stylesheet" href="style.css?v=20261203-3">
 </head>
 <body>
 
@@ -22,6 +22,10 @@
         </div>
       </div>
       <div class="navbar-actions">
+      <div class="nav-user-box" id="navUserBox" style="display:none">
+        <span class="nav-user" id="navUser"></span>
+        <button type="button" class="nav-logout" id="navLogout">Odjava</button>
+      </div>
       <a href="admin.html" class="icon-btn" id="adminLink" aria-label="Postavke razreda" style="display:none">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
           <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/>
@@ -165,11 +169,10 @@
         </div>
       </div>
       <div class="card" id="razredCard" style="display:none">
-        <div class="cell">
+        <div class="cell" style="display:none">
           <span class="cell-label" id="whoAmI"></span>
           <button type="button" class="link-btn" id="logoutBtn">Odjava</button>
         </div>
-        <div class="cell-sep"></div>
         <div class="cell cell-col">
           <span class="cell-label">Moj razred</span>
           <select id="razredSelect" class="kur-select"></select>
@@ -202,6 +205,7 @@
             <input type="number" id="scoreMax" class="score-input" placeholder="0" min="0" max="999">
           </div>
         </div>
+        <p class="kur-status" style="padding:0 16px 12px">Ocjena se predlaže prema postotku: 50 % = 2, 63 % = 3, 77 % = 4, 90 % = 5.</p>
       </div>
 
     </div>
@@ -267,27 +271,31 @@
   <div id="toast" class="toast" role="alert"></div>
 
   <!-- Activation Overlay -->
-  <div id="activationOverlay" style="display:none">
+  <!-- Prijava (obvezna) -->
+  <div id="authGate" style="display:none">
     <div class="activation-sheet">
       <div class="activation-logo">
-        <img src="logo.png" alt="e-bilješke" width="72" height="72" style="border-radius:18px;display:block;">
+        <img src="skola-logo.png" alt="Tehnička škola Slavonski Brod" width="72" height="72" style="display:block;">
       </div>
       <h1 class="activation-title">e-bilješke</h1>
-      <p class="activation-sub">Unesite aktivacijski kod za pristup aplikaciji</p>
-      <input type="text" id="activateCode" class="activation-input"
-             placeholder="XXXXX-XXXXX"
-             autocomplete="off" spellcheck="false" autocapitalize="characters">
-      <p id="activateError" class="activation-error" style="display:none"></p>
-      <button type="button" class="btn-generate" id="activateBtn">Aktiviraj</button>
-      <p class="activation-help">Problem s aktivacijom?<br>
+      <p class="activation-sub">Prijava nastavnika</p>
+      <input type="email" id="gateEmail" class="activation-input gate-input" placeholder="e-mail" autocomplete="username">
+      <input type="password" id="gatePass" class="activation-input gate-input" placeholder="lozinka" autocomplete="current-password">
+      <p id="gateError" class="activation-error" style="display:none"></p>
+      <button type="button" class="btn-generate" id="gateBtn">Prijava</button>
+      <p class="activation-help">Nemaš korisnički račun ili si zaboravio lozinku?<br>
         <a href="mailto:slaven.osmericic@gmail.com">slaven.osmericic@gmail.com</a>
       </p>
     </div>
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js?v=20261203-2"></script>
-  <script src="db.js?v=20261203-2"></script>
-  <script src="script.js?v=20261203-2"></script>
+  <script src="config.js?v=20261203-3"></script>
+  <script src="db.js?v=20261203-3"></script>
+  <script src="js/osnovno.js?v=20261203-3"></script>
+  <script src="js/predlosci.js?v=20261203-3"></script>
+  <script src="js/kurikul.js?v=20261203-3"></script>
+  <script src="js/razred.js?v=20261203-3"></script>
+  <script src="js/prijava.js?v=20261203-3"></script>
 </body>
 </html>

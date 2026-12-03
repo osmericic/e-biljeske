@@ -937,3 +937,17 @@ kbd {
 .note-footer { padding: 6px 14px 12px; }
 @media (min-width: 680px) { body { background: var(--bg); } }
 body.admin .content, body.admin .navbar-inner { max-width: 860px; }
+
+/* Obvezna prijava */
+#authGate {
+  position: fixed; inset: 0; z-index: 1000; background: var(--bg);
+  display: flex; align-items: center; justify-content: center; padding: 24px;
+}
+.gate-input { text-transform: none; letter-spacing: 0; font-family: var(--font); margin-bottom: 10px; }
+.nav-user-box { display: flex; align-items: center; gap: 10px; margin-right: 6px; }
+.nav-user { color: rgba(255,255,255,0.8); font-size: 13.5px; }
+.nav-logout {
+  color: #fff; font-size: 13px; font-weight: 500; padding: 5px 12px; border-radius: 6px;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+.nav-logout:hover { background: rgba(255,255,255,0.1); }
