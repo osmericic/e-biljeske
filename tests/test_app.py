@@ -78,6 +78,10 @@ async def main():
         tekstovi = " ".join(await pg.eval_on_selector_all(".note-text", "e=>e.map(x=>x.innerText)")).lower()
         provjeri(not any(r in tekstovi for r in [" nije ", " ne ", "vrlo dobar", "odličan", "nedovoljan"]),
                  "bilješke su afirmativne i bez ocjene u tekstu")
+        provjeri(await pg.is_visible("#resultsSection"), "bilješke se otvaraju u ploči s desne strane")
+        await pg.keyboard.press("Escape"); await pg.wait_for_timeout(200)
+        provjeri(not await pg.is_visible("#resultsSection") and await pg.is_visible("#showNotesBtn"),
+                 "Esc zatvara ploču, a gumb „Prikaži bilješke” je vraća")
 
         # --- Cijeli razred
         await pg.click("#workModeControl [data-value=razred]")
