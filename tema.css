@@ -107,19 +107,58 @@ body.sk .side-item span { flex: 1; min-width: 0; overflow: hidden; text-overflow
 body.sk .side-item em { font-style: normal; font-size: 11.5px; color: rgba(255,255,255,0.5); }
 body.sk .side-item:hover { background: rgba(255,255,255,0.08); color: #fff; }
 body.sk .side-item.active { background: rgba(255,255,255,0.14); color: #fff; box-shadow: inset 3px 0 0 #7DB3EE; }
-.side-user { margin-top: auto; display: flex; align-items: center; gap: 10px; padding: 14px 8px 2px; border-top: 1px solid rgba(255,255,255,0.12); }
+.side-user { margin-top: auto; display: flex; flex-direction: column; gap: 12px; padding: 14px 4px 2px; border-top: 1px solid rgba(255,255,255,0.12); }
+.side-user-row { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 0 4px; }
 .side-avatar {
-  flex: none; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  flex: none; width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
   background: #2E6DB5; color: #fff; font-size: 13px; font-weight: 700; border: 2px solid rgba(255,255,255,0.35);
 }
 .side-user-text { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
 body.sk .side-user .nav-user { color: #fff; font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .side-user-text small { font-size: 12px; color: rgba(255,255,255,0.55); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 body.sk .side-out {
-  flex: none; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; padding: 0;
-  border: 0; border-radius: 8px; background: transparent; color: rgba(255,255,255,0.7); cursor: pointer;
+  position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; height: 38px; padding: 0 14px; cursor: pointer;
+  border: 1px solid rgba(255,255,255,0.18); border-radius: 10px; background: rgba(255,255,255,0.06);
+  color: rgba(255,255,255,0.9); font: inherit; font-size: 13.5px; font-weight: 600;
+  transition: background .2s, border-color .2s, color .2s, transform .1s;
 }
-body.sk .side-out:hover { background: rgba(255,255,255,0.12); color: #fff; }
+body.sk .side-out svg { transition: transform .35s ease; }
+body.sk .side-out:hover { background: #D64545; border-color: #D64545; color: #fff; }
+body.sk .side-out:hover svg { transform: rotate(90deg); }
+body.sk .side-out:active { transform: scale(0.97); }
+
+/* ---------- Animacija odjave ---------- */
+.odjava-anim {
+  position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center;
+  background: rgba(10,25,48,0.55); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  animation: oaFade .25s ease;
+}
+.oa-card {
+  display: flex; flex-direction: column; align-items: center; padding: 34px 48px 30px; min-width: 300px;
+  background: var(--surface); border-radius: 20px; box-shadow: 0 30px 80px rgba(0,0,0,0.35);
+  animation: oaPop .35s cubic-bezier(.2,.9,.3,1.2);
+}
+.oa-krug { display: block; margin-bottom: 16px; }
+.oa-trag { fill: none; stroke: var(--surface3); stroke-width: 6; }
+.oa-luk {
+  fill: none; stroke: var(--blue); stroke-width: 6; stroke-linecap: round;
+  stroke-dasharray: 264; stroke-dashoffset: 200; transform-origin: 48px 48px;
+  animation: oaVrti 0.9s linear infinite;
+}
+.oa-kvaka { fill: none; stroke: #22A06B; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 60; stroke-dashoffset: 60; }
+.odjava-anim.gotovo .oa-luk { animation: oaZatvori .45s ease forwards; stroke: #22A06B; }
+.odjava-anim.gotovo .oa-kvaka { animation: oaKvaka .4s .3s ease forwards; }
+.odjava-anim.gotovo .oa-card { animation: oaUdah .5s ease; }
+.oa-naslov { font-size: 20px; font-weight: 700; color: var(--text); margin: 0 0 4px; }
+.oa-tekst { font-size: 13.5px; color: var(--text3); margin: 0; }
+body.odjava-u-tijeku .shell { filter: blur(2px) grayscale(0.3); transition: filter .4s; }
+@keyframes oaFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes oaPop { from { transform: scale(0.85); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes oaVrti { to { transform: rotate(360deg); } }
+@keyframes oaZatvori { from { stroke-dashoffset: 200; } to { stroke-dashoffset: 0; transform: rotate(-90deg); } }
+@keyframes oaKvaka { to { stroke-dashoffset: 0; } }
+@keyframes oaUdah { 50% { transform: scale(1.04); } }
 
 /* ---------- Glavni dio ---------- */
 .app-main { flex: 1; min-width: 0; overflow-y: auto; background: var(--page); display: flex; flex-direction: column; }

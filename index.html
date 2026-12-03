@@ -7,9 +7,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#14325A">
   <title>e-bilješke</title>
-  <link rel="stylesheet" href="style.css?v=20261203-12">
-  <link rel="stylesheet" href="tema.css?v=20261203-13">
-  <script src="js/tema.js?v=20261203-12"></script>
+  <link rel="stylesheet" href="style.css?v=20261203-14">
+  <link rel="stylesheet" href="tema.css?v=20261203-14">
+  <script src="js/tema.js?v=20261203-14"></script>
 </head>
 <body class="sk">
 
@@ -32,9 +32,14 @@
     <nav class="side-nav" id="sideRazredi"></nav>
 
     <div class="side-user" id="navUserBox" style="display:none">
-      <div class="side-avatar" id="navAvatar"></div>
-      <div class="side-user-text"><span class="nav-user" id="navUser"></span><small id="navEmail"></small></div>
-      <button type="button" class="side-out nav-logout" id="navLogout" title="Odjava" aria-label="Odjava"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></button>
+      <div class="side-user-row">
+        <div class="side-avatar" id="navAvatar"></div>
+        <div class="side-user-text"><span class="nav-user" id="navUser"></span><small id="navEmail"></small></div>
+      </div>
+      <button type="button" class="side-out nav-logout" id="navLogout">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v9"/><path d="M6.4 6.6a8 8 0 1 0 11.2 0"/></svg>
+        <span>Odjava</span>
+      </button>
     </div>
   </aside>
 
@@ -290,6 +295,19 @@
 
   <div id="toast" class="toast" role="alert"></div>
 
+  <!-- Animacija odjave -->
+  <div id="odjavaAnim" class="odjava-anim" style="display:none" aria-live="polite">
+    <div class="oa-card">
+      <svg class="oa-krug" width="96" height="96" viewBox="0 0 96 96">
+        <circle class="oa-trag" cx="48" cy="48" r="42"/>
+        <circle class="oa-luk" cx="48" cy="48" r="42"/>
+        <path class="oa-kvaka" d="M31 49l11 11 23-24"/>
+      </svg>
+      <p class="oa-naslov" id="oaNaslov">Odjava…</p>
+      <p class="oa-tekst" id="oaTekst">Spremam i zatvaram sesiju</p>
+    </div>
+  </div>
+
   <!-- Prijava (obvezna) -->
   <div id="authGate" style="display:none">
     <div class="gate-sky" aria-hidden="true"><span class="gate-arc a1"></span><span class="gate-arc a2"></span><span class="gate-cloud c1"></span><span class="gate-cloud c2"></span><span class="gate-cloud c3"></span></div>
@@ -317,12 +335,12 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js?v=20261203-12"></script>
-  <script src="db.js?v=20261203-12"></script>
-  <script src="js/osnovno.js?v=20261203-12"></script>
-  <script src="js/predlosci.js?v=20261203-12"></script>
-  <script src="js/kurikul.js?v=20261203-12"></script>
-  <script src="js/razred.js?v=20261203-12"></script>
-  <script src="js/prijava.js?v=20261203-12"></script>
+  <script src="config.js?v=20261203-14"></script>
+  <script src="db.js?v=20261203-14"></script>
+  <script src="js/osnovno.js?v=20261203-14"></script>
+  <script src="js/predlosci.js?v=20261203-14"></script>
+  <script src="js/kurikul.js?v=20261203-14"></script>
+  <script src="js/razred.js?v=20261203-14"></script>
+  <script src="js/prijava.js?v=20261203-14"></script>
 </body>
 </html>
