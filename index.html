@@ -7,9 +7,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="theme-color" content="#14325A">
   <title>e-bilješke</title>
-  <link rel="stylesheet" href="style.css?v=20261203-11">
-  <link rel="stylesheet" href="tema.css?v=20261203-11">
-  <script src="js/tema.js?v=20261203-11"></script>
+  <link rel="stylesheet" href="style.css?v=20261203-12">
+  <link rel="stylesheet" href="tema.css?v=20261203-12">
+  <script src="js/tema.js?v=20261203-12"></script>
 </head>
 <body class="sk">
 
@@ -40,7 +40,10 @@
 
   <div class="app-main">
   <header class="page-head">
-    <div class="ph-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="tbDate"></span><span class="ph-dot">•</span><span><span id="tbPozdrav">Dobar dan</span><span id="tbIme"></span></span></div>
+    <div class="ph-date" aria-label="Današnji datum">
+      <span class="pd-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16.5" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg></span>
+      <span class="pd-txt"><span class="pd-dan" id="tbDan"></span><span class="pd-datum" id="tbDate"></span></span>
+    </div>
     <h1 class="ph-title" id="tbTitle">Bilješke za jednog učenika</h1>
     <p class="ph-desc">Afirmativne bilješke za e-Dnevnik, bez ocjene i oznake grupe. Odaberi postavke i klikni <b>Generiraj bilješke</b> – prijedlozi se otvaraju s desne strane.</p>
     <div class="ph-tabs">
@@ -314,12 +317,12 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js?v=20261203-11"></script>
-  <script src="db.js?v=20261203-11"></script>
-  <script src="js/osnovno.js?v=20261203-11"></script>
-  <script src="js/predlosci.js?v=20261203-11"></script>
-  <script src="js/kurikul.js?v=20261203-11"></script>
-  <script src="js/razred.js?v=20261203-11"></script>
-  <script src="js/prijava.js?v=20261203-11"></script>
+  <script src="config.js?v=20261203-12"></script>
+  <script src="db.js?v=20261203-12"></script>
+  <script src="js/osnovno.js?v=20261203-12"></script>
+  <script src="js/predlosci.js?v=20261203-12"></script>
+  <script src="js/kurikul.js?v=20261203-12"></script>
+  <script src="js/razred.js?v=20261203-12"></script>
+  <script src="js/prijava.js?v=20261203-12"></script>
 </body>
 </html>
