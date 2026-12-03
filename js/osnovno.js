@@ -34,8 +34,8 @@ var GRADE_LABELS = {
   2: 'Dovoljan (2)', 1: 'Nedovoljan (1)', 0: 'Bez ocjene'
 };
 var GRADE_COLORS = {
-  5: '#34C759', 4: '#007AFF', 3: '#5856D6',
-  2: '#FF9500', 1: '#FF3B30', 0: '#8E8E93'
+  5: '#22A06B', 4: '#2F7DF6', 3: '#8B5CF6',
+  2: '#E89A0C', 1: '#E5484D', 0: '#8E8E93'
 };
 
 /* ============================================================
@@ -197,7 +197,7 @@ function renderNotes(notes) {
       badge.textContent = item.title || ('Prijedlog ' + (idx + 1));
       hdr.appendChild(badge);
       hdr.insertAdjacentHTML('beforeend',
-        '<span class="note-grade-chip" style="background:' + color + '">' + label + '</span>');
+        '<span class="note-grade-chip" style="--c:' + color + ';background:' + color + '">' + label + '</span>');
 
       var body = document.createElement('div');
       body.className = 'note-text';

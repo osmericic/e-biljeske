@@ -19,6 +19,8 @@
     if (ti) { var prvo = ime.split(/[\s@]+/)[0]; ti.textContent = prvo ? ', ' + prvo : ''; }
     var av = byId('navAvatar');
     if (av) av.textContent = ime.split(/[\s.@]+/).filter(Boolean).slice(0, 2).map(function(w) { return w.charAt(0).toUpperCase(); }).join('');
+    var em = byId('navEmail');
+    if (em) em.textContent = email || '';
     byId('navUserBox').style.display = '';
     byId('adminLink').style.display = (p && p.is_admin) ? '' : 'none';
   }
@@ -35,6 +37,7 @@
         }
         currentProfile = p;
         prikaziKorisnika(p, sess.user.email);
+        if (typeof renderSideRazredi === 'function') DB.razredi().then(renderSideRazredi).catch(function() {});
         gate(false);
       });
     }).catch(function(e) { gate(true, e.message); });

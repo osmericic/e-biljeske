@@ -28,6 +28,7 @@ function setWorkMode(mode) {
   var raz = mode === 'razred';
   var tb = byId('tbTitle');
   if (tb) tb.textContent = raz ? 'Bilješke za cijeli razred' : 'Bilješke za jednog učenika';
+  if (typeof oznaciSideRazred === 'function') oznaciSideRazred();
   byId('singleSection').style.display = raz ? 'none' : '';
   byId('razredSection').style.display = raz ? '' : 'none';
   byId('ishodiSection').style.display = (!raz && kurOn && kurCurrentSiu()) ? '' : 'none';
@@ -116,6 +117,7 @@ function loadRazredi() {
   razredStatus('Učitavanje razreda…');
   return DB.razredi().then(function(rows) {
     razrediCache = rows;
+    renderSideRazredi(rows);
     var items = rows.map(function(r) {
       return { value: r.id, label: r.naziv + (r.skolska_godina ? ' (' + r.skolska_godina + ')' : '') };
     });
@@ -133,6 +135,38 @@ function loadRazredi() {
 }
 
 byId('razredSelect').addEventListener('change', function() { loadUcenici(this.value); });
+
+/* Popis razreda u bočnoj traci – klik otvara razred u načinu „Cijeli razred” */
+function renderSideRazredi(rows) {
+  var nav = byId('sideRazredi');
+  if (!nav) return;
+  razrediCache = rows || razrediCache;
+  byId('sideRazrediLabel').style.display = (rows && rows.length) ? '' : 'none';
+  nav.innerHTML = (rows || []).map(function(r) {
+    return '<button type="button" class="side-item side-razred' +
+      (workMode === 'razred' && r.id === currentRazredId ? ' active' : '') + '" data-rid="' + esc(r.id) + '">' +
+      '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg>' +
+      '<span>' + esc(r.naziv) + '</span><em>' + esc((r.skolska_godina || '').replace(/\.$/, '')) + '</em></button>';
+  }).join('');
+}
+function oznaciSideRazred() {
+  var b = document.querySelectorAll('#sideRazredi .side-razred');
+  for (var i = 0; i < b.length; i++) {
+    b[i].classList.toggle('active', workMode === 'razred' && b[i].getAttribute('data-rid') === currentRazredId);
+  }
+}
+if (byId('sideRazredi')) byId('sideRazredi').addEventListener('click', function(e) {
+  var b = e.target.closest('.side-razred');
+  if (!b) return;
+  var rid = b.getAttribute('data-rid');
+  if (workMode !== 'razred') {
+    try { localStorage.setItem('ebilje_razred', rid); } catch (x) {}
+    byId('workModeControl').querySelector('[data-value="razred"]').click();
+  } else if (rid !== currentRazredId) {
+    byId('razredSelect').value = rid;
+    loadUcenici(rid);
+  }
+});
 
 function stateKey(rid) { return 'ebilje_rs_' + rid; }
 var RAZRED_TRAJANJE_MS = 8 * 60 * 60 * 1000;
@@ -153,6 +187,8 @@ function loadUcenici(rid) {
     } catch (e) {}
     var raz = (razrediCache || []).filter(function(r) { return r.id === rid; })[0];
     if (raz && typeof kurPostaviPremaRazredu === 'function') kurPostaviPremaRazredu(raz);
+    if (raz && workMode === 'razred' && byId('tbTitle')) byId('tbTitle').textContent = raz.naziv + ' – bilješke za cijeli razred';
+    oznaciSideRazred();
     razredStatus('');
     renderUcenici();
   }).catch(function(e) { razredStatus(e.message, true); });
