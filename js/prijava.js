@@ -71,9 +71,22 @@
     p.focus();
   });
 
+  /* Odjava s animacijom: krug se iscrta, pojavi se kvačica i pozdrav */
   byId('navLogout').addEventListener('click', function() {
+    if (authBusy) return;
     authBusy = true;
-    DB.signOut().then(function() { obrisiLokalno(); location.reload(); });
+    var anim = byId('odjavaAnim');
+    anim.style.display = '';
+    document.body.classList.add('odjava-u-tijeku');
+    var cekaj = new Promise(function(res) { setTimeout(res, 1100); });
+    var odjava = DB.signOut().catch(function() {});
+    Promise.all([odjava, cekaj]).then(function() {
+      obrisiLokalno();
+      anim.classList.add('gotovo');
+      byId('oaNaslov').textContent = 'Doviđenja!';
+      byId('oaTekst').textContent = 'Uspješno si odjavljen.';
+      setTimeout(function() { location.reload(); }, 900);
+    });
   });
 
   /* Odjava ili isključen račun u drugoj kartici */
