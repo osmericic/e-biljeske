@@ -1,314 +1,327 @@
 /* ============================================================
-   e-bilješke – izgled „Growly”: bijela ploča na nebu, uska tamna
-   traka s ikonama, kartice s naslovom, plavi i žuti naglasci.
+   e-bilješke – izgled „Taskapp”: pozadina u prijelazu boja,
+   prozirna bočna traka, bijela radna površina, kartice s obojenom
+   crticom u zaglavlju, kartice za način rada i mekane oznake.
    Svijetla tema je zadana; html.tamna uključuje noćnu.
    ============================================================ */
-body.gr {
-  --blue:        #2D8CF0;
-  --blue2:       #5AB0F6;
-  --accent-soft: rgba(45,140,240,0.09);
-  --accent-line: rgba(45,140,240,0.30);
-  --yellow:      #F5BE48;
-  --green:       #4CC97A;
-  --red:         #F0615A;
-  --orange:      #F59E0B;
-  --frame:       #FFFFFF;
+body.tk {
+  --blue:        #2F7DF6;
+  --accent-soft: rgba(47,125,246,0.08);
+  --accent-line: rgba(47,125,246,0.30);
+  --violet:      #7B5CE0;
+  --green:       #22A06B;
+  --red:         #E5484D;
+  --orange:      #E89A0C;
+  --panel:       #FFFFFF;
   --bg:          #FFFFFF;
   --surface:     #FFFFFF;
-  --surface2:    #F5F6F8;
-  --surface3:    #ECEEF2;
-  --field:       #F5F6F8;
-  --rail:        #1E2230;
-  --rail-ico:    #8E95A7;
-  --text:        #121418;
-  --text2:       #3B414B;
-  --text3:       #7A818C;
-  --text4:       #A8AEB7;
-  --sep:         #ECEEF2;
-  --gray3:       #D5D9DF;
-  --gray4:       #E1E4E9;
-  --gray5:       #ECEEF2;
-  --gray6:       #F5F6F8;
-  --acc-text:    #1F74D1;
-  --ok-text:     #239556;
-  --ok-bg:       #F2FBF6;
+  --surface2:    #F7F7F9;
+  --surface3:    #EEEFF3;
+  --field:       #FFFFFF;
+  --field-line:  #E3E5EA;
+  --text:        #1D2433;
+  --text2:       #3C4455;
+  --text3:       #6E7587;
+  --text4:       #A2A8B5;
+  --sep:         #ECEDF1;
+  --gray3:       #D4D7DE;
+  --gray4:       #E3E5EA;
+  --gray5:       #ECEDF1;
+  --gray6:       #F7F7F9;
+  --ok-text:     #17804F;
+  --ok-bg:       #F3FBF7;
   --fade:        rgba(255,255,255,0);
-  --seg-shadow:  0 1px 3px rgba(18,20,24,0.10);
-  --sky:         linear-gradient(180deg, #3F93E0 0%, #78BBF0 45%, #C4E2F8 100%);
-  --cloud:       #FFFFFF;
-  --r:           14px;
-  --r-lg:        18px;
-  --r-xl:        18px;
+  --seg-shadow:  0 1px 2px rgba(29,36,51,0.10);
+  --grad:        radial-gradient(1200px 600px at 100% 0%, rgba(92,160,220,0.85) 0%, rgba(92,160,220,0) 60%),
+                 linear-gradient(160deg, #5B3FA6 0%, #8A5BB8 30%, #C77FA8 62%, #EBA98A 100%);
+  --glass:       rgba(255,255,255,0.14);
+  --glass-line:  rgba(255,255,255,0.28);
+  --glass-act:   rgba(255,255,255,0.26);
+  --r:           10px;
+  --r-lg:        12px;
+  --r-xl:        12px;
   --shadow:      none;
   --font:        'Inter', 'Segoe UI', -apple-system, Arial, sans-serif;
-  background: var(--sky);
-  background-attachment: fixed;
+  background: #6F4FB0;
   color: var(--text);
   font-family: var(--font);
   color-scheme: light;
 }
-@media (min-width: 680px) { body.gr { background: var(--sky); background-attachment: fixed; } }
+@media (min-width: 680px) { body.tk { background: #6F4FB0; } }
 
-html.tamna body.gr {
-  --blue:        #3B8EF0;
-  --blue2:       #5AA8F5;
-  --accent-soft: rgba(59,142,240,0.14);
-  --accent-line: rgba(59,142,240,0.38);
-  --frame:       #14161B;
-  --bg:          #14161B;
-  --surface:     #1A1D23;
-  --surface2:    #22262D;
-  --surface3:    #2A2F37;
-  --field:       #111318;
-  --rail:        #0C0E12;
-  --rail-ico:    #6F7787;
-  --text:        #ECEEF1;
-  --text2:       #C6CAD1;
-  --text3:       #8C929C;
-  --text4:       #5E646E;
-  --sep:         #272B33;
-  --gray3:       #3A3F48;
-  --gray4:       #30353D;
-  --gray5:       #272B33;
-  --gray6:       #22262D;
-  --acc-text:    #8DC1FA;
-  --ok-text:     #5FD992;
-  --ok-bg:       #15201A;
-  --fade:        rgba(20,22,27,0);
-  --seg-shadow:  0 1px 2px rgba(0,0,0,0.45);
-  --sky:         linear-gradient(180deg, #08122A 0%, #13264A 50%, #22385F 100%);
-  --cloud:       #5E7AA8;
+html.tamna body.tk {
+  --blue:        #5B9BFA;
+  --accent-soft: rgba(91,155,250,0.12);
+  --accent-line: rgba(91,155,250,0.38);
+  --violet:      #9C82F0;
+  --panel:       #15161C;
+  --bg:          #15161C;
+  --surface:     #191A21;
+  --surface2:    #1F2129;
+  --surface3:    #282A34;
+  --field:       #121319;
+  --field-line:  #2D303B;
+  --text:        #E9EAF0;
+  --text2:       #C3C6D1;
+  --text3:       #8A8FA0;
+  --text4:       #5D6272;
+  --sep:         #262833;
+  --gray3:       #3A3D4A;
+  --gray4:       #2F323D;
+  --gray5:       #262833;
+  --gray6:       #1F2129;
+  --ok-text:     #5BD49A;
+  --ok-bg:       #14201B;
+  --fade:        rgba(21,22,28,0);
+  --seg-shadow:  0 1px 2px rgba(0,0,0,0.5);
+  --grad:        radial-gradient(1200px 600px at 100% 0%, rgba(40,80,140,0.8) 0%, rgba(40,80,140,0) 60%),
+                 linear-gradient(160deg, #1E1537 0%, #33224F 35%, #4D2A47 70%, #5A3532 100%);
+  --glass:       rgba(255,255,255,0.06);
+  --glass-line:  rgba(255,255,255,0.12);
+  --glass-act:   rgba(255,255,255,0.14);
   color-scheme: dark;
 }
-body.gr * { scrollbar-width: thin; scrollbar-color: var(--gray3) transparent; }
-body.gr ::selection { background: rgba(45,140,240,0.25); }
+body.tk * { scrollbar-width: thin; scrollbar-color: var(--gray3) transparent; }
+body.tk ::selection { background: rgba(123,92,224,0.22); }
 
-/* ---------- Nebo i ploča ---------- */
-.nebo { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
-.nebo .ob { position: absolute; border-radius: 50%; background: var(--cloud); filter: blur(46px); opacity: .55; }
-.nebo .o1 { width: 620px; height: 220px; left: -160px; bottom: -60px; }
-.nebo .o2 { width: 700px; height: 260px; right: -200px; bottom: -90px; }
-.nebo .o3 { width: 520px; height: 160px; right: 10%; top: -80px; opacity: .35; }
-html.tamna .nebo .ob { opacity: .18; }
+/* ---------- Pozadina i okvir ---------- */
+.pozadina { position: fixed; inset: 0; z-index: 0; background: var(--grad); }
+.shell { position: relative; z-index: 1; display: flex; gap: 0; height: 100vh; padding: 16px 0 0 16px; }
 
-.app-frame {
-  position: relative; z-index: 1; display: flex;
-  height: calc(100vh - 32px); margin: 16px; overflow: hidden;
-  background: var(--frame); border-radius: 26px;
-  border: 1px solid rgba(255,255,255,0.7);
-  box-shadow: 0 24px 60px rgba(10,40,80,0.25);
+/* ---------- Prozirna bočna traka ---------- */
+.side {
+  flex: none; width: 250px; margin: 0 0 16px; padding: 20px 14px 14px;
+  display: flex; flex-direction: column; color: #fff;
+  background: var(--glass); border: 1px solid var(--glass-line); border-right: 0;
+  border-radius: 22px 0 0 22px;
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
 }
-html.tamna .app-frame { border-color: rgba(255,255,255,0.06); box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+.side-head { display: flex; align-items: center; gap: 11px; padding: 0 8px 22px; }
+.side-logo { width: 38px; height: 38px; border-radius: 10px; background: #fff; padding: 3px; object-fit: contain; flex: none; }
+.side-brand { display: flex; flex-direction: column; line-height: 1.2; }
+.side-brand b { font-size: 19px; font-weight: 700; letter-spacing: -0.01em; }
+.side-brand small { font-size: 12px; color: rgba(255,255,255,0.7); }
+.side-label { font-size: 12.5px; color: rgba(255,255,255,0.62); padding: 12px 10px 8px; }
+.side-nav { display: flex; flex-direction: column; gap: 2px; }
+body.tk .side-item {
+  display: flex; align-items: center; gap: 11px; width: 100%; height: 38px; padding: 0 12px;
+  border: 0; border-radius: 9px; background: transparent; cursor: pointer; text-decoration: none; text-align: left;
+  color: rgba(255,255,255,0.88); font-size: 14px; font-weight: 500; transition: background .15s;
+}
+body.tk .side-item svg { flex: none; opacity: .9; }
+body.tk .side-item span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+body.tk .side-item em { font-style: normal; font-size: 11.5px; color: rgba(255,255,255,0.6); }
+body.tk .side-item:hover { background: rgba(255,255,255,0.12); }
+body.tk .side-item.active { background: var(--glass-act); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.12); }
+.side-user {
+  margin-top: auto; display: flex; align-items: center; gap: 10px;
+  padding: 14px 8px 2px; border-top: 1px solid rgba(255,255,255,0.18);
+}
+.side-avatar {
+  flex: none; width: 38px; height: 38px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #F3A36B, #E0638A); color: #fff; font-size: 13.5px; font-weight: 700;
+  border: 2px solid rgba(255,255,255,0.6);
+}
+.side-user-text { flex: 1; min-width: 0; display: flex; flex-direction: column; line-height: 1.25; }
+body.tk .side-user .nav-user { color: #fff; font-size: 14px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.side-user-text small { font-size: 12px; color: rgba(255,255,255,0.62); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.tk .side-out {
+  flex: none; display: flex; align-items: center; justify-content: center; width: 32px; height: 32px;
+  border: 0; border-radius: 8px; background: transparent; color: rgba(255,255,255,0.75); cursor: pointer; padding: 0;
+}
+body.tk .side-out:hover { background: rgba(255,255,255,0.14); color: #fff; }
 
-/* ---------- Uska traka s ikonama ---------- */
-.rail {
-  flex: none; width: 76px; margin: 10px 0 10px 10px; padding: 16px 0 14px;
-  background: var(--rail); border-radius: 18px;
-  display: flex; flex-direction: column; align-items: center; gap: 10px;
+/* ---------- Radna površina ---------- */
+.app-main {
+  flex: 1; min-width: 0; overflow-y: auto; background: var(--panel);
+  border-radius: 22px 0 0 0; box-shadow: -10px 0 40px rgba(40,20,80,0.18);
 }
-.rail-logo { width: 42px; height: 42px; border-radius: 12px; background: #fff; padding: 4px; object-fit: contain; margin-bottom: 14px; }
-.rail-nav { display: flex; flex-direction: column; align-items: center; gap: 8px; }
-.rail-sep { width: 26px; height: 1px; background: rgba(255,255,255,0.1); margin: 6px 0; }
-body.gr .rail-btn {
-  position: relative; display: flex; align-items: center; justify-content: center;
-  width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%;
-  background: transparent; color: var(--rail-ico); cursor: pointer; text-decoration: none;
-  transition: background .15s, color .15s; flex: none; box-shadow: none;
+.page-head { padding: 26px 36px 0; border-bottom: 1px solid var(--sep); }
+.ph-meta { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--text3); }
+.ph-meta svg { flex: none; }
+.ph-dot { color: var(--text4); }
+#tbDate::first-letter { text-transform: uppercase; }
+.ph-title { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); margin: 12px 0 8px; }
+.ph-desc { font-size: 14.5px; line-height: 1.55; color: var(--text2); max-width: 640px; }
+.ph-desc b { color: var(--text); font-weight: 600; }
+.ph-tabs { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-top: 18px; }
+.tabs { display: flex; gap: 26px; }
+body.tk .tabs .tab {
+  display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 2px; flex: none;
+  background: none; border: 0; border-radius: 0; box-shadow: none; cursor: pointer;
+  color: var(--text2); font-size: 14.5px; font-weight: 600; position: relative;
 }
-body.gr .rail-btn:hover { background: rgba(255,255,255,0.08); color: #fff; }
-body.gr .rail-btn.active { background: #fff; color: var(--rail); box-shadow: 0 4px 12px rgba(0,0,0,0.25); }
-/* oblačić s nazivom */
-body.gr .rail-btn[data-tip]::after {
-  content: attr(data-tip); position: absolute; left: 56px; top: 50%; transform: translateY(-50%);
-  white-space: nowrap; padding: 6px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 500;
-  background: #121418; color: #fff; opacity: 0; pointer-events: none; transition: opacity .12s; z-index: 30;
+body.tk .tabs .tab:hover { color: var(--text); }
+body.tk .tabs .tab.active { color: var(--blue); background: none; box-shadow: none; }
+body.tk .tabs .tab.active::after { content: ''; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; border-radius: 2px; background: var(--blue); }
+.tema-switch { display: flex; gap: 2px; padding: 3px; border-radius: 9px; margin-bottom: 8px; background: var(--surface2); border: 1px solid var(--sep); }
+body.tk .tema-switch button {
+  display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 30px; height: 28px; padding: 0 9px;
+  border: 0; border-radius: 7px; background: none; color: var(--text3); font-size: 12.5px; font-weight: 500; cursor: pointer;
 }
-body.gr .rail-btn[data-tip]:hover::after { opacity: 1; }
-.rail-bottom { margin-top: auto; display: flex; flex-direction: column; align-items: center; gap: 10px; }
-body.gr .rail .nav-logout:hover { color: #F87171; background: rgba(240,97,90,0.12); }
-.rail-avatar {
-  width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  background: linear-gradient(135deg, var(--blue), #8B7CF6); color: #fff; font-size: 13.5px; font-weight: 700;
-  border: 2px solid rgba(255,255,255,0.85);
-}
+body.tk .tema-switch button:hover { color: var(--text); }
+body.tk .tema-switch button.active { background: var(--surface); color: var(--text); box-shadow: var(--seg-shadow); }
+html.tamna body.tk .tema-switch button.active { background: var(--surface3); }
 
-/* ---------- Glavni dio ---------- */
-.app-main { flex: 1; min-width: 0; overflow-y: auto; }
-.topbar {
-  display: flex; align-items: center; justify-content: space-between; gap: 20px;
-  padding: 26px 32px 8px;
-}
-.tb-title { font-size: 27px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); margin: 0; }
-.tb-sub { font-size: 13.5px; color: var(--text3); margin-top: 5px; }
-.tb-right { display: flex; align-items: center; gap: 10px; }
-.tb-date {
-  font-size: 13px; color: var(--text2); white-space: nowrap; height: 38px; display: flex; align-items: center;
-  padding: 0 16px; border-radius: 19px; background: var(--surface); border: 1px solid var(--sep);
-}
-.tb-date::first-letter { text-transform: uppercase; }
-.tema-switch {
-  display: flex; gap: 2px; padding: 3px; border-radius: 19px; height: 38px;
-  background: var(--surface2); border: 1px solid var(--sep);
-}
-body.gr .tema-switch button {
-  display: flex; align-items: center; justify-content: center; gap: 6px;
-  min-width: 30px; height: 30px; padding: 0 9px; border-radius: 15px; border: 0; background: none;
-  color: var(--text3); font-size: 12.5px; font-weight: 500; cursor: pointer;
-}
-body.gr .tema-switch button:hover { color: var(--text); }
-body.gr .tema-switch button.active { background: var(--surface); color: var(--text); box-shadow: var(--seg-shadow); }
-html.tamna body.gr .tema-switch button.active { background: var(--surface3); }
-
-body.gr .content { max-width: none; padding: 16px 32px 0; margin: 0; }
+body.tk .content { max-width: none; margin: 0; padding: 22px 36px 0; }
 @media (min-width: 1000px) {
-  body.gr .layout { display: grid; grid-template-columns: 440px minmax(0, 1fr); gap: 20px; align-items: start; }
-  body.gr .col-left { position: sticky; top: 0; max-height: calc(100vh - 150px); overflow-y: auto; padding-right: 4px; }
+  body.tk .layout { display: grid; grid-template-columns: 430px minmax(0, 1fr); gap: 24px; align-items: start; }
+  body.tk .col-left { position: static; max-height: none; overflow: visible; padding: 0; }
 }
-body.gr .gen-wrap { background: linear-gradient(to bottom, var(--fade), var(--frame) 35%); padding: 12px 0 14px; }
+body.tk .gen-wrap { position: sticky; bottom: 0; z-index: 5; background: linear-gradient(to bottom, var(--fade), var(--panel) 35%); padding: 14px 0 18px; }
 
-/* ---------- Kartice ---------- */
-body.gr .card {
-  background: var(--surface); border: 1px solid var(--sep); border-radius: 18px;
-  box-shadow: none; margin-bottom: 14px; overflow: hidden;
+/* ---------- Kartice: zaglavlje s obojenom crticom ---------- */
+body.tk .card {
+  background: var(--surface); border: 1px solid var(--sep); border-radius: 12px;
+  box-shadow: none; margin-bottom: 16px; overflow: hidden;
 }
-.card-head { display: flex; align-items: center; gap: 7px; padding: 16px 18px 4px; }
-.card-title { font-size: 15px; font-weight: 600; color: var(--text); letter-spacing: -0.005em; }
-.ct-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--gray4); flex: none; position: relative; }
-.ct-dot::after { content: ''; position: absolute; left: 5px; top: 3px; width: 2px; height: 6px; border-radius: 1px; background: var(--surface); }
-.ct-opt { font-size: 12px; color: var(--text4); margin-left: 2px; }
-.ct-count { font-size: 13px; color: var(--text3); font-weight: 500; }
-.card-hint { font-size: 12.5px; line-height: 1.55; color: var(--text3); padding: 2px 18px 10px; }
-body.gr .type-card .card-head { padding-left: 4px; padding-top: 2px; }
-body.gr .type-card { padding: 14px; }
-body.gr .cell-label { color: var(--text2); }
-body.gr .cell-sep { background: var(--sep); }
-body.gr .results-hint { color: var(--text3); }
-body.gr .label-opt { color: var(--text4); }
-.panel-ucenici #uceniciList { border-top: 1px solid var(--sep); }
-
-/* Vrsta vrednovanja i slični gumbi */
-body.gr .type-btn {
-  background: var(--surface); border: 1px solid var(--gray4); color: var(--text2);
-  border-radius: 20px; font-weight: 500;
+.card-head {
+  display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px;
+  background: var(--surface2); border-bottom: 1px solid var(--sep);
 }
-body.gr .type-btn:hover:not(.active) { background: var(--surface2); color: var(--text); }
-body.gr .type-btn.active { background: var(--rail); border-color: var(--rail); color: #fff; }
-html.tamna body.gr .type-btn.active { background: var(--blue); border-color: var(--blue); }
+.card-head::before { content: ''; width: 3px; height: 18px; border-radius: 2px; background: var(--hc, var(--blue)); flex: none; }
+.b-plava { --hc: #2F7DF6; } .b-narancasta { --hc: #F2A33A; } .b-ljubicasta { --hc: #A855F7; }
+.b-zelena { --hc: #22A06B; } .b-roza { --hc: #E0638A; }
+.card-title { font-size: 14px; font-weight: 600; color: var(--text); }
+.ct-opt, .ct-count {
+  font-size: 11.5px; font-weight: 600; color: var(--text3); background: var(--surface3);
+  padding: 2px 8px; border-radius: 10px;
+}
+.ct-count:empty { display: none; }
+.card-hint { font-size: 12.5px; line-height: 1.55; color: var(--text3); padding: 12px 16px 4px; }
+body.tk .type-card { padding: 0; }
+body.tk .type-card .type-grid, body.tk .type-card .num-row { padding: 14px 16px 16px; }
+body.tk .cell-label { color: var(--text2); }
+body.tk .cell-sep { background: var(--sep); }
+body.tk .results-hint { color: var(--text3); }
+body.tk .label-opt { color: var(--text4); }
+.panel-ucenici #uceniciList { margin-top: 8px; border-top: 1px solid var(--sep); }
 
-/* Segmentirani prekidači */
-body.gr .segmented { background: var(--surface2); border: 1px solid var(--sep); border-radius: 20px; padding: 3px; }
-body.gr .segmented .seg-btn { color: var(--text3); border-radius: 16px; }
-body.gr .segmented .seg-btn.active { background: var(--surface); color: var(--text); box-shadow: var(--seg-shadow); }
-html.tamna body.gr .segmented .seg-btn.active { background: var(--surface3); }
+/* Gumbi */
+body.tk .type-btn {
+  background: var(--surface); border: 1px solid var(--field-line); color: var(--text2); border-radius: 8px; font-weight: 500;
+}
+body.tk .type-btn:hover:not(.active) { background: var(--surface2); color: var(--text); }
+body.tk .type-btn.active { background: rgba(47,125,246,0.10); border-color: rgba(47,125,246,0.45); color: var(--blue); }
+html.tamna body.tk .type-btn.active { background: rgba(91,155,250,0.16); }
+
+body.tk .segmented { background: var(--surface2); border: 1px solid var(--sep); border-radius: 9px; padding: 3px; }
+body.tk .segmented .seg-btn { color: var(--text3); border-radius: 7px; }
+body.tk .segmented .seg-btn.active { background: var(--surface); color: var(--text); box-shadow: var(--seg-shadow); }
+html.tamna body.tk .segmented .seg-btn.active { background: var(--surface3); }
 
 /* Polja */
-body.gr .topic-input, body.gr .score-input, body.gr .bod-input, body.gr .kur-select, body.gr .login-input {
-  background-color: var(--field); color: var(--text); border: 1px solid transparent; border-radius: 12px;
+body.tk .topic-input, body.tk .score-input, body.tk .bod-input, body.tk .kur-select, body.tk .login-input {
+  background-color: var(--field); color: var(--text); border: 1px solid var(--field-line); border-radius: 8px;
 }
-body.gr .topic-input { margin: 4px 14px 14px; width: calc(100% - 28px); padding: 12px 14px; min-height: 84px; }
-body.gr .topic-input::placeholder, body.gr .score-input::placeholder { color: var(--text4); }
-body.gr .topic-input:focus, body.gr .score-input:focus, body.gr .bod-input:focus, body.gr .kur-select:focus {
-  border-color: var(--blue); background-color: var(--surface); box-shadow: 0 0 0 3px rgba(45,140,240,0.15); outline: none;
+body.tk .topic-input { margin: 14px 16px 16px; width: calc(100% - 32px); padding: 11px 13px; min-height: 80px; }
+body.tk .topic-input::placeholder, body.tk .score-input::placeholder { color: var(--text4); }
+body.tk .topic-input:focus, body.tk .score-input:focus, body.tk .bod-input:focus, body.tk .kur-select:focus {
+  border-color: var(--blue); box-shadow: 0 0 0 3px rgba(47,125,246,0.14); outline: none;
 }
-body.gr .kur-select option { background: var(--surface); color: var(--text); }
-body.gr .kur-select:disabled { opacity: .55; }
-body.gr .kur-status { color: var(--text3); }
-body.gr .kur-status.error, body.gr .topic-error { color: #E5484D; }
-body.gr .score-sep { color: var(--text4); }
+body.tk .kur-select option { background: var(--surface); color: var(--text); }
+body.tk .kur-select:disabled { opacity: .55; }
+body.tk .kur-status { color: var(--text3); }
+body.tk .kur-status.error, body.tk .topic-error { color: #E5484D; }
+body.tk .score-sep { color: var(--text4); }
 
 /* Ocjene i redni broj */
-body.gr .grade-btn, body.gr .num-btn {
-  background: var(--surface2); border: 1px solid var(--sep); color: var(--text2); border-radius: 12px;
-}
-body.gr .grade-btn:hover:not(.active), body.gr .num-btn:hover:not(.active) { background: var(--surface3); }
-body.gr .grade-btn.active, body.gr .num-btn.active { color: #fff; border-color: transparent; }
-body.gr .num-btn.active { background: var(--rail); }
-html.tamna body.gr .num-btn.active { background: var(--blue); }
+body.tk .grade-btn, body.tk .num-btn { background: var(--surface); border: 1px solid var(--field-line); color: var(--text2); border-radius: 8px; }
+body.tk .grade-btn:hover:not(.active), body.tk .num-btn:hover:not(.active) { background: var(--surface2); }
+body.tk .grade-btn.active { color: #fff; border-color: transparent; }
+body.tk .num-btn.active { background: rgba(47,125,246,0.10); border-color: rgba(47,125,246,0.45); color: var(--blue); }
 
-/* Gumb za generiranje – plava kartica */
-body.gr .btn-generate {
-  background: linear-gradient(100deg, #2D86E8 0%, #5AB0F6 100%); color: #fff;
-  border-radius: 16px; height: 52px; font-weight: 600;
-  box-shadow: 0 10px 24px rgba(45,140,240,0.32);
+/* Gumb za generiranje */
+body.tk .btn-generate {
+  background: linear-gradient(100deg, #6A4BC4 0%, #9A5CC0 50%, #D9708F 100%); color: #fff;
+  border-radius: 10px; height: 50px; font-weight: 600; box-shadow: 0 8px 22px rgba(122,80,190,0.30);
 }
-body.gr .btn-generate:hover { background: linear-gradient(100deg, #2578D6 0%, #4CA4F0 100%); box-shadow: 0 12px 28px rgba(45,140,240,0.40); }
+body.tk .btn-generate:hover { filter: brightness(1.06); box-shadow: 0 10px 26px rgba(122,80,190,0.38); }
 
-body.gr .link-btn { color: var(--blue); }
-body.gr kbd { background: var(--surface); color: var(--text2); border-color: var(--gray4); }
+body.tk .link-btn { color: var(--blue); }
+body.tk kbd { background: var(--surface); color: var(--text2); border-color: var(--field-line); }
 
 /* Prazno stanje */
-body.gr .empty-state {
-  border: 1.5px dashed var(--gray3); border-radius: 18px; color: var(--text3); background: transparent;
-}
-body.gr .empty-state b { color: var(--text); }
+body.tk .empty-state { border: 1.5px dashed var(--gray3); border-radius: 12px; color: var(--text3); background: transparent; }
+body.tk .empty-state b { color: var(--text); }
 
 /* ---------- Bilješke ---------- */
-.res-title { font-size: 17px; font-weight: 600; color: var(--text); margin: 0; letter-spacing: -0.01em; }
-body.gr .results-head { margin: 2px 2px 4px; }
-body.gr #resultsHint { margin: 0 2px 12px; }
-body.gr .note-card { background: var(--surface); border: 1px solid var(--sep); border-radius: 18px; box-shadow: none; }
-body.gr .note-header { padding: 14px 16px 0; }
-body.gr .note-badge { color: var(--text4); }
-body.gr .note-student { color: var(--text); font-weight: 600; }
-body.gr .note-text { color: var(--text); margin: 0 6px; padding: 8px 10px 10px; border-radius: 10px; }
-body.gr .note-text:hover { background: var(--surface2); }
-body.gr .note-text:focus { background: var(--surface2); box-shadow: inset 0 0 0 1px var(--accent-line); }
-body.gr .note-footer { border-top: 1px solid var(--sep); padding: 10px 16px 12px; }
-body.gr .note-count { color: var(--text4); }
-body.gr .note-grade-chip { border-radius: 12px; }
-body.gr .btn-copy { background: var(--surface2); border: 1px solid var(--sep); color: var(--text); border-radius: 18px; padding: 7px 14px; }
-body.gr .btn-copy:hover { background: var(--surface3); }
-body.gr .btn-copy.copied { background: rgba(76,201,122,0.12); border-color: rgba(76,201,122,0.45); color: var(--ok-text); }
-body.gr .note-card.copied { border-color: rgba(76,201,122,0.55); background: var(--ok-bg); }
-body.gr .note-card.copied .note-header::after { color: var(--ok-text); }
-body.gr .copy-progress { background: #FFF6DF; border: 1px solid #F7DE9C; color: #8A5A00; border-radius: 14px; }
-html.tamna body.gr .copy-progress { background: rgba(245,190,72,0.12); border-color: rgba(245,190,72,0.35); color: #F5CF7A; }
-body.gr .copy-progress.done { background: var(--green); border-color: var(--green); color: #fff; }
+.res-title { font-size: 16px; font-weight: 600; color: var(--text); margin: 0; display: flex; align-items: center; gap: 10px; }
+.res-title::before { content: ''; width: 3px; height: 18px; border-radius: 2px; background: #A855F7; }
+body.tk .results-head { margin: 0 0 4px; }
+body.tk #resultsHint { margin: 0 0 12px 13px; }
+body.tk .note-card { background: var(--surface); border: 1px solid var(--sep); border-radius: 12px; box-shadow: none; }
+body.tk .note-header { padding: 12px 16px 0; }
+body.tk .note-badge { color: var(--text4); }
+body.tk .note-student { color: var(--text); font-weight: 600; }
+body.tk .note-text { color: var(--text); margin: 0 6px; padding: 8px 10px 10px; border-radius: 8px; }
+body.tk .note-text:hover { background: var(--surface2); }
+body.tk .note-text:focus { background: var(--surface2); box-shadow: inset 0 0 0 1px var(--accent-line); }
+body.tk .note-footer { border-top: 1px solid var(--sep); padding: 9px 16px 11px; }
+body.tk .note-count { color: var(--text4); }
+/* mekane oznake ocjena, kao HIGH / MEDIUM / LOW */
+body.tk .note-grade-chip {
+  background: color-mix(in srgb, var(--c) 14%, transparent) !important; color: var(--c);
+  border-radius: 12px; font-weight: 700; font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; padding: 4px 10px;
+}
+html.tamna body.tk .note-grade-chip { background: color-mix(in srgb, var(--c) 22%, transparent) !important; color: color-mix(in srgb, var(--c) 70%, white); }
+body.tk .btn-copy { background: var(--surface); border: 1px solid var(--field-line); color: var(--text); border-radius: 8px; padding: 6px 13px; }
+body.tk .btn-copy:hover { background: var(--surface2); }
+body.tk .btn-copy.copied { background: rgba(34,160,107,0.10); border-color: rgba(34,160,107,0.45); color: var(--ok-text); }
+body.tk .note-card.copied { border-color: rgba(34,160,107,0.5); background: var(--ok-bg); }
+body.tk .note-card.copied .note-header::after { color: var(--ok-text); }
+body.tk .copy-progress { background: rgba(123,92,224,0.10); border: 0; color: var(--violet); border-radius: 12px; }
+body.tk .copy-progress.done { background: rgba(34,160,107,0.14); color: var(--ok-text); }
 
 /* ---------- Ishodi ---------- */
-body.gr .ishod-item { color: var(--text2); border-color: var(--sep); }
-body.gr .ishod-item:hover { background: var(--surface2); }
-body.gr .ishod-mark { border-color: var(--gray3); background: var(--surface); }
-body.gr .ishod-text { color: var(--text2); }
+body.tk .ishod-item { color: var(--text2); border-color: var(--sep); }
+body.tk .ishod-item:hover { background: var(--surface2); }
+body.tk .ishod-mark { border-color: var(--gray3); background: var(--surface); }
+body.tk .ishod-text { color: var(--text2); }
 
-/* ---------- Razred (tablica kao u predlošku) ---------- */
-body.gr .u-head { background: var(--surface2); border-color: var(--sep); color: var(--text3); text-transform: none; letter-spacing: 0; font-size: 12.5px; font-weight: 500; }
-body.gr .ucenik { border-color: var(--sep); }
-body.gr .ucenik:last-child { border-bottom: 0; }
-body.gr .ucenik:hover { background: var(--surface2); }
-body.gr .ucenik.odabran { background: rgba(45,140,240,0.04); }
-body.gr .ucenik.focus { background: rgba(45,140,240,0.09); box-shadow: inset 3px 0 0 var(--blue); }
-body.gr .ucenik-ime { color: var(--text); }
-body.gr .ucenik-rb { color: var(--text4); }
-body.gr .g-btn { background: var(--surface2); border: 1px solid var(--sep); color: var(--text2); border-radius: 9px; }
-body.gr .g-btn:hover:not(.active) { border-color: var(--accent-line); color: var(--acc-text); }
-body.gr .g-btn.active { color: #fff; border-color: transparent; }
-body.gr .bod-input { border-radius: 9px; }
-body.gr .ucenik-ishodi-btn { background: #FFF6DF; color: #8A5A00; border-radius: 10px; }
-html.tamna body.gr .ucenik-ishodi-btn { background: rgba(245,190,72,0.14); color: #F5CF7A; }
-body.gr .ucenik-ishodi { background: var(--surface2); }
+/* ---------- Razred (tablica) ---------- */
+body.tk .u-head { background: var(--surface); border-color: var(--sep); color: var(--text3); text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 500; }
+body.tk .ucenik { border-color: var(--sep); }
+body.tk .ucenik:last-child { border-bottom: 0; }
+body.tk .ucenik:hover { background: var(--surface2); }
+body.tk .ucenik.odabran { background: transparent; }
+body.tk .ucenik.focus { background: rgba(123,92,224,0.07); box-shadow: inset 3px 0 0 var(--violet); }
+body.tk .ucenik-ime { color: var(--text); font-weight: 500; }
+body.tk .ucenik-rb { color: var(--text4); }
+body.tk .g-btn { background: var(--surface); border: 1px solid var(--field-line); color: var(--text2); border-radius: 7px; }
+body.tk .g-btn:hover:not(.active) { border-color: var(--accent-line); color: var(--blue); }
+body.tk .g-btn.active { color: #fff; border-color: transparent; }
+body.tk .bod-input { border-radius: 7px; }
+body.tk .ucenik-ishodi-btn { background: rgba(242,163,58,0.14); color: #B26B00; border-radius: 10px; font-weight: 600; }
+html.tamna body.tk .ucenik-ishodi-btn { color: #F5C26B; }
+body.tk .ucenik-ishodi { background: var(--surface2); }
 
 /* ---------- Info prozor i obavijest ---------- */
-body.gr .modal { align-items: center; justify-content: center; padding: 24px; }
-body.gr .modal-backdrop { background: rgba(10,30,60,0.35); }
-body.gr .modal-sheet { max-width: 420px; border-radius: 24px; padding: 28px 28px 24px; background: var(--surface); color: var(--text); border: 1px solid var(--sep); }
-body.gr .modal-handle { display: none; }
-body.gr .modal-title { color: var(--text); }
-body.gr .modal-desc, body.gr .modal-school { color: var(--text3); }
-body.gr .toast { background: var(--rail); color: #fff; border-radius: 14px; }
+body.tk .modal { align-items: center; justify-content: center; padding: 24px; }
+body.tk .modal-backdrop { background: rgba(40,20,70,0.35); }
+body.tk .modal-sheet { max-width: 420px; border-radius: 18px; padding: 28px 28px 24px; background: var(--surface); color: var(--text); border: 1px solid var(--sep); }
+body.tk .modal-handle { display: none; }
+body.tk .modal-title { color: var(--text); }
+body.tk .modal-desc, body.tk .modal-school { color: var(--text3); }
+body.tk .toast { background: #1D2433; color: #fff; border-radius: 10px; }
 
 /* ---------- Admin stranica ---------- */
-body.gr.admin .content { max-width: 900px; padding: 8px 32px 32px; }
-body.gr .file-input { color: var(--text2); }
-body.gr .file-input::file-selector-button { color: var(--text); background: var(--surface2); border: 1px solid var(--gray4); border-radius: 16px; }
-body.gr .x-group { color: var(--text3); border-color: var(--sep); }
-body.gr.admin .card a { color: var(--blue); }
-body.gr.admin .section-label { color: var(--text); font-size: 15px; font-weight: 600; text-transform: none; letter-spacing: -0.005em; margin: 6px 4px 10px; }
+body.tk.admin .content { max-width: 920px; padding: 22px 36px 36px; }
+body.tk .file-input { color: var(--text2); }
+body.tk .file-input::file-selector-button { color: var(--text); background: var(--surface2); border: 1px solid var(--field-line); border-radius: 8px; }
+body.tk .x-group { color: var(--text3); border-color: var(--sep); }
+body.tk.admin .card a { color: var(--blue); }
+body.tk.admin .section-label {
+  display: flex; align-items: center; gap: 10px; margin: 8px 2px 10px;
+  color: var(--text); font-size: 15px; font-weight: 600; text-transform: none; letter-spacing: 0;
+}
+body.tk.admin .section-label::before { content: ''; width: 3px; height: 18px; border-radius: 2px; background: var(--violet); }
+body.tk.admin .type-btn.active { background: rgba(47,125,246,0.10); border-color: rgba(47,125,246,0.45); color: var(--blue); }
 
 /* Uske širine */
 @media (max-width: 900px) {
-  .app-frame { margin: 0; height: 100vh; border-radius: 0; }
-  .rail { width: 64px; }
-  .topbar, body.gr .content { padding-left: 16px; padding-right: 16px; }
-  .tb-date { display: none; }
+  .shell { flex-direction: column; padding: 0; height: auto; }
+  .side { width: auto; margin: 0; border-radius: 0; }
+  .app-main { border-radius: 18px 18px 0 0; overflow: visible; }
+  .page-head, body.tk .content { padding-left: 16px; padding-right: 16px; }
 }

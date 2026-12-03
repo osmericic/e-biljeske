@@ -5,58 +5,54 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" content="#5BA8E8">
+  <meta name="theme-color" content="#7A5BB8">
   <title>e-bilješke</title>
-  <link rel="stylesheet" href="style.css?v=20261203-9">
-  <link rel="stylesheet" href="tema.css?v=20261203-9">
-  <script src="js/tema.js?v=20261203-9"></script>
+  <link rel="stylesheet" href="style.css?v=20261203-10">
+  <link rel="stylesheet" href="tema.css?v=20261203-10">
+  <script src="js/tema.js?v=20261203-10"></script>
 </head>
-<body class="gr">
+<body class="tk">
 
-  <div class="nebo" aria-hidden="true"><span class="ob o1"></span><span class="ob o2"></span><span class="ob o3"></span></div>
-  <div class="app-frame">
-  <!-- Uska traka s ikonama -->
-  <aside class="rail">
-    <img src="skola-logo.png" alt="Tehnička škola Slavonski Brod" class="rail-logo" title="Tehnička škola Slavonski Brod" onerror="this.style.display='none'">
-    <nav class="rail-nav" id="workModeControl" role="group" aria-label="Način rada">
-      <button type="button" class="seg-btn rail-btn active" data-value="single" data-tip="Jedan učenik" aria-label="Jedan učenik">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>
-      </button>
-      <button type="button" class="seg-btn rail-btn" data-value="razred" data-tip="Cijeli razred" aria-label="Cijeli razred">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.7 3.5 2.8 3.5 5.7"/></svg>
-      </button>
+  <div class="pozadina" aria-hidden="true"></div>
+  <div class="shell">
+  <aside class="side">
+    <div class="side-head">
+      <img src="skola-logo.png" alt="Tehnička škola Slavonski Brod" class="side-logo" onerror="this.style.display='none'">
+      <div class="side-brand"><b>e-bilješke</b><small>TŠ Slavonski Brod</small></div>
+    </div>
+
+    <div class="side-label">Izbornik</div>
+    <nav class="side-nav">
+      <span class="side-item active"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><span>Bilješke</span></span>
+      <a href="admin.html" class="side-item" id="adminLink" style="display:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Razredi i nastavnici</span></a>
+      <button type="button" class="side-item" id="infoBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5M12 8v.01"/></svg><span>O aplikaciji</span></button>
     </nav>
-    <span class="rail-sep"></span>
-    <nav class="rail-nav">
-      <a href="admin.html" class="rail-btn" id="adminLink" data-tip="Razredi i nastavnici" aria-label="Razredi i nastavnici" style="display:none">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
-      </a>
-      <button type="button" class="rail-btn" id="infoBtn" data-tip="O aplikaciji" aria-label="O aplikaciji">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5M12 8v.01"/></svg>
-      </button>
-    </nav>
-    <div class="rail-bottom" id="navUserBox" style="display:none">
-      <button type="button" class="rail-btn nav-logout" id="navLogout" data-tip="Odjava" aria-label="Odjava">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
-      </button>
-      <div class="rail-avatar" id="navAvatar"></div>
-      <span class="nav-user" id="navUser" hidden></span>
+
+    <div class="side-label" id="sideRazrediLabel" style="display:none">Moji razredi</div>
+    <nav class="side-nav" id="sideRazredi"></nav>
+
+    <div class="side-user" id="navUserBox" style="display:none">
+      <div class="side-avatar" id="navAvatar"></div>
+      <div class="side-user-text"><span class="nav-user" id="navUser"></span><small id="navEmail"></small></div>
+      <button type="button" class="side-out nav-logout" id="navLogout" title="Odjava" aria-label="Odjava"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></button>
     </div>
   </aside>
 
   <div class="app-main">
-  <header class="topbar">
-    <div class="tb-left">
-      <h1 class="tb-title"><span id="tbPozdrav">Dobar dan</span><span id="tbIme"></span></h1>
-      <p class="tb-sub"><span id="tbTitle">Bilješke za jednog učenika</span> · afirmativne bilješke za e-Dnevnik</p>
-    </div>
-    <div class="tb-right">
+  <header class="page-head">
+    <div class="ph-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="tbDate"></span><span class="ph-dot">•</span><span><span id="tbPozdrav">Dobar dan</span><span id="tbIme"></span></span></div>
+    <h1 class="ph-title" id="tbTitle">Bilješke za jednog učenika</h1>
+    <p class="ph-desc">Afirmativne bilješke za e-Dnevnik, bez ocjene i oznake grupe. Odaberi postavke lijevo i klikni <b>Generiraj bilješke</b>.</p>
+    <div class="ph-tabs">
+      <nav class="tabs" id="workModeControl" role="group" aria-label="Način rada">
+        <button type="button" class="seg-btn tab active" data-value="single"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Jedan učenik</span></button>
+        <button type="button" class="seg-btn tab" data-value="razred"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c2.1.7 3.5 2.8 3.5 5.7"/></svg><span>Cijeli razred</span></button>
+      </nav>
       <div class="tema-switch" role="group" aria-label="Tema">
         <button type="button" data-tema="auto" title="Automatski: svijetla danju (7–19 h), tamna navečer"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Auto</span></button>
         <button type="button" data-tema="svijetla" title="Svijetla tema"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
         <button type="button" data-tema="tamna" title="Tamna tema"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
       </div>
-      <div class="tb-date" id="tbDate"></div>
     </div>
   </header>
 
@@ -64,9 +60,37 @@
   <div class="layout">
   <div class="col-left">
 
+    <!-- Cijeli razred -->
+    <div id="razredSection" style="display:none">
+      <div class="card" id="loginCard" style="display:none">
+        <div class="cell cell-col">
+          <span class="cell-label">Prijava nastavnika</span>
+          <input type="email" id="loginEmail" class="kur-select login-input" placeholder="e-mail" autocomplete="username">
+          <input type="password" id="loginPass" class="kur-select login-input" placeholder="lozinka" autocomplete="current-password">
+          <button type="button" class="type-btn active" id="loginBtn">Prijava</button>
+          <p id="loginError" class="kur-status error"></p>
+        </div>
+      </div>
+      <div class="card" id="razredCard" style="display:none">
+        <div class="card-head b-plava"><span class="card-title">Razred</span></div>
+        <div class="cell" style="display:none">
+          <span class="cell-label" id="whoAmI"></span>
+          <button type="button" class="link-btn" id="logoutBtn">Odjava</button>
+        </div>
+        <div class="cell cell-col">
+          <span class="cell-label">Moj razred</span>
+          <select id="razredSelect" class="kur-select"></select>
+        </div>
+        <p id="razredStatus" class="kur-status"></p>
+      </div>
+    </div>
+
+    <!-- Opcije za pisanu provjeru -->
+
+
     <!-- Vrsta vrednovanja -->
     <div class="card type-card">
-      <div class="card-head"><span class="card-title">Vrsta vrednovanja</span><span class="ct-dot" aria-hidden="true"></span></div>
+      <div class="card-head b-plava"><span class="card-title">Vrsta vrednovanja</span></div>
       <div class="type-grid" id="typePills" role="group">
         <button type="button" class="type-btn active" data-value="pisana">Pisana provjera</button>
         <button type="button" class="type-btn" data-value="usmeno">Usmeno odgovaranje</button>
@@ -80,7 +104,7 @@
 
     <!-- Kurikul -->
     <div class="card">
-      <div class="card-head"><span class="card-title">Kurikul</span><span class="ct-dot" aria-hidden="true"></span><span class="ct-opt">neobavezno</span></div>
+      <div class="card-head b-narancasta"><span class="card-title">Kurikul</span><span class="ct-opt">neobavezno</span></div>
       <div class="cell">
         <span class="cell-label">Ishodi iz kurikula</span>
         <div class="segmented" id="kurModeControl" role="group">
@@ -116,7 +140,7 @@
     <!-- Ishodi odabranog SIU -->
     <div id="ishodiSection" style="display:none">
       <div class="card">
-        <div class="card-head"><span class="card-title">Ishodi učenja</span><span class="ct-dot" aria-hidden="true"></span></div>
+        <div class="card-head b-ljubicasta"><span class="card-title">Ishodi učenja</span></div>
         <p class="card-hint">Dodir na ishod: ostvaren → djelomično → nije ostvaren → bez oznake. U bilješku ulaze samo označeni.</p>
         <div id="ishodiList"></div>
         <div class="kur-actions">
@@ -128,7 +152,7 @@
 
     <!-- Tema -->
     <div class="card">
-      <div class="card-head"><span class="card-title">Tema / sadržaj</span><span class="ct-dot" aria-hidden="true"></span></div>
+      <div class="card-head b-zelena"><span class="card-title">Tema / sadržaj</span></div>
       <textarea id="topic"
         class="topic-input"
         placeholder="npr. Trofazni sustav, Rekurzija, Električni krug…"
@@ -139,16 +163,16 @@
     <div id="singleSection">
     <!-- Ocjena & Spol -->
     <div class="card">
-      <div class="card-head"><span class="card-title">Ocjena i učenik/ca</span><span class="ct-dot" aria-hidden="true"></span></div>
+      <div class="card-head b-roza"><span class="card-title">Ocjena i učenik/ca</span></div>
 
       <div class="cell cell-col">
         <span class="cell-label">Ocjena</span>
         <div class="grade-row" id="gradeControl" role="group">
-          <button type="button" class="grade-btn" data-value="1" data-color="#FF3B30">1</button>
-          <button type="button" class="grade-btn" data-value="2" data-color="#FF9500">2</button>
-          <button type="button" class="grade-btn" data-value="3" data-color="#5856D6">3</button>
-          <button type="button" class="grade-btn" data-value="4" data-color="#007AFF">4</button>
-          <button type="button" class="grade-btn" data-value="5" data-color="#34C759">5</button>
+          <button type="button" class="grade-btn" data-value="1" data-color="#E5484D">1</button>
+          <button type="button" class="grade-btn" data-value="2" data-color="#E89A0C">2</button>
+          <button type="button" class="grade-btn" data-value="3" data-color="#8B5CF6">3</button>
+          <button type="button" class="grade-btn" data-value="4" data-color="#2F7DF6">4</button>
+          <button type="button" class="grade-btn" data-value="5" data-color="#22A06B">5</button>
           <button type="button" class="grade-btn grade-none" data-value="0" data-color="#8E8E93">Bez ocjene</button>
         </div>
       </div>
@@ -166,36 +190,10 @@
     </div>
     </div>
 
-    <!-- Cijeli razred -->
-    <div id="razredSection" style="display:none">
-      <div class="card" id="loginCard" style="display:none">
-        <div class="cell cell-col">
-          <span class="cell-label">Prijava nastavnika</span>
-          <input type="email" id="loginEmail" class="kur-select login-input" placeholder="e-mail" autocomplete="username">
-          <input type="password" id="loginPass" class="kur-select login-input" placeholder="lozinka" autocomplete="current-password">
-          <button type="button" class="type-btn active" id="loginBtn">Prijava</button>
-          <p id="loginError" class="kur-status error"></p>
-        </div>
-      </div>
-      <div class="card" id="razredCard" style="display:none">
-        <div class="card-head"><span class="card-title">Razred</span><span class="ct-dot" aria-hidden="true"></span></div>
-        <div class="cell" style="display:none">
-          <span class="cell-label" id="whoAmI"></span>
-          <button type="button" class="link-btn" id="logoutBtn">Odjava</button>
-        </div>
-        <div class="cell cell-col">
-          <span class="cell-label">Moj razred</span>
-          <select id="razredSelect" class="kur-select"></select>
-        </div>
-        <p id="razredStatus" class="kur-status"></p>
-      </div>
-    </div>
-
-    <!-- Opcije za pisanu provjeru -->
     <div id="pisanaSection">
 
       <div class="card type-card">
-        <div class="card-head"><span class="card-title">Redni broj pisane provjere</span><span class="ct-dot" aria-hidden="true"></span></div>
+        <div class="card-head b-narancasta"><span class="card-title">Redni broj pisane provjere</span></div>
         <div class="num-row" id="pisanaNumControl" role="group">
           <button type="button" class="num-btn active" data-value="1">1.</button>
           <button type="button" class="num-btn" data-value="2">2.</button>
@@ -206,7 +204,7 @@
       </div>
 
       <div class="card">
-        <div class="card-head"><span class="card-title">Bodovi</span><span class="ct-dot" aria-hidden="true"></span><span class="ct-opt">neobavezno</span></div>
+        <div class="card-head b-ljubicasta"><span class="card-title">Bodovi</span><span class="ct-opt">neobavezno</span></div>
         <div class="cell">
           <span class="cell-label" id="scoreLabel">Ostvareno / Ukupno</span>
           <div class="score-row">
@@ -235,7 +233,7 @@
   <div class="col-right">
       <div id="uceniciBlock" style="display:none">
       <div class="card panel-ucenici">
-        <div class="card-head"><span class="card-title">Učenici</span><span class="ct-count" id="uceniciCount"></span><span class="ct-dot" aria-hidden="true"></span></div>
+        <div class="card-head b-zelena"><span class="card-title">Učenici</span><span class="ct-count" id="uceniciCount"></span></div>
         <p class="card-hint">Klikni učenika i upiši ocjenu tipkama <kbd>1</kbd>–<kbd>5</kbd> (<kbd>0</kbd> = bez ocjene, <kbd>Del</kbd> = briši) – kursor sam prelazi na sljedećeg. <kbd>↑</kbd> <kbd>↓</kbd> pomiču odabir, <kbd>I</kbd> otvara ishode. Bilješka se radi samo za učenike kojima je nešto odabrano.</p>
         <div id="uceniciList"></div>
       </div>
@@ -281,7 +279,7 @@
   </div>
 
   </div><!-- /app-main -->
-  </div><!-- /app-frame -->
+  </div><!-- /shell -->
 
   <div id="toast" class="toast" role="alert"></div>
 
@@ -312,12 +310,12 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js?v=20261203-9"></script>
-  <script src="db.js?v=20261203-9"></script>
-  <script src="js/osnovno.js?v=20261203-9"></script>
-  <script src="js/predlosci.js?v=20261203-9"></script>
-  <script src="js/kurikul.js?v=20261203-9"></script>
-  <script src="js/razred.js?v=20261203-9"></script>
-  <script src="js/prijava.js?v=20261203-9"></script>
+  <script src="config.js?v=20261203-10"></script>
+  <script src="db.js?v=20261203-10"></script>
+  <script src="js/osnovno.js?v=20261203-10"></script>
+  <script src="js/predlosci.js?v=20261203-10"></script>
+  <script src="js/kurikul.js?v=20261203-10"></script>
+  <script src="js/razred.js?v=20261203-10"></script>
+  <script src="js/prijava.js?v=20261203-10"></script>
 </body>
 </html>
