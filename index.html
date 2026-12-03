@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="theme-color" content="#7A5BB8">
+  <meta name="theme-color" content="#14325A">
   <title>e-bilješke</title>
-  <link rel="stylesheet" href="style.css?v=20261203-10">
-  <link rel="stylesheet" href="tema.css?v=20261203-10">
-  <script src="js/tema.js?v=20261203-10"></script>
+  <link rel="stylesheet" href="style.css?v=20261203-11">
+  <link rel="stylesheet" href="tema.css?v=20261203-11">
+  <script src="js/tema.js?v=20261203-11"></script>
 </head>
-<body class="tk">
+<body class="sk">
 
   <div class="pozadina" aria-hidden="true"></div>
   <div class="shell">
@@ -42,7 +42,7 @@
   <header class="page-head">
     <div class="ph-meta"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="tbDate"></span><span class="ph-dot">•</span><span><span id="tbPozdrav">Dobar dan</span><span id="tbIme"></span></span></div>
     <h1 class="ph-title" id="tbTitle">Bilješke za jednog učenika</h1>
-    <p class="ph-desc">Afirmativne bilješke za e-Dnevnik, bez ocjene i oznake grupe. Odaberi postavke lijevo i klikni <b>Generiraj bilješke</b>.</p>
+    <p class="ph-desc">Afirmativne bilješke za e-Dnevnik, bez ocjene i oznake grupe. Odaberi postavke i klikni <b>Generiraj bilješke</b> – prijedlozi se otvaraju s desne strane.</p>
     <div class="ph-tabs">
       <nav class="tabs" id="workModeControl" role="group" aria-label="Način rada">
         <button type="button" class="seg-btn tab active" data-value="single"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Jedan učenik</span></button>
@@ -218,19 +218,8 @@
 
     </div>
 
-    <!-- Gumb Generiraj -->
-    <div class="gen-wrap">
-    <button type="button" class="btn-generate" id="generateBtn">
-      <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
-        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
-          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      Generiraj bilješke
-    </button>
-    </div>
   </div><!-- /col-left -->
 
-  <div class="col-right">
       <div id="uceniciBlock" style="display:none">
       <div class="card panel-ucenici">
         <div class="card-head b-zelena"><span class="card-title">Učenici</span><span class="ct-count" id="uceniciCount"></span></div>
@@ -243,23 +232,38 @@
     </div>
 
 
+  <div class="col-right">
+    <div id="emptyState" class="empty-state">
+      <p>Odaberi postavke i klikni <b>Generiraj bilješke</b>.<br>Prijedlozi će se pojaviti ovdje.</p>
+    </div>
+    <div style="height:48px"></div>
+  </div><!-- /col-right -->
+  </div><!-- /layout -->
+    <!-- Gumb Generiraj -->
+    <div class="gen-wrap">
+    <button type="button" class="btn-notes" id="showNotesBtn" style="display:none">Prikaži bilješke <span id="showNotesCount"></span></button>
+    <button type="button" class="btn-generate" id="generateBtn">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+        <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Generiraj bilješke
+    </button>
+    </div>
+
+  </main>
+  <div class="drawer-backdrop" id="notesBackdrop" style="display:none"></div>
     <!-- Rezultati -->
-    <div id="resultsSection" style="display:none">
+    <div id="resultsSection" class="drawer" style="display:none">
       <div class="results-head">
         <h2 class="res-title">Prijedlozi bilješki</h2>
         <span id="copyProgress" class="copy-progress"></span>
+        <button type="button" class="drawer-close" id="closeNotesBtn" title="Zatvori (Esc)" aria-label="Zatvori"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
       </div>
       <p class="results-hint" id="resultsHint">Tekst se može ispraviti izravno u kartici prije kopiranja u e-Dnevnik.</p>
       <div id="noteCards"></div>
     </div>
 
-    <div id="emptyState" class="empty-state">
-      <p>Odaberi postavke lijevo i klikni <b>Generiraj bilješke</b>.<br>Prijedlozi će se pojaviti ovdje.</p>
-    </div>
-    <div style="height:48px"></div>
-  </div><!-- /col-right -->
-  </div><!-- /layout -->
-  </main>
 
   <!-- Info Modal -->
   <div id="modal" class="modal" style="display:none" role="dialog">
@@ -310,12 +314,12 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js?v=20261203-10"></script>
-  <script src="db.js?v=20261203-10"></script>
-  <script src="js/osnovno.js?v=20261203-10"></script>
-  <script src="js/predlosci.js?v=20261203-10"></script>
-  <script src="js/kurikul.js?v=20261203-10"></script>
-  <script src="js/razred.js?v=20261203-10"></script>
-  <script src="js/prijava.js?v=20261203-10"></script>
+  <script src="config.js?v=20261203-11"></script>
+  <script src="db.js?v=20261203-11"></script>
+  <script src="js/osnovno.js?v=20261203-11"></script>
+  <script src="js/predlosci.js?v=20261203-11"></script>
+  <script src="js/kurikul.js?v=20261203-11"></script>
+  <script src="js/razred.js?v=20261203-11"></script>
+  <script src="js/prijava.js?v=20261203-11"></script>
 </body>
 </html>
