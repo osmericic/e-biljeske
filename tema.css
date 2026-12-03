@@ -1,0 +1,242 @@
+/* ============================================================
+   e-bilješke – tamni dashboard (bočna traka + kartice)
+   Učitava se nakon style.css i nadjačava boje i raspored.
+   ============================================================ */
+body.dash {
+  --blue:        #3B82F6;
+  --accent-soft: rgba(59,130,246,0.12);
+  --accent-line: rgba(59,130,246,0.35);
+  --bg:          #0A0B0E;
+  --side:        #101115;
+  --surface:     #15171C;
+  --surface2:    #1C1F25;
+  --surface3:    #23262D;
+  --text:        #ECEEF1;
+  --text2:       #C9CDD3;
+  --text3:       #8D939C;
+  --text4:       #5F656E;
+  --sep:         #24272E;
+  --gray3:       #3A3E46;
+  --gray4:       #30343B;
+  --gray5:       #262A31;
+  --gray6:       #1C1F25;
+  --green:       #22C55E;
+  --red:         #EF4444;
+  --orange:      #F59E0B;
+  --r:           12px;
+  --r-lg:        14px;
+  --r-xl:        14px;
+  --shadow:      none;
+  --font:        'Inter', 'Segoe UI', -apple-system, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  color-scheme: dark;
+}
+@media (min-width: 680px) { body.dash { background: var(--bg); } }
+body.dash ::selection { background: rgba(59,130,246,0.35); }
+body.dash * { scrollbar-color: #2C3038 transparent; }
+
+/* ---------- Bočna traka ---------- */
+.sidebar {
+  position: fixed; inset: 0 auto 0 0; width: 248px; z-index: 50;
+  background: var(--side); border-right: 1px solid var(--sep);
+  display: flex; flex-direction: column; padding: 22px 14px 16px;
+}
+.sb-brand { display: flex; align-items: center; gap: 11px; padding: 0 8px 22px; }
+.sb-logo { width: 38px; height: 38px; border-radius: 10px; background: #fff; padding: 3px; object-fit: contain; }
+.sb-brand-text { display: flex; flex-direction: column; line-height: 1.2; }
+.sb-title { font-size: 16px; font-weight: 700; letter-spacing: 0.02em; color: var(--text); }
+.sb-school { font-size: 11.5px; color: var(--text3); letter-spacing: 0.04em; text-transform: uppercase; }
+.sb-label {
+  font-size: 11px; font-weight: 600; color: var(--text4); text-transform: uppercase;
+  letter-spacing: 0.09em; padding: 14px 10px 8px;
+}
+.sb-nav { display: flex; flex-direction: column; gap: 3px; }
+body.dash .sb-item {
+  display: flex; align-items: center; gap: 11px; width: 100%; height: 40px; padding: 0 12px;
+  border-radius: 9px; background: transparent; color: var(--text3); font-size: 14px; font-weight: 500;
+  text-align: left; text-decoration: none; box-shadow: none; border: 0; cursor: pointer;
+  transition: background .15s, color .15s;
+}
+body.dash .sb-item svg { flex: none; opacity: .9; }
+body.dash .sb-item:hover { background: var(--surface2); color: var(--text); }
+body.dash .sb-item.active {
+  background: linear-gradient(90deg, #2563EB, #3B82F6); color: #fff;
+  box-shadow: 0 6px 18px rgba(37,99,235,0.28);
+}
+.sb-user {
+  margin-top: auto; display: flex; align-items: center; gap: 11px;
+  padding: 12px 10px; border-radius: 12px; background: var(--surface); border: 1px solid var(--sep);
+}
+.sb-avatar {
+  flex: none; width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, #3B82F6, #8B5CF6); color: #fff; font-size: 13px; font-weight: 700;
+}
+.sb-user-text { display: flex; flex-direction: column; min-width: 0; gap: 2px; }
+body.dash .nav-user { color: var(--text); font-size: 13.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.dash .nav-logout {
+  align-self: flex-start; padding: 0; border: 0; background: none; color: var(--text3);
+  font-size: 12.5px; font-weight: 500; border-radius: 0;
+}
+body.dash .nav-logout:hover { color: #F87171; background: none; }
+
+/* ---------- Glavni dio ---------- */
+.app-main { margin-left: 248px; min-height: 100vh; }
+.topbar {
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 20px;
+  max-width: 1400px; padding: 26px 32px 6px;
+}
+.tb-title { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; color: var(--text); margin: 0; }
+.tb-sub { font-size: 13.5px; color: var(--text3); margin-top: 4px; }
+.tb-date {
+  font-size: 13px; color: var(--text2); white-space: nowrap; padding: 8px 14px;
+  border-radius: 10px; background: var(--surface); border: 1px solid var(--sep);
+}
+.tb-date::first-letter { text-transform: uppercase; }
+body.dash .content { max-width: 1400px; padding: 18px 32px 0; margin: 0; }
+@media (min-width: 1000px) {
+  body.dash .layout { grid-template-columns: 440px minmax(0, 1fr); gap: 24px; }
+  body.dash .col-left { top: 18px; max-height: calc(100vh - 36px); }
+}
+body.dash .gen-wrap { background: linear-gradient(to bottom, rgba(10,11,14,0), var(--bg) 35%); }
+
+/* ---------- Kartice i oznake ---------- */
+body.dash .card {
+  background: var(--surface); border: 1px solid var(--sep); border-radius: 14px; box-shadow: none;
+}
+body.dash .section-label { color: var(--text3); font-size: 11px; letter-spacing: 0.09em; }
+body.dash .label-opt { color: var(--text4); }
+body.dash .cell-label { color: var(--text2); }
+body.dash .cell-sep { background: var(--sep); }
+body.dash .results-hint { color: var(--text3); }
+
+/* Vrsta vrednovanja */
+body.dash .type-btn {
+  background: var(--surface2); border: 1px solid var(--sep); color: var(--text2); border-radius: 8px;
+}
+body.dash .type-btn:hover:not(.active) { background: var(--surface3); color: var(--text); }
+body.dash .type-btn.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+/* Segmentirani prekidači */
+body.dash .segmented { background: var(--bg); border: 1px solid var(--sep); }
+body.dash .seg-btn { color: var(--text3); }
+body.dash .segmented .seg-btn.active { background: var(--surface3); color: var(--text); box-shadow: 0 1px 2px rgba(0,0,0,0.4); }
+
+/* Polja za unos */
+body.dash .topic-input, body.dash .score-input, body.dash .bod-input, body.dash .kur-select, body.dash .login-input {
+  background-color: var(--bg); color: var(--text); border: 1px solid var(--sep);
+}
+body.dash .topic-input { border-radius: 10px; }
+body.dash .topic-input::placeholder, body.dash .score-input::placeholder { color: var(--text4); }
+body.dash .topic-input:focus, body.dash .score-input:focus, body.dash .bod-input:focus, body.dash .kur-select:focus {
+  border-color: var(--blue); box-shadow: 0 0 0 3px rgba(59,130,246,0.18); outline: none;
+}
+body.dash .kur-select option { background: var(--surface2); color: var(--text); }
+body.dash .kur-select:disabled { opacity: .5; }
+body.dash .kur-status { color: var(--text3); }
+body.dash .kur-status.error, body.dash .topic-error { color: #F87171; }
+body.dash .score-sep { color: var(--text4); }
+
+/* Ocjene i redni broj */
+body.dash .grade-btn, body.dash .num-btn { background: var(--surface2); border: 1px solid var(--sep); color: var(--text2); }
+body.dash .grade-btn:hover:not(.active), body.dash .num-btn:hover:not(.active) { background: var(--surface3); }
+body.dash .grade-btn.active, body.dash .num-btn.active { color: #fff; border-color: transparent; }
+body.dash .num-btn.active { background: var(--blue); }
+
+/* Gumb za generiranje */
+body.dash .btn-generate {
+  background: linear-gradient(90deg, #2563EB, #3B82F6); color: #fff; border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(37,99,235,0.30);
+}
+body.dash .btn-generate:hover { background: linear-gradient(90deg, #1D4ED8, #2563EB); box-shadow: 0 10px 26px rgba(37,99,235,0.38); }
+
+body.dash .link-btn { color: #60A5FA; }
+body.dash kbd { background: var(--surface3); color: var(--text2); border-color: #363A42; }
+
+/* Prazno stanje */
+body.dash .empty-state {
+  border: 1px dashed #2C3038; border-radius: 14px; color: var(--text3); background: rgba(21,23,28,0.5);
+}
+body.dash .empty-state b, body.dash .empty-state strong { color: var(--text); }
+
+/* ---------- Bilješke ---------- */
+body.dash .note-card { background: var(--surface); border: 1px solid var(--sep); border-radius: 14px; box-shadow: none; }
+body.dash .note-badge { color: var(--text4); }
+body.dash .note-text { color: var(--text); }
+body.dash .note-text:hover { background: var(--surface2); }
+body.dash .note-text:focus { background: var(--surface2); box-shadow: inset 0 0 0 1px var(--accent-line); }
+body.dash .note-footer { border-top: 1px solid var(--sep); }
+body.dash .note-count { color: var(--text4); }
+body.dash .note-student { color: var(--text); }
+body.dash .btn-copy { background: var(--accent-soft); border: 1px solid var(--accent-line); color: #93C5FD; }
+body.dash .btn-copy:hover { background: rgba(59,130,246,0.2); }
+body.dash .btn-copy.copied { background: rgba(34,197,94,0.14); border-color: rgba(34,197,94,0.4); color: #4ADE80; }
+body.dash .note-card.copied { border-color: rgba(34,197,94,0.45); background: #131A16; }
+body.dash .note-card.copied .note-header::after { color: #4ADE80; }
+body.dash .copy-progress { background: var(--surface); border-color: var(--sep); color: var(--text2); }
+body.dash .copy-progress.done { background: #16A34A; border-color: #16A34A; color: #fff; }
+
+/* ---------- Ishodi ---------- */
+body.dash .ishod-item { color: var(--text2); border-color: var(--sep); }
+body.dash .ishod-item:hover { background: var(--surface2); }
+body.dash .ishod-mark { border-color: #3A3E46; background: var(--bg); }
+body.dash .ishod-text { color: var(--text2); }
+
+/* ---------- Razred (tablica) ---------- */
+body.dash .u-head { background: var(--surface2); border-color: var(--sep); color: var(--text3); }
+body.dash .ucenik { border-color: var(--sep); }
+body.dash .ucenik:hover { background: var(--surface2); }
+body.dash .ucenik.odabran { background: rgba(59,130,246,0.05); }
+body.dash .ucenik.focus { background: rgba(59,130,246,0.12); box-shadow: inset 3px 0 0 var(--blue); }
+body.dash .ucenik-ime { color: var(--text); }
+body.dash .ucenik-rb { color: var(--text4); }
+body.dash .g-btn { background: var(--surface2); border: 1px solid var(--sep); color: var(--text2); }
+body.dash .g-btn:hover:not(.active) { border-color: var(--accent-line); color: #93C5FD; }
+body.dash .g-btn.active { color: #fff; border-color: transparent; }
+body.dash .ucenik-ishodi-btn { background: var(--accent-soft); color: #93C5FD; }
+body.dash .ucenik-ishodi { background: var(--bg); }
+
+/* ---------- Modal i obavijest ---------- */
+body.dash .modal-sheet { background: var(--surface); border: 1px solid var(--sep); color: var(--text); }
+body.dash .modal-title { color: var(--text); }
+body.dash .modal-desc, body.dash .modal-school { color: var(--text3); }
+body.dash .modal-handle { background: var(--gray4); }
+body.dash .toast { background: var(--surface3); color: var(--text); border: 1px solid #363A42; }
+
+/* Uske širine: bočna traka postaje traka na vrhu */
+@media (max-width: 900px) {
+  .sidebar { position: static; width: auto; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 6px; padding: 10px 14px; border-right: 0; border-bottom: 1px solid var(--sep); }
+  .sb-brand { padding: 0 8px 0 0; }
+  .sb-label { display: none; }
+  .sb-nav { flex-direction: row; }
+  body.dash .sb-item { width: auto; }
+  .sb-user { margin: 0 0 0 auto; padding: 6px 10px; }
+  .app-main { margin-left: 0; }
+  .topbar, body.dash .content { padding-left: 16px; padding-right: 16px; }
+}
+
+/* Način rada u bočnoj traci (gumbi .seg-btn) */
+body.dash .sb-nav .seg-btn.sb-item { flex: none; height: 40px; min-height: 40px; line-height: normal; }
+
+/* Info prozor na sredini zaslona */
+body.dash .modal { align-items: center; justify-content: center; padding: 24px; }
+body.dash .modal-sheet { max-width: 420px; border-radius: 18px; padding: 28px 28px 24px; }
+body.dash .modal-handle { display: none; }
+body.dash .modal-backdrop { background: rgba(0,0,0,0.6); }
+body.dash .chip { background: var(--surface2); border-color: var(--sep); color: var(--text2); }
+
+/* ---------- Admin stranica ---------- */
+body.dash.admin .navbar { background: var(--side); border-bottom: 1px solid var(--sep); box-shadow: none; }
+body.dash.admin .school-logo { border-radius: 9px; }
+body.dash.admin .icon-btn { color: var(--text2); }
+body.dash.admin .icon-btn:hover { background: var(--surface2); color: var(--text); }
+body.dash.admin .content { max-width: 860px; margin: 0 auto; padding: 24px 24px 0; }
+body.dash .file-input { color: var(--text2); }
+body.dash .file-input::file-selector-button {
+  color: #93C5FD; background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: 8px;
+}
+body.dash .x-group { color: var(--text3); border-color: var(--sep); }
+body.dash.admin .ucenik { border-color: var(--sep); }
+body.dash.admin .type-btn.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+body.dash.admin .card a { color: #60A5FA; }
