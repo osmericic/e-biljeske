@@ -17,9 +17,9 @@
   }
   function primijeni() {
     var iz = izbor(), sv = svijetlaSad(iz);
-    document.documentElement.classList.toggle('svijetla', sv);
+    document.documentElement.classList.toggle('tamna', !sv);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', sv ? '#F3F5F8' : '#0A0B0E');
+    if (meta) meta.setAttribute('content', sv ? '#3F93E0' : '#08122A');
     var gumbi = document.querySelectorAll('[data-tema]');
     for (var i = 0; i < gumbi.length; i++) {
       gumbi[i].classList.toggle('active', gumbi[i].getAttribute('data-tema') === iz);
