@@ -122,245 +122,230 @@ function buildNote(template, gender, topic, scoreText, num) {
    {SCORE}         – bodovi (\nBodovi: X/Y  ili  prazan string)
    ============================================================ */
 var TEMPLATES = {
-
-  /* ---------- PISANA PROVJERA ---------- */
   pisana: {
     5: [
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je ostvario|je ostvarila} izvrsne rezultate, točno i potpuno odgovarajući na sva pitanja.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} izvrsno razumijevanje gradiva uz potpune i točne odgovore.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je s lakoćom riješio|je s lakoćom riješila} sve zadatke, pokazujući izvrsno vladanje gradivom.{SCORE}"
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {ostvario|ostvarila} izvrsne rezultate, točno i potpuno odgovarajući na sva pitanja.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} izvrsno razumijevanje gradiva, a odgovori su potpuni i točni.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je s lakoćom {riješio|riješila} sve zadatke i pokazuje sigurno vladanje gradivom.{SCORE}"
     ],
     4: [
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je ostvario|je ostvarila} dobre rezultate uz manje propuste na pojedinim zadacima.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je točno odgovorio|je točno odgovorila} na većinu pitanja uz manje nesigurnosti.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobro razumijevanje gradiva uz poneke manje pogreške.{SCORE}"
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {ostvario|ostvarila} vrlo dobre rezultate i točno {riješio|riješila} većinu zadataka.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je točno {odgovorio|odgovorila} na većinu pitanja i pokazuje dobro razumijevanje gradiva.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} dobro vlada gradivom; daljnjim uvježbavanjem složenijih zadataka može postići odličan rezultat.{SCORE}"
     ],
     3: [
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je usvojio|je usvojila} osnovno gradivo; za napredak je potrebno ponavljanje složenijih sadržaja.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je odgovorio|je odgovorila} na osnovna pitanja; na složenijim zadacima bila je potrebna veća preciznost.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} vlada temeljnim pojmovima; preporučuje se ponavljanje radi boljeg razumijevanja.{SCORE}"
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {usvojio|usvojila} osnovno gradivo i uspješno rješava temeljne zadatke; sljedeći je korak uvježbavanje složenijih sadržaja.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je točno {odgovorio|odgovorila} na osnovna pitanja; preciznijim radom na složenijim zadacima postići će bolji rezultat.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} poznaje temeljne pojmove; ponavljanjem i povezivanjem sadržaja dodatno će produbiti razumijevanje.{SCORE}"
     ],
     2: [
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je ostvario|je ostvarila} minimalnu razinu usvojenosti gradiva. Uz dodatni trud i ponavljanje moguć je napredak.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} vlada osnovnim pojmovima, no za bolji rezultat potrebno je više rada i redovitog ponavljanja.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je odgovorio|je odgovorila} na dio zadataka; preporučuje se redovitije učenje i utvrđivanje gradiva.{SCORE}"
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {ostvario|ostvarila} osnovnu razinu usvojenosti gradiva; redovitim ponavljanjem može ostvariti napredak.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} prepoznaje osnovne pojmove; redovitim učenjem i uvježbavanjem zadataka postići će bolji rezultat.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je uspješno {riješio|riješila} dio zadataka; sljedeći je korak utvrđivanje gradiva kroz redovito ponavljanje.{SCORE}"
     ],
     1: [
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalnu razinu usvojenosti gradiva. Potreban je intenzivniji rad i redovitije učenje.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} ne vlada dostatnim znanjem. Preporučuje se konzultacija s nastavnikom i redovitije ponavljanje gradiva.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\nRezultati upućuju na neostvarenost temeljnih ishoda učenja. Potrebno je pojačano ponavljanje gradiva.{SCORE}"
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {započeo|započela} usvajati osnovne pojmove; za ostvarivanje ishoda sljedeći je korak redovito učenje i ponavljanje gradiva.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} će uz podršku nastavnika i redovito ponavljanje gradiva imati priliku ostvariti ishode učenja na sljedećoj provjeri.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\nIshode ove provjere {učenik|učenica} će usvojiti kroz redovito ponavljanje gradiva i konzultacije s nastavnikom.{SCORE}"
     ],
     0: [
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} razumijevanje obrađenog gradiva.{SCORE}",
-      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} i {pokazao|pokazala} usvojenost sadržaja.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} razumijevanje obrađenog gradiva.{SCORE}",
+      "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} je aktivno {sudjelovao|sudjelovala} i {pokazao|pokazala} usvojenost sadržaja.{SCORE}",
       "{NUM} pisana provjera znanja – {TOPIC}.\n{Učenik|Učenica} redovito prati gradivo; provjeri je {pristupio|pristupila} savjesno.{SCORE}"
     ]
   },
-
-  /* ---------- USMENO ODGOVARANJE ---------- */
   usmeno: {
     5: [
       "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} sigurno, samostalno i točno odgovara na sva postavljena pitanja.",
       "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} izvrsno vlada gradivom te jasno i argumentirano obrazlaže odgovore.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je točno i potpuno odgovorio|je točno i potpuno odgovorila} na sva pitanja, povezujući sadržaje s primjerima iz prakse."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} je točno i potpuno {odgovorio|odgovorila} na sva pitanja, povezujući sadržaje s primjerima iz prakse."
     ],
     4: [
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica}, uz manju nesigurnost, točno odgovara na većinu postavljenih pitanja.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} dobro vlada gradivom; odgovori su uglavnom točni, uz manje nepreciznosti.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je samostalno odgovorio|je samostalno odgovorila} na većinu pitanja, a uz manju pomoć i na složenija."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} točno odgovara na većinu postavljenih pitanja i dobro se snalazi u gradivu.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} dobro vlada gradivom i jasno odgovara; daljnjim radom na detaljima može postići odličan rezultat.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} je samostalno {odgovorio|odgovorila} na većinu pitanja, a uz kratak poticaj i na složenija."
     ],
     3: [
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je djelomično točno odgovorio|je djelomično točno odgovorila} na veći dio postavljenih pitanja.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} poznaje osnovne pojmove, no odgovori na složenija pitanja nisu potpuni.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} odgovara uz povremenu pomoć nastavnika; preporučuje se ponavljanje složenijih sadržaja."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} je točno {odgovorio|odgovorila} na veći dio pitanja; sljedeći je korak potpunije obrazlaganje odgovora.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} poznaje osnovne pojmove; ponavljanjem složenijih sadržaja dodatno će učvrstiti znanje.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} odgovara uz povremeni poticaj nastavnika i pokazuje razumijevanje osnova gradiva."
     ],
     2: [
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} vlada osnovnim pojmovima. Za bolju ocjenu potrebno je više rada.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} uz pomoć nastavnika odgovara na osnovna pitanja; potrebno je redovitije ponavljanje gradiva.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} minimalnu razinu usvojenosti gradiva; uz redovit rad moguć je napredak."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} poznaje osnovne pojmove; redovitim ponavljanjem može ostvariti bolji rezultat.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} uz poticaj nastavnika odgovara na osnovna pitanja; redovitim učenjem učvrstit će znanje.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} osnovnu razinu usvojenosti gradiva; uz redovit rad moguć je napredak."
     ],
     1: [
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} ne pokazuje razumijevanje osnovnih pojmova te ni uz pomoć ne odgovara točno na većinu postavljenih pitanja. Potrebno je značajno više rada i ponavljanja temeljnih sadržaja.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalnu razinu usvojenosti gradiva. Potrebno je redovito učenje i ponavljanje.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} ne vlada temeljnim pojmovima. Preporučuje se konzultacija s nastavnikom i redovitije ponavljanje gradiva."
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {započeo|započela} usvajati osnovne pojmove; sljedeći je korak redovito ponavljanje temeljnih sadržaja.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} će redovitim učenjem i ponavljanjem gradiva imati priliku ostvariti ishode pri sljedećem odgovaranju.",
+      "Usmena provjera znanja – {TOPIC}.\nUz podršku nastavnika i redovito ponavljanje {učenik|učenica} će usvojiti temeljne pojmove ove teme."
     ],
     0: [
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u usmenim aktivnostima i {pokazao|pokazala} razumijevanje gradiva.",
-      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobre komunikacijske vještine i znanje u raspravi.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} je aktivno {sudjelovao|sudjelovala} u usmenim aktivnostima i {pokazao|pokazala} razumijevanje gradiva.",
+      "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} dobre komunikacijske vještine i znanje u raspravi.",
       "Usmena provjera znanja – {TOPIC}.\n{Učenik|Učenica} redovito odgovara na pitanja i pokazuje interes za gradivo."
     ]
   },
-
-  /* ---------- LABORATORIJSKA VJEŽBA ---------- */
   lv: {
     5: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je samostalno i precizno izveo|je samostalno i precizno izvela} vježbu te {jasno komentirao|jasno komentirala} i {obrazložio|obrazložila} rezultate.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je s visokom preciznošću izveo|je s visokom preciznošću izvela} vježbu i {napisao|napisala} potpuno i točno izvješće.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} pokazuje izvrsnu kompetentnost u izvođenju vježbe i jasnom tumačenju rezultata."
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je samostalno i precizno {izveo|izvela} vježbu te jasno {komentirao|komentirala} i {obrazložio|obrazložila} rezultate.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je s visokom preciznošću {izveo|izvela} vježbu i {napisao|napisala} potpuno i točno izvješće.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} pokazuje izvrsnu sigurnost u izvođenju vježbe i jasno tumači rezultate."
     ],
     4: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je samostalno izveo|je samostalno izvela} vježbu uz manje poteškoće i {napisao|napisala} dobro izvješće.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobru vještinu rada uz manje nesigurnosti u pojedinim koracima.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} uglavnom ispravno provodi zadatke; izvješće je dobro, s manjim propustima."
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je samostalno {izveo|izvela} vježbu i {napisao|napisala} dobro izvješće.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} pokazuje dobru vještinu rada i sigurno provodi većinu koraka vježbe.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} ispravno provodi zadatke i piše dobro izvješće; preciznijim tumačenjem rezultata može postići odličan rezultat."
     ],
     3: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je uz povremenu pomoć izveo|je uz povremenu pomoć izvela} vježbu; izvješće nije u potpunosti dovršeno.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} vlada temeljnim postupcima, no za potpunu samostalnost potrebno je više vježbe.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je savladao|je savladala} osnove postupka; preporučuje se ponavljanje radi veće sigurnosti."
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je uz povremenu pomoć {izveo|izvela} vježbu; sljedeći je korak potpunije izvješće.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} vlada temeljnim postupcima; daljnjim vježbanjem postići će veću samostalnost.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je {savladao|savladala} osnove postupka; ponavljanjem će steći veću sigurnost u radu."
     ],
     2: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je izveo|je izvela} vježbu uz stalnu pomoć nastavnika. Potrebno je više samostalnog vježbanja.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} teže prati postupak; preporučuje se ponavljanje teorijskog dijela gradiva.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je ostvario|je ostvarila} minimalnu razinu vještina; uz redovit rad može postići napredak."
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je {izveo|izvela} vježbu uz pomoć nastavnika; samostalnim vježbanjem postići će veću sigurnost.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} prati postupak vježbe; ponavljanjem teorijskog dijela lakše će povezati postupak i rezultate.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je {ostvario|ostvarila} osnovnu razinu vještina; uz redovit rad može postići napredak."
     ],
     1: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalnu razinu praktičnih vještina ni uz stalnu pomoć nastavnika.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} ne vlada postupcima laboratorijske vježbe. Neophodna je konzultacija s nastavnikom.",
-      "Laboratorijska vježba – {TOPIC}.\nRezultati upućuju na nedovoljnu razinu praktičnih vještina. Potrebno je intenzivnije vježbanje."
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} se {upoznao|upoznala} s postupkom vježbe; sljedeći je korak njezino ponavljanje uz podršku nastavnika.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} će ponovljenim izvođenjem vježbe uz vođenje nastavnika imati priliku ostvariti ishode.",
+      "Laboratorijska vježba – {TOPIC}.\nUz dodatno vježbanje i konzultacije s nastavnikom {učenik|učenica} će usvojiti postupke ove vježbe."
     ],
     0: [
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je redovito i savjesno izveo|je redovito i savjesno izvela} vježbu te {predao|predala} uredno izvješće.",
-      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u izvođenju vježbe i pokazuje napredak.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je redovito i savjesno {izveo|izvela} vježbu te {predao|predala} uredno izvješće.",
+      "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} je aktivno {sudjelovao|sudjelovala} u izvođenju vježbe i pokazuje napredak.",
       "Laboratorijska vježba – {TOPIC}.\n{Učenik|Učenica} savjesno radi i predaje izvješća na vrijeme."
     ]
   },
-
-  /* ---------- PREZENTACIJA ---------- */
   prezentacija: {
     5: [
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je iznimno jasno i argumentirano izložio|je iznimno jasno i argumentirano izložila} temu, pokazujući izvrsno poznavanje gradiva.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je kreativno i precizno predstavio|je kreativno i precizno predstavila} temu, odlično argumentirajući sve tvrdnje.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} odlično vlada gradivom, jasno se izražava i uvjerljivo argumentira."
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je iznimno jasno i argumentirano {izložio|izložila} temu, pokazujući izvrsno poznavanje gradiva.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je kreativno i precizno {predstavio|predstavila} temu, odlično argumentirajući sve tvrdnje.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} odlično vlada temom, jasno se izražava i uvjerljivo argumentira."
     ],
     4: [
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je jasno izložio|je jasno izložila} temu uz manje poteškoće u argumentaciji.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobro razumijevanje teme s manjim propustima u izlaganju.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} jasno iznosi ključne informacije; za odličan rezultat preporučuje se bogatiji sadržaj."
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je jasno {izložio|izložila} temu i dobro {odgovarao|odgovarala} na pitanja.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} dobro razumijevanje teme i sigurno izlaže sadržaj.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} jasno iznosi ključne informacije; bogatijim sadržajem može postići odličan rezultat."
     ],
     3: [
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je izložio|je izložila} temu zadovoljavajuće, s prostorom za poboljšanje u dubini sadržaja.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je obradio|je obradila} temeljne aspekte teme, no izlaganje je površno.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je pripremio|je pripremila} osnove teme; preporučuju se bogatiji sadržaj i sigurnije izlaganje."
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je zadovoljavajuće {izložio|izložila} temu; sljedeći je korak dublja obrada sadržaja.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je {obradio|obradila} temeljne aspekte teme; dodatnim primjerima izlaganje će biti uvjerljivije.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je {pripremio|pripremila} osnove teme; vježbom izlaganja postići će veću sigurnost."
     ],
     2: [
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je obradio|je obradila} samo najosnovnije aspekte teme. Preporučuje se pažljivija priprema.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} minimalno poznavanje teme. Uz temeljitiju pripremu može postići bolji rezultat.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je iznio|je iznijela} osnovne informacije; uz pažljiviju pripremu može postići bolji rezultat."
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je {predstavio|predstavila} osnovne aspekte teme; temeljitijom pripremom može postići bolji rezultat.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} poznaje osnove teme; uz detaljniju pripremu izlaganje će biti potpunije.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je {iznio|iznijela} osnovne informacije; pažljivijom pripremom postići će bolji rezultat."
     ],
     1: [
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} nije dovoljno {pripremio|pripremila} prezentaciju i ne vlada gradivom teme.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalne ishode učenja. Neophodna je ozbiljnija priprema.",
-      "Prezentacija – {TOPIC}.\nPrezentacija ne zadovoljava minimalne zahtjeve. Preporučuje se konzultacija s nastavnikom."
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je {započeo|započela} rad na temi; sljedeći je korak potpunija priprema prezentacije uz podršku nastavnika.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} će doradom prezentacije i ponovnim izlaganjem imati priliku ostvariti ishode.",
+      "Prezentacija – {TOPIC}.\nUz konzultacije s nastavnikom {učenik|učenica} će pripremiti potpuniju prezentaciju teme."
     ],
     0: [
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} u pripremi i izlaganju, pokazujući trud i inicijativu.",
-      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} prezentaciju na vrijeme i {pokazao|pokazala} angažiranost.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je aktivno {sudjelovao|sudjelovala} u pripremi i izlaganju, pokazujući trud i inicijativu.",
+      "Prezentacija – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} prezentaciju na vrijeme i {pokazao|pokazala} angažiranost.",
       "Prezentacija – {TOPIC}.\n{Učenik|Učenica} savjesno pristupa zadacima i redovito izvršava obveze."
     ]
   },
-
-  /* ---------- RAD NA SATU ---------- */
   rad: {
     5: [
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} aktivno sudjeluje, samostalno rješava zadatke s visokom točnošću i pokazuje inicijativu.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} iznimnu angažiranost – pažljivo prati nastavu i aktivno pridonosi radu razreda.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} iznimnu angažiranost – pažljivo prati nastavu i aktivno pridonosi radu razreda.",
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} je iznimno {angažiran|angažirana} i {inicijativan|inicijativna} te redovito sudjeluje u svim aktivnostima."
     ],
     4: [
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} redovito sudjeluje u nastavi i uglavnom točno odgovara na pitanja.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobru angažiranost, s povremenim trenucima manje fokusiranosti.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} aktivno prati nastavu; uz veći trud može postići odličan rezultat."
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} dobru angažiranost i savjesno prati nastavu.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} aktivno prati nastavu; još aktivnijim sudjelovanjem može postići odličan rezultat."
     ],
     3: [
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} sudjeluje kada je {pozvan|pozvana}, ponekad s nepotpunim odgovorima.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} zadovoljavajuću angažiranost, ali treba biti {aktivniji|aktivnija} u nastavi.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} se trudi, no angažiranost je promjenjiva; preporučuje se redovitije sudjelovanje."
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} sudjeluje u nastavi kada je {pozvan|pozvana}; sljedeći je korak samoinicijativno uključivanje.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} zadovoljavajuću angažiranost; češćim javljanjem dodatno će napredovati.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} se trudi u radu na satu; redovitijim sudjelovanjem postići će bolji rezultat."
     ],
     2: [
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} rijetko sudjeluje i odgovara samo uz poticanje nastavnika. Uz veći trud može postići bolji uspjeh.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} minimalnu angažiranost. Preporučuje se aktivnija uključenost.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} prati nastavu, ali rijetko sudjeluje; za napredak je potrebna aktivnija uključenost."
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} uz poticaj nastavnika sudjeluje u radu; aktivnijim uključivanjem može postići bolji uspjeh.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} prati nastavu; sljedeći je korak češće sudjelovanje u aktivnostima.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} se uključuje u rad uz poticaj; samostalnijim sudjelovanjem ostvarit će napredak."
     ],
     1: [
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne sudjeluje aktivno u nastavi. Neophodan je razgovor o pristupu učenju.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne pokazuje dostatnu angažiranost; potrebno je poboljšati pristup nastavi.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ne sudjeluje u nastavnim aktivnostima. Preporučuje se razgovor s razrednikom/razrednicom."
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} ima priliku aktivnijim uključivanjem u nastavu ostvariti bolji rezultat.",
+      "Praćenje rada na satu – {TOPIC}.\nSljedeći je korak redovito sudjelovanje u nastavnim aktivnostima, uz podršku nastavnika.",
+      "Praćenje rada na satu – {TOPIC}.\nUz poticaj nastavnika {učenik|učenica} će se postupno aktivnije uključivati u rad na satu."
     ],
     0: [
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je aktivno sudjelovao|je aktivno sudjelovala} i {pokazao|pokazala} pozitivan odnos prema gradivu.",
-      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} {je redovito izvršavao|je redovito izvršavala} zadatke na satu i pokazuje napredak.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} je aktivno {sudjelovao|sudjelovala} i {pokazao|pokazala} pozitivan odnos prema gradivu.",
+      "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} je redovito {izvršavao|izvršavala} zadatke na satu i pokazuje napredak.",
       "Praćenje rada na satu – {TOPIC}.\n{Učenik|Učenica} savjesno radi i angažirano prati nastavu."
     ]
   },
-
-  /* ---------- DOMAĆA ZADAĆA ---------- */
   domaca: {
     5: [
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je savjesno i precizno izvršio|je savjesno i precizno izvršila} zadatak, pokazujući izvrsno razumijevanje gradiva.",
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} potpuno i točno riješenu domaću zadaću.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je savjesno i precizno {izvršio|izvršila} zadatak, pokazujući izvrsno razumijevanje gradiva.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} potpuno i točno riješenu domaću zadaću.",
       "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} redovito i savjesno izvršava zadaće s visokom razinom točnosti."
     ],
     4: [
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je uredno i uglavnom točno riješio|je uredno i uglavnom točno riješila} zadatak.",
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} dobro riješenu zadaću s manjim propustima.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je uredno i uglavnom točno {riješio|riješila} zadatak.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} dobro riješenu zadaću.",
       "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} redovito predaje zadaće; sadržaj je uglavnom točan."
     ],
     3: [
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} zadatak, ali rješenje je djelomično; preporučuje se pažljivije čitanje uputa.",
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je izvršio|je izvršila} zadatak na zadovoljavajućoj razini uz prostor za poboljšanje.",
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} predaje zadaće, ali uz nepotpuna rješenja; uz više truda može postići bolji rezultat."
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} zadatak i {riješio|riješila} veći dio; pažljivijim čitanjem uputa rješenje će biti potpunije.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je {izvršio|izvršila} zadatak na zadovoljavajućoj razini; sljedeći je korak potpunije rješenje.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} redovito predaje zadaće; uz više pažnje rješenja će biti potpunija."
     ],
     2: [
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} zadaću s minimalnim rješenjem. Uz redovitiji rad može postići bolji rezultat.",
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} povremeno predaje zadaće, ali ne uvijek u potpunosti riješene.",
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} zadatak, ali rješenje ne zadovoljava; preporučuje se više truda."
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} zadaću s osnovnim rješenjem; redovitijim radom može postići bolji rezultat.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} predaje zadaće; sljedeći je korak njihovo potpuno rješavanje.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} zadatak; uz više truda rješenje će biti potpunije."
     ],
     1: [
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} nije {predao|predala} domaću zadaću. Preporučuje se redovitije izvršavanje obveza.",
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} ne predaje domaće zadaće; preporučuje se konzultacija s nastavnikom.",
-      "Domaća zadaća – {TOPIC}.\nZadatak nije predan. Neophodno je poboljšati redovitost izvršavanja obveza."
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} ima priliku naknadno predati domaću zadaću; redovitim izvršavanjem zadaća učvrstit će gradivo.",
+      "Domaća zadaća – {TOPIC}.\nSljedeći je korak redovito izvršavanje domaćih zadaća, uz mogućnost konzultacija s nastavnikom.",
+      "Domaća zadaća – {TOPIC}.\nRedovitim predavanjem zadaća {učenik|učenica} će utvrditi gradivo i ostvariti bolji rezultat."
     ],
     0: [
-      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} {je savjesno i redovito predao|je savjesno i redovito predala} domaće zadaće.",
+      "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} je savjesno i redovito {predao|predala} domaće zadaće.",
       "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} redovito izvršava zadatke i pokazuje odgovoran pristup učenju.",
       "Domaća zadaća – {TOPIC}.\n{Učenik|Učenica} redovito i točno izvršava sve zadatke."
     ]
   },
-
-  /* ---------- PROJEKT / SEMINAR ---------- */
   projekt: {
     5: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je izradio|je izradila} iznimno kvalitetan rad s jasnom strukturom, bogatim izvorima i izvrsnom argumentacijom.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} visoku razinu istraživačkih vještina i kreativnosti u pristupu temi.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} izvrsno obrađenu temu s originalnim pristupom i iscrpnom argumentacijom."
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {izradio|izradila} iznimno kvalitetan rad s jasnom strukturom, bogatim izvorima i izvrsnom argumentacijom.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} visoku razinu istraživačkih vještina i kreativnosti u pristupu temi.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} izvrsno obrađenu temu s originalnim pristupom i iscrpnom argumentacijom."
     ],
     4: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je izradio|je izradila} kvalitetan rad s dobrom strukturom i uglavnom potpunom argumentacijom.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je pokazao|je pokazala} dobre istraživačke vještine; rad je dobro argumentiran uz manje propuste.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} dobro obrađenu temu; preporučuje se bogatija argumentacija."
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {izradio|izradila} kvalitetan rad s dobrom strukturom i argumentacijom.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {pokazao|pokazala} dobre istraživačke vještine; rad je dobro argumentiran.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} dobro obrađenu temu; bogatijom argumentacijom može postići odličan rezultat."
     ],
     3: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je izradio|je izradila} zadovoljavajući rad s temeljnom obradom teme.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je obradio|je obradila} temeljne aspekte teme; rad je korektan, ali površan.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} rad koji zadovoljava minimalne zahtjeve; preporučuje se produbljeniji pristup."
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {izradio|izradila} zadovoljavajući rad s temeljnom obradom teme; sljedeći je korak dublja analiza.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {obradio|obradila} temeljne aspekte teme; dodatnim izvorima rad će biti potpuniji.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} korektan rad; produbljenim pristupom postići će bolji rezultat."
     ],
     2: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je predao|je predala} minimalan rad. Uz pažljiviju pripremu može postići bolji rezultat.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je obradio|je obradila} samo najosnovnije aspekte teme. Preporučuje se konzultacija s nastavnikom.",
-      "Projektni/seminarski rad – {TOPIC}.\nRad zadovoljava minimalne zahtjeve; uz više truda {učenik|učenica} može postići bolji rezultat."
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {predao|predala} rad s osnovnom obradom teme; pažljivijom pripremom može postići bolji rezultat.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {obradio|obradila} osnovne aspekte teme; uz konzultacije s nastavnikom rad će biti potpuniji.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je {ostvario|ostvarila} osnovne zahtjeve rada; uz više truda može postići bolji rezultat."
     ],
     1: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} nije {predao|predala} rad ili rad ne zadovoljava minimalne zahtjeve.",
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} nije {ostvario|ostvarila} minimalne ishode učenja. Neophodna je konzultacija s nastavnikom.",
-      "Projektni/seminarski rad – {TOPIC}.\nRad nije predan ili ne zadovoljava zahtjeve. Potreban je veći angažman."
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} ima priliku doraditi i ponovno predati rad uz podršku nastavnika.",
+      "Projektni/seminarski rad – {TOPIC}.\nSljedeći je korak izrada rada prema zadanim smjernicama, uz konzultacije s nastavnikom.",
+      "Projektni/seminarski rad – {TOPIC}.\nDoradom rada uz vođenje nastavnika {učenik|učenica} će ostvariti ishode ovog zadatka."
     ],
     0: [
-      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} {je aktivno radio|je aktivno radila} na projektu i {pokazao|pokazala} napredak u istraživanju teme.",
+      "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} je aktivno {radio|radila} na projektu i {pokazao|pokazala} napredak u istraživanju teme.",
       "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} redovito izvršava zadatke vezane uz projekt.",
       "Projektni/seminarski rad – {TOPIC}.\n{Učenik|Učenica} savjesno pristupa projektnom radu i redovito predaje materijale."
     ]
   }
-
 };
 
 /* ------ Oznake i boje ocjena ------ */
@@ -878,7 +863,7 @@ function ishodiNoteText(states, grade) {
   var parts = [];
   if (grp[1].length) parts.push('Ostvareni ishodi: ' + grp[1].join('; ') + '.');
   if (grp[2].length) parts.push('Djelomično ostvareni ishodi: ' + grp[2].join('; ') + '.');
-  if (grp[3].length) parts.push('Ishodi koje treba dodatno uvježbati: ' + grp[3].join('; ') + '.');
+  if (grp[3].length) parts.push('U daljnjem radu usmjerit će se na: ' + grp[3].join('; ') + '.');
   return parts.length ? '\n' + parts.join('\n') : '';
 }
 
