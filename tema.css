@@ -164,19 +164,24 @@ body.odjava-u-tijeku .shell { filter: blur(2px) grayscale(0.3); transition: filt
 .app-main { flex: 1; min-width: 0; overflow-y: auto; background: var(--page); display: flex; flex-direction: column; }
 .page-head { position: relative; padding: 22px 32px 0; background: var(--surface); border-bottom: 1px solid var(--sep); }
 .ph-date {
-  position: absolute; top: 20px; right: 32px; display: flex; align-items: center; gap: 12px;
-  padding: 10px 16px 10px 10px; border-radius: 12px; background: var(--blue-soft); border: 1px solid var(--blue-line);
+  position: absolute; top: 22px; right: 32px; display: flex; align-items: center; gap: 7px;
+  padding: 7px 14px; border-radius: 20px; background: var(--surface2); border: 1px solid var(--sep);
+  font-size: 13.5px; color: var(--text2); white-space: nowrap;
 }
-.pd-ico { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 10px; background: var(--blue); color: #fff; flex: none; }
-.pd-txt { display: flex; flex-direction: column; line-height: 1.2; }
-.pd-dan { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--blue); }
-.pd-datum { font-size: 18px; font-weight: 700; color: var(--text); letter-spacing: -0.01em; }
-html.tamna body.sk .pd-ico { color: #0F1722; }
+.pd-ico { color: var(--blue); flex: none; }
+.pd-dan { font-weight: 600; color: var(--text); margin-right: -3px; }
+.pd-datum { font-weight: 500; }
+.kapica { display: none; }
+html.bozic .ph-date .kapica {
+  display: block; position: absolute; left: -16px; top: -19px; width: 40px; height: 33px;
+  transform: rotate(-22deg); filter: drop-shadow(0 2px 2px rgba(0,0,0,0.18)); pointer-events: none;
+}
+html.bozic .ph-date { padding-left: 18px; }
 .ph-meta { display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--text3); }
 .ph-meta svg { flex: none; }
 .ph-dot { color: var(--text4); }
 #tbDate::first-letter { text-transform: uppercase; }
-.ph-title { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); margin: 4px 240px 6px 0; }
+.ph-title { font-size: 28px; font-weight: 700; letter-spacing: -0.02em; color: var(--text); margin: 4px 280px 6px 0; }
 .ph-desc { font-size: 14px; line-height: 1.55; color: var(--text2); margin-right: 240px; }
 .ph-desc b { color: var(--text); font-weight: 600; }
 .ph-tabs { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-top: 14px; }

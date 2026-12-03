@@ -1021,8 +1021,33 @@ body.admin .content, body.admin .navbar-inner { max-width: 860px; }
 @keyframes gateOblakDug { from { transform: translateX(-30vw); } to { transform: translateX(110vw); } }
 @keyframes gateMjehur { 0% { transform: translate(0, 0); opacity: 0; } 10% { opacity: .9; } 50% { transform: translate(18px, -55vh); } 90% { opacity: .6; } 100% { transform: translate(-10px, -110vh); opacity: 0; } }
 @keyframes gateKartica { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+/* ---------- Božić: zimsko nebo, snijeg i kapica ---------- */
+html.bozic #authGate { background: linear-gradient(180deg, #1C3D73 0%, #2F5E9E 30%, #6E9FD3 62%, #B9D6F0 82%, #E8F2FB 100%); background-size: 100% 140%; }
+html.bozic .gate-cloud { opacity: .35; }
+html.bozic .gate-arc { border-color: rgba(255,255,255,0.22); }
+html.bozic .gate-dot { display: none; }
+.pahulja { position: absolute; top: -12px; border-radius: 50%; background: #fff; box-shadow: 0 0 6px rgba(255,255,255,0.9);
+  animation-name: pahuljaPad, pahuljaNjih; animation-timing-function: linear, ease-in-out; animation-iteration-count: infinite, infinite; animation-direction: normal, alternate; }
+@keyframes pahuljaPad { to { top: 105%; } }
+@keyframes pahuljaNjih { from { transform: translateX(-14px); } to { transform: translateX(14px); } }
+.snijeg-brda { display: none; }
+html.bozic .snijeg-brda {
+  display: block; position: absolute; left: -5%; right: -5%; bottom: -1px; height: 120px;
+  background:
+    radial-gradient(60% 120px at 18% 100%, #FFFFFF 98%, transparent 100%),
+    radial-gradient(55% 100px at 70% 100%, #F4F9FE 98%, transparent 100%),
+    radial-gradient(40% 80px at 95% 100%, #FFFFFF 98%, transparent 100%);
+}
+.gate-icon { position: relative; }
+html.bozic .gate-icon .kapica {
+  display: block; position: absolute; left: -14px; top: -22px; width: 54px; height: 44px;
+  transform: rotate(-24deg); filter: drop-shadow(0 3px 3px rgba(0,0,0,0.2)); pointer-events: none;
+}
+html.bozic .gate-card { background: linear-gradient(180deg, rgba(232,242,252,0.95) 0%, rgba(255,255,255,0.97) 55%); }
+
 @media (prefers-reduced-motion: reduce) {
-  #authGate, .gate-arc, .gate-cloud, .gate-dot, .gate-card { animation: none !important; }
+  #authGate, .gate-arc, .gate-cloud, .gate-dot, .gate-card, .pahulja { animation: none !important; }
+  .pahulja { display: none; }
   .gate-dot { display: none; }
 }
 .gate-help { font-size: 12.5px; line-height: 1.6; color: #8A929C; margin: 16px 0 0; }
