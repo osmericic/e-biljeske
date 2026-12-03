@@ -26,6 +26,8 @@ function setWorkMode(mode) {
   workMode = mode;
   try { localStorage.setItem('ebilje_mode', mode); } catch (e) {}
   var raz = mode === 'razred';
+  var tb = byId('tbTitle');
+  if (tb) tb.textContent = raz ? 'Bilješke za cijeli razred' : 'Bilješke za jednog učenika';
   byId('singleSection').style.display = raz ? 'none' : '';
   byId('razredSection').style.display = raz ? '' : 'none';
   byId('ishodiSection').style.display = (!raz && kurOn && kurCurrentSiu()) ? '' : 'none';

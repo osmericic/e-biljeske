@@ -13,7 +13,10 @@
   }
 
   function prikaziKorisnika(p, email) {
-    byId('navUser').textContent = (p && p.ime) || email || '';
+    var ime = (p && p.ime) || email || '';
+    byId('navUser').textContent = ime;
+    var av = byId('navAvatar');
+    if (av) av.textContent = ime.split(/[\s.@]+/).filter(Boolean).slice(0, 2).map(function(w) { return w.charAt(0).toUpperCase(); }).join('');
     byId('navUserBox').style.display = '';
     byId('adminLink').style.display = (p && p.is_admin) ? '' : 'none';
   }
@@ -75,6 +78,9 @@
 
   /* stari aktivacijski ključ više se ne koristi */
   try { localStorage.removeItem('ebilje_token'); } catch (e) {}
+
+  var td = byId('tbDate');
+  if (td) td.textContent = new Date().toLocaleDateString('hr-HR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 
   provjeri();
 })();
