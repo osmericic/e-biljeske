@@ -942,7 +942,7 @@ body.admin .content, body.admin .navbar-inner { max-width: 860px; }
 #authGate {
   position: fixed; inset: 0; z-index: 1000; overflow: hidden;
   display: flex; align-items: center; justify-content: center; padding: 24px;
-  background: linear-gradient(180deg, #8FCBEF 0%, #B9DFF5 45%, #E3F2FB 100%);
+  background: linear-gradient(180deg, #7FC0EC 0%, #A9D8F3 25%, #DDEFFA 50%, #B6DDF5 75%, #8AC6EE 100%);
   font-family: var(--font);
 }
 .gate-sky { position: absolute; inset: 0; pointer-events: none; }
@@ -995,6 +995,36 @@ body.admin .content, body.admin .navbar-inner { max-width: 860px; }
   box-shadow: 0 6px 14px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.15); }
 .gate-btn:hover { background: linear-gradient(180deg, #474C54 0%, #1E2126 100%); }
 .gate-btn:disabled { opacity: .7; cursor: default; }
+
+/* Lagana animacija pozadine prijave */
+#authGate { background-size: 100% 200%; animation: gateNebo 24s ease-in-out infinite alternate; }
+.gate-arc.a1 { animation: gateLuk 9s ease-in-out infinite; }
+.gate-arc.a2 { animation: gateLuk 12s ease-in-out infinite reverse; }
+.gate-arc.a3 { width: 620px; height: 620px; border-color: rgba(255,255,255,0.4); animation: gateLuk 7s ease-in-out infinite; }
+.gate-cloud.c1 { animation: gateOblak 38s ease-in-out infinite alternate; }
+.gate-cloud.c2 { animation: gateOblak 46s ease-in-out infinite alternate-reverse; }
+.gate-cloud.c3 { animation: gateOblak 30s ease-in-out infinite alternate; }
+.gate-cloud.c4 { width: 380px; height: 120px; left: 8%; top: 12%; opacity: .45; animation: gateOblakDug 60s linear infinite; }
+.gate-cloud.c5 { width: 300px; height: 100px; right: 6%; top: 26%; opacity: .35; animation: gateOblakDug 75s linear infinite reverse; }
+.gate-dot { position: absolute; bottom: -20px; width: 8px; height: 8px; border-radius: 50%;
+  background: rgba(255,255,255,0.75); box-shadow: 0 0 12px rgba(255,255,255,0.8); animation: gateMjehur 18s linear infinite; }
+.gate-dot.d1 { left: 12%; animation-duration: 19s; }
+.gate-dot.d2 { left: 27%; width: 5px; height: 5px; animation-duration: 24s; animation-delay: -6s; }
+.gate-dot.d3 { left: 44%; width: 6px; height: 6px; animation-duration: 21s; animation-delay: -12s; }
+.gate-dot.d4 { left: 63%; animation-duration: 26s; animation-delay: -3s; }
+.gate-dot.d5 { left: 78%; width: 5px; height: 5px; animation-duration: 20s; animation-delay: -15s; }
+.gate-dot.d6 { left: 90%; width: 7px; height: 7px; animation-duration: 23s; animation-delay: -9s; }
+.gate-card { animation: gateKartica .6s cubic-bezier(.2,.8,.3,1) both; }
+@keyframes gateNebo { from { background-position: 0 0; } to { background-position: 0 100%; } }
+@keyframes gateLuk { 0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 1; } 50% { transform: translate(-50%, -50%) scale(1.04); opacity: .55; } }
+@keyframes gateOblak { from { transform: translate(0, 0); } to { transform: translate(90px, -18px); } }
+@keyframes gateOblakDug { from { transform: translateX(-30vw); } to { transform: translateX(110vw); } }
+@keyframes gateMjehur { 0% { transform: translate(0, 0); opacity: 0; } 10% { opacity: .9; } 50% { transform: translate(18px, -55vh); } 90% { opacity: .6; } 100% { transform: translate(-10px, -110vh); opacity: 0; } }
+@keyframes gateKartica { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  #authGate, .gate-arc, .gate-cloud, .gate-dot, .gate-card { animation: none !important; }
+  .gate-dot { display: none; }
+}
 .gate-help { font-size: 12.5px; line-height: 1.6; color: #8A929C; margin: 16px 0 0; }
 .gate-help a { color: #1F5A96; text-decoration: none; font-weight: 500; }
 .gate-help a:hover { text-decoration: underline; }
