@@ -989,12 +989,32 @@ body.admin .content, body.admin .navbar-inner { max-width: 860px; }
 .gate-forgot { display: block; text-align: right; font-size: 13px; color: #2A2F36; text-decoration: none; margin: -2px 2px 16px; }
 .gate-forgot:hover { text-decoration: underline; }
 .gate-error { font-size: 13px; color: #B42318; background: #FDECEA; border-radius: 8px; padding: 8px 10px; margin: -4px 0 12px; text-align: left; }
-.gate-btn { width: 100%; height: 46px; border: 0; border-radius: 10px; cursor: pointer;
-  font: inherit; font-size: 15px; font-weight: 600; color: #fff;
-  background: linear-gradient(180deg, #3A3E45 0%, #16181C 100%);
-  box-shadow: 0 6px 14px rgba(0,0,0,0.18), inset 0 1px 0 rgba(255,255,255,0.15); }
-.gate-btn:hover { background: linear-gradient(180deg, #474C54 0%, #1E2126 100%); }
-.gate-btn:disabled { opacity: .7; cursor: default; }
+.gate-btn {
+  position: relative; width: 100%; height: 48px; border: 0; border-radius: 12px; cursor: pointer; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: 0.01em; color: #fff;
+  background: linear-gradient(135deg, #2B73C6 0%, #1F5FA8 55%, #184E8C 100%);
+  box-shadow: 0 8px 20px rgba(31,95,168,0.35), inset 0 1px 0 rgba(255,255,255,0.22);
+  transition: transform .15s ease, box-shadow .2s ease, filter .2s ease;
+}
+.gate-btn::before {   /* odsjaj koji preleti preko gumba */
+  content: ''; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,0.28), transparent);
+  transform: skewX(-20deg); transition: left .6s ease;
+}
+.gate-btn:hover { transform: translateY(-1px); box-shadow: 0 12px 26px rgba(31,95,168,0.42), inset 0 1px 0 rgba(255,255,255,0.25); filter: brightness(1.05); }
+.gate-btn:hover::before { left: 120%; }
+.gate-btn:active { transform: translateY(1px) scale(0.99); box-shadow: 0 4px 10px rgba(31,95,168,0.3); }
+.gate-btn:focus-visible { outline: 3px solid rgba(43,115,198,0.35); outline-offset: 2px; }
+.gb-ikona { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%;
+  background: rgba(255,255,255,0.18); transition: transform .25s ease, background .2s; }
+.gate-btn:hover .gb-ikona { transform: translateX(4px); background: rgba(255,255,255,0.28); }
+.gb-krug { display: none; width: 18px; height: 18px; border-radius: 50%; border: 2.5px solid rgba(255,255,255,0.35); border-top-color: #fff; animation: gbVrti .7s linear infinite; }
+.gate-btn.ucitava .gb-ikona { display: none; }
+.gate-btn.ucitava .gb-krug { display: block; }
+.gate-btn:disabled { cursor: default; transform: none; filter: saturate(0.85); }
+@keyframes gbVrti { to { transform: rotate(360deg); } }
+html.bozic .gate-btn { background: linear-gradient(135deg, #2B73C6 0%, #1F5FA8 55%, #184E8C 100%); }
 
 /* Lagana animacija pozadine prijave */
 #authGate { background-size: 100% 200%; animation: gateNebo 24s ease-in-out infinite alternate; }
