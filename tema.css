@@ -372,3 +372,17 @@ body.sk.admin .section-label::before { content: ''; width: 3px; height: 16px; bo
   .page-head, body.sk .content { padding-left: 16px; padding-right: 16px; }
   body.sk .gen-wrap { margin: 0 -16px; padding: 12px 16px; }
 }
+
+/* ---------- Admin: škole i pozivni kod ---------- */
+.skola-bar .cell { gap: 12px; }
+.skola-bar #admSkola { max-width: 420px; }
+.kod-box { display: inline-flex; align-items: center; gap: 12px; }
+.kod-box code { font-family: Consolas, 'SF Mono', monospace; font-size: 14px; font-weight: 700; letter-spacing: 0.06em;
+  padding: 4px 10px; border-radius: 7px; background: var(--blue-soft); color: var(--blue); border: 1px solid var(--blue-line); }
+.kod-box input[type=date] { width: auto; }
+.lic-chip { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 12px; white-space: nowrap; }
+.lic-chip.ok { background: rgba(34,160,107,0.12); color: #17804F; }
+.lic-chip.upoz { background: rgba(232,154,12,0.14); color: #A86A00; }
+.lic-chip.los { background: rgba(229,72,77,0.12); color: #C9373C; }
+html.tamna .lic-chip.ok { color: #5BD49A; } html.tamna .lic-chip.upoz { color: #F5C26B; } html.tamna .lic-chip.los { color: #F58A8D; }
+body.sk .skola-kartica.otvorena { border-color: var(--blue-line); box-shadow: inset 3px 0 0 var(--blue); }

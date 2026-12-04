@@ -40,6 +40,27 @@ var DB = (function() {
         return r.data.session;
       });
     },
+    /* Registracija s pozivnim kodom škole; vraća sesiju ili null ako treba potvrditi e-mail */
+    signUp: function(email, password, ime, kod) {
+      return need().auth.signUp({ email: email, password: password,
+        options: { data: { ime: ime, kod: kod }, emailRedirectTo: location.origin + location.pathname }
+      }).then(function(r) {
+        if (r.error) {
+          var m = r.error.message || '';
+          if (/signups? not allowed|signup.*disabled/i.test(m)) m = 'Registracija novih korisnika trenutačno nije uključena.';
+          else if (/database error|pozivni kod/i.test(m)) m = 'Pozivni kod škole nije ispravan ili je licenca istekla.';
+          else if (/already registered|already exists/i.test(m)) m = 'Račun s tim e-mailom već postoji – prijavi se.';
+          else if (/password/i.test(m)) m = 'Lozinka mora imati barem 6 znakova.';
+          else if (/rate limit|too many/i.test(m)) m = 'Previše pokušaja. Pokušaj ponovno za nekoliko minuta.';
+          throw new Error(m);
+        }
+        return r.data.session || null;
+      });
+    },
+    provjeriKod: function(kod) {
+      return need().rpc('provjeri_kod', { p_kod: kod }).then(unwrap);
+    },
+    status: function() { return need().rpc('moj_status').then(unwrap); },
     signOut: function() { return sb ? sb.auth.signOut() : Promise.resolve(); },
     /* Poziva cb(korisnikId ili null) kad se prijava promijeni – i u drugoj kartici istog preglednika */
     onAuthChange: function(cb) {
@@ -56,8 +77,10 @@ var DB = (function() {
     },
 
     /* --- nastavnik --- */
-    razredi: function() {
-      return need().from('razredi').select('*').order('naziv').then(unwrap);
+    razredi: function(skolaId) {
+      var q = need().from('razredi').select('*');
+      if (skolaId) q = q.eq('skola_id', skolaId);
+      return q.order('naziv').then(unwrap);
     },
     ucenici: function(razredId) {
       return need().from('ucenici').select('*').eq('razred_id', razredId)
@@ -72,6 +95,12 @@ var DB = (function() {
     updateUcenik: function(id, u) { return need().from('ucenici').update(u).eq('id', id).then(unwrap); },
     deleteUcenik: function(id) { return need().from('ucenici').delete().eq('id', id).then(unwrap); },
     profiles: function() { return need().from('profiles').select('*').order('email').then(unwrap); },
+
+    /* --- glavni admin: škole --- */
+    skole: function() { return need().rpc('skole_pregled').then(unwrap); },
+    addSkola: function(s) { return need().from('skole').insert(s).select().then(unwrap); },
+    updateSkola: function(id, s) { return need().from('skole').update(s).eq('id', id).then(unwrap); },
+    noviKod: function(id) { return need().rpc('skola_novi_kod', { s: id }).then(unwrap); },
     updateProfile: function(id, p) { return need().from('profiles').update(p).eq('id', id).then(unwrap); },
     dodjele: function() { return need().from('nastavnik_razred').select('*').then(unwrap); },
     dodijeli: function(nid, rid) {

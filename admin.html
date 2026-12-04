@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#14325A">
   <meta name="robots" content="noindex">
   <title>e-bilješke – postavke razreda</title>
-  <link rel="stylesheet" href="style.css?v=20261203-17">
-  <link rel="stylesheet" href="tema.css?v=20261203-17">
-  <script src="js/tema.js?v=20261203-17"></script>
+  <link rel="stylesheet" href="style.css?v=20261204-2">
+  <link rel="stylesheet" href="tema.css?v=20261204-2">
+  <script src="js/tema.js?v=20261204-2"></script>
 </head>
 <body class="admin sk">
 
@@ -30,7 +30,7 @@
 
   <div class="app-main">
   <header class="page-head">
-    <div class="ph-meta"><span>Tehnička škola Slavonski Brod</span><span class="ph-dot">•</span><span>postavke</span></div>
+    <div class="ph-meta"><span id="admSkolaMeta">e-bilješke</span><span class="ph-dot">•</span><span>postavke</span></div>
     <h1 class="ph-title">Razredi i nastavnici</h1>
     <p class="ph-desc">Razredi, učenici iz e-Dnevnika i dodjela razreda nastavnicima.</p>
     <div class="ph-tabs" style="justify-content:flex-end">
@@ -68,13 +68,55 @@
         </div>
       </div>
 
+      <!-- Škola s kojom se radi -->
+      <div class="card skola-bar" id="admSkolaBar">
+        <div class="cell">
+          <span class="cell-label">Škola</span>
+          <select id="admSkola" class="kur-select" style="display:none"></select>
+          <b id="admSkolaNaziv"></b>
+        </div>
+        <div class="cell-sep"></div>
+        <div class="cell">
+          <span class="cell-label">Pozivni kod za nastavnike</span>
+          <span class="kod-box"><code id="admKod">–</code><button type="button" class="link-btn" id="admKodCopy">Kopiraj</button></span>
+        </div>
+      </div>
+
       <div class="card type-card">
         <div class="segmented" id="admTabs" role="group">
+          <button type="button" class="seg-btn" data-tab="skole" id="admTabSkole" style="display:none">Škole</button>
           <button type="button" class="seg-btn active" data-tab="razredi">Razredi</button>
           <button type="button" class="seg-btn" data-tab="ucenici">Učenici</button>
           <button type="button" class="seg-btn" data-tab="nastavnici">Nastavnici</button>
         </div>
       </div>
+
+      <!-- ŠKOLE (samo glavni admin) -->
+      <section id="tab-skole" style="display:none">
+        <div class="section-label">Nova škola</div>
+        <div class="card">
+          <div class="cell cell-col">
+            <span class="cell-label">Naziv škole</span>
+            <input type="text" id="sNaziv" class="kur-select login-input" placeholder="npr. Gimnazija Požega">
+          </div>
+          <div class="cell-sep"></div>
+          <div class="cell cell-col">
+            <span class="cell-label">Mjesto</span>
+            <input type="text" id="sMjesto" class="kur-select login-input" placeholder="npr. Požega">
+          </div>
+          <div class="cell-sep"></div>
+          <div class="cell cell-col">
+            <span class="cell-label">Licenca vrijedi do</span>
+            <input type="date" id="sDo" class="kur-select login-input">
+          </div>
+          <div class="kur-actions">
+            <button type="button" class="type-btn active" id="sDodaj">Dodaj školu</button>
+          </div>
+        </div>
+        <div class="section-label">Škole <span class="label-opt" id="sCount"></span></div>
+        <p class="results-hint">Pozivni kod pošalji administratoru škole; nastavnici se njime sami registriraju. „Otvori” prikazuje razrede, učenike i nastavnike te škole.</p>
+        <div id="sList"></div>
+      </section>
 
       <!-- RAZREDI -->
       <section id="tab-razredi">
@@ -152,9 +194,10 @@
 
       <!-- NASTAVNICI -->
       <section id="tab-nastavnici" style="display:none">
-        <p class="results-hint">Nove nastavnike dodaješ u Supabaseu: Authentication → Users → Add user (e-mail i lozinka).
-          Ovdje im upisuješ ime i dodjeljuješ razrede.</p>
+        <p class="results-hint">Nastavnici se sami registriraju na zaslonu za prijavu („Registriraj se kodom škole”) pozivnim kodom
+          <b id="nKod"></b>. Ovdje im dodjeljuješ razrede, a po potrebi ih isključuješ ili postavljaš za administratora škole.</p>
         <div id="nList"></div>
+        <div id="nBez"></div>
       </section>
 
     </div>
@@ -166,8 +209,8 @@
   <div id="toast" class="toast" role="alert"></div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="config.js?v=20261203-17"></script>
-  <script src="db.js?v=20261203-17"></script>
-  <script src="admin.js?v=20261203-17"></script>
+  <script src="config.js?v=20261204-2"></script>
+  <script src="db.js?v=20261204-2"></script>
+  <script src="admin.js?v=20261204-2"></script>
 </body>
 </html>

@@ -1070,6 +1070,16 @@ html.bozic .gate-card { background: linear-gradient(180deg, rgba(232,242,252,0.9
   .pahulja { display: none; }
   .gate-dot { display: none; }
 }
+.gate-error.info { color: #14532D; background: #E7F6EC; }
+.gate-kod-info { min-height: 0; margin: -6px 2px 10px; font-size: 12.5px; text-align: left; color: #6B7280; }
+.gate-kod-info:empty { display: none; }
+.gate-kod-info.ok { color: #15803D; font-weight: 600; }
+.gate-kod-info.los { color: #B42318; }
+#gateKod { text-transform: uppercase; letter-spacing: 0.04em; }
+#gateKod::placeholder { text-transform: none; letter-spacing: 0; }
+.gate-switch { font-size: 13.5px; color: #4B5563; margin: 16px 0 0; }
+.gate-link { border: 0; background: none; padding: 0; font: inherit; font-weight: 600; color: #1F5FA8; cursor: pointer; }
+.gate-link:hover { text-decoration: underline; }
 .gate-help { font-size: 12.5px; line-height: 1.6; color: #8A929C; margin: 16px 0 0; }
 .gate-help a { color: #1F5A96; text-decoration: none; font-weight: 500; }
 .gate-help a:hover { text-decoration: underline; }

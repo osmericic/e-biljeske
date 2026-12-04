@@ -20,7 +20,8 @@ function msg(text, isError) {
 }
 function fail(e) { msg(e.message || String(e), true); }
 
-var A = { me: null, razredi: [], profiles: [], dodjele: [], zanimanja: [], preview: [] };
+var A = { me: null, st: {}, skola: null, skole: [], razredi: [], profiles: [], bez: [], dodjele: [], zanimanja: [], preview: [] };
+function datum(d) { if (!d) return ''; var p = String(d).split('-'); return p.length === 3 ? (+p[2]) + '. ' + (+p[1]) + '. ' + p[0] + '.' : d; }
 
 /* ---------- Prijava ---------- */
 function start() {
@@ -33,18 +34,28 @@ function start() {
 
 function enter(sess) {
   A.me = sess.user.id;
-  return DB.myProfile(sess.user.id).then(function(p) {
-    if (!p || !p.is_admin) {
+  return Promise.all([DB.myProfile(sess.user.id), DB.status()]).then(function(r) {
+    var p = r[0], st = r[1] || {};
+    var smije = st.super || (st.admin && st.licenca_ok);
+    if (!p || !smije) {
       byId('admLogin').style.display = '';
       byId('admMain').style.display = 'none';
-      msg('Ovaj račun nema administratorska prava.', true);
+      msg(st.admin && !st.licenca_ok ? 'Licenca škole je istekla – postavke nisu dostupne.'
+                                     : 'Ovaj račun nema administratorska prava.', true);
       return;
     }
+    A.st = st;
+    A.skola = st.skola_id;
     byId('admLogin').style.display = 'none';
     byId('admMain').style.display = '';
-    byId('admWho').textContent = (p.ime || p.email) + ' · administrator';
+    byId('admWho').textContent = (p.ime || p.email) + (st.super ? ' · glavni administrator' : ' · administrator škole');
+    byId('admTabSkole').style.display = st.super ? '' : 'none';
     msg('');
-    return loadAll();
+    return (st.super ? loadSkole() : Promise.resolve()).then(function() {
+      if (!st.super) A.skole = [{ id: st.skola_id, naziv: st.skola, kod: st.kod }];
+      renderSkolaBar();
+      return loadAll();
+    });
   });
 }
 
@@ -73,18 +84,155 @@ byId('admTabs').addEventListener('click', function(e) {
     byId('tab-' + all[i].getAttribute('data-tab')).style.display = all[i] === b ? '' : 'none';
   }
   if (b.getAttribute('data-tab') === 'ucenici') loadUcenici();
+  if (b.getAttribute('data-tab') === 'skole') loadSkole().then(renderSkole);
 });
+function otvoriKarticu(tab) { byId('admTabs').querySelector('[data-tab="' + tab + '"]').click(); }
 
 /* ---------- Učitavanje ---------- */
 function loadAll() {
   return Promise.all([
-    DB.razredi(), DB.profiles(), DB.dodjele(),
+    DB.razredi(A.skola), DB.profiles(), DB.dodjele(),
     fetch('data/kurikuli/index.json').then(function(r) { return r.json(); }).catch(function() { return { kurikuli: [] }; })
   ]).then(function(res) {
-    A.razredi = res[0]; A.profiles = res[1]; A.dodjele = res[2]; A.zanimanja = res[3].kurikuli || [];
+    A.razredi = res[0];
+    A.profiles = res[1].filter(function(p) { return p.skola_id === A.skola; });
+    A.bez = A.st.super ? res[1].filter(function(p) { return !p.skola_id; }) : [];
+    var ids = A.razredi.map(function(r) { return r.id; });
+    A.dodjele = res[2].filter(function(d) { return ids.indexOf(d.razred_id) >= 0; });
+    A.zanimanja = res[3].kurikuli || [];
     renderZanimanja(); renderRazredi(); renderRazredSelect(); renderNastavnici();
+    if (byId('tab-ucenici').style.display !== 'none') loadUcenici();
   }).catch(fail);
 }
+
+/* ---------- Škola s kojom se radi ---------- */
+function trenutnaSkola() { return A.skole.filter(function(s) { return s.id === A.skola; })[0] || {}; }
+
+function renderSkolaBar() {
+  var sk = trenutnaSkola(), sel = byId('admSkola');
+  if (A.st.super) {
+    sel.style.display = '';
+    sel.innerHTML = A.skole.map(function(s) {
+      return '<option value="' + s.id + '">' + esc(s.naziv) + (s.mjesto ? ' (' + esc(s.mjesto) + ')' : '') + '</option>';
+    }).join('');
+    sel.value = A.skola;
+    byId('admSkolaNaziv').textContent = '';
+  } else {
+    sel.style.display = 'none';
+    byId('admSkolaNaziv').textContent = sk.naziv || '';
+  }
+  byId('admKod').textContent = sk.kod || '–';
+  byId('nKod').textContent = sk.kod || '';
+  byId('admSkolaMeta').textContent = sk.naziv || 'e-bilješke';
+}
+
+byId('admSkola').addEventListener('change', function() { otvoriSkolu(this.value); });
+function otvoriSkolu(id) {
+  A.skola = id;
+  renderSkolaBar();
+  byId('uList').innerHTML = '';
+  return loadAll();
+}
+
+byId('admKodCopy').addEventListener('click', function() {
+  var k = byId('admKod').textContent;
+  if (!k || k === '–') return;
+  (navigator.clipboard ? navigator.clipboard.writeText(k) : Promise.reject())
+    .then(function() { showToast('Kod ' + k + ' je kopiran.'); })
+    .catch(function() { showToast('Kod: ' + k); });
+});
+
+/* ---------- Škole (glavni admin) ---------- */
+function loadSkole() {
+  return DB.skole().then(function(rows) { A.skole = rows || []; }).catch(fail);
+}
+
+function licencaOpis(s) {
+  if (!s.aktivna) return { t: 'isključena', c: 'los' };
+  if (!s.licenca_do) return { t: 'bez isteka', c: 'ok' };
+  var dana = Math.round((new Date(s.licenca_do) - new Date(new Date().toISOString().slice(0, 10))) / 864e5);
+  if (dana < 0) return { t: 'istekla ' + datum(s.licenca_do), c: 'los' };
+  if (dana <= 30) return { t: 'ističe ' + datum(s.licenca_do) + ' (za ' + dana + ' d.)', c: 'upoz' };
+  return { t: 'vrijedi do ' + datum(s.licenca_do), c: 'ok' };
+}
+
+function renderSkole() {
+  byId('sCount').textContent = '(' + A.skole.length + ')';
+  byId('sList').innerHTML = A.skole.map(function(s) {
+    var l = licencaOpis(s);
+    return '<div class="card skola-kartica' + (s.id === A.skola ? ' otvorena' : '') + '" data-id="' + s.id + '">' +
+      '<div class="cell">' +
+        '<span class="ucenik-ime">' + esc(s.naziv) + (s.mjesto ? ' <span class="kur-status" style="padding:0">· ' + esc(s.mjesto) + '</span>' : '') + '</span>' +
+        '<span class="lic-chip ' + l.c + '">' + l.t + '</span>' +
+      '</div>' +
+      '<div class="cell-sep"></div>' +
+      '<div class="cell"><span class="cell-label">Pozivni kod</span>' +
+        '<span class="kod-box"><code>' + esc(s.kod) + '</code>' +
+        '<button type="button" class="link-btn" data-act="kopiraj">Kopiraj</button>' +
+        '<button type="button" class="link-btn" data-act="kod">Novi kod</button></span></div>' +
+      '<div class="cell-sep"></div>' +
+      '<div class="cell"><span class="cell-label">Nastavnika ' + s.nastavnika + ' · razreda ' + s.razreda + ' · učenika ' + s.ucenika + '</span></div>' +
+      '<div class="cell-sep"></div>' +
+      '<div class="cell"><span class="cell-label">Licenca do</span>' +
+        '<span class="kod-box"><input type="date" class="kur-select login-input" data-act="do" value="' + esc(s.licenca_do || '') + '">' +
+        '<button type="button" class="link-btn" data-act="plus">+1 godina</button></span></div>' +
+      '<div class="cell-sep"></div>' +
+      '<div class="cell"><span class="cell-label">Škola aktivna</span>' +
+        '<div class="segmented"><button type="button" class="seg-btn' + (s.aktivna ? ' active' : '') + '" data-act="akt" data-v="1">Da</button>' +
+        '<button type="button" class="seg-btn' + (!s.aktivna ? ' active' : '') + '" data-act="akt" data-v="0">Ne</button></div></div>' +
+      '<div class="kur-actions"><button type="button" class="type-btn active" data-act="otvori">Otvori školu</button></div>' +
+      '</div>';
+  }).join('') || '<p class="kur-status">Još nema škola.</p>';
+}
+
+function sljedeci31(d) {   /* kraj školske godine: 31. kolovoza */
+  var g = d.getMonth() >= 8 ? d.getFullYear() + 1 : d.getFullYear();
+  return g + '-08-31';
+}
+byId('sDo').value = sljedeci31(new Date());
+
+byId('sDodaj').addEventListener('click', function() {
+  var naziv = byId('sNaziv').value.trim();
+  if (!naziv) { showToast('Upiši naziv škole.'); return; }
+  DB.addSkola({ naziv: naziv, mjesto: byId('sMjesto').value.trim() || null, licenca_do: byId('sDo').value || null })
+    .then(function() { byId('sNaziv').value = ''; byId('sMjesto').value = ''; showToast('Škola dodana.'); return loadSkole(); })
+    .then(function() { renderSkole(); renderSkolaBar(); })
+    .catch(fail);
+});
+
+byId('sList').addEventListener('click', function(e) {
+  var b = e.target.closest('[data-act]');
+  if (!b || b.tagName === 'INPUT') return;
+  var id = b.closest('.card').getAttribute('data-id');
+  var s = A.skole.filter(function(x) { return x.id === id; })[0];
+  var act = b.getAttribute('data-act'), posao;
+  if (act === 'kopiraj') {
+    (navigator.clipboard ? navigator.clipboard.writeText(s.kod) : Promise.reject())
+      .then(function() { showToast('Kod ' + s.kod + ' je kopiran.'); }).catch(function() { showToast('Kod: ' + s.kod); });
+    return;
+  }
+  if (act === 'otvori') { otvoriSkolu(id).then(function() { otvoriKarticu('razredi'); }); return; }
+  if (act === 'kod') {
+    if (!confirm('Napraviti novi pozivni kod za ' + s.naziv + '? Stari kod više neće raditi za nove registracije.')) return;
+    posao = DB.noviKod(id).then(function(k) { showToast('Novi kod: ' + k); });
+  } else if (act === 'plus') {
+    var od = s.licenca_do && s.licenca_do > new Date().toISOString().slice(0, 10) ? new Date(s.licenca_do) : new Date();
+    var nova = new Date(od); nova.setFullYear(nova.getFullYear() + 1);
+    var str = s.licenca_do ? nova.toISOString().slice(0, 10) : sljedeci31(new Date());
+    posao = DB.updateSkola(id, { licenca_do: str }).then(function() { showToast('Licenca produljena do ' + datum(str) + '.'); });
+  } else if (act === 'akt') {
+    posao = DB.updateSkola(id, { aktivna: b.getAttribute('data-v') === '1' });
+  }
+  if (posao) posao.then(loadSkole).then(function() { renderSkole(); renderSkolaBar(); }).catch(fail);
+});
+
+byId('sList').addEventListener('change', function(e) {
+  if (e.target.getAttribute('data-act') !== 'do') return;
+  var id = e.target.closest('.card').getAttribute('data-id');
+  DB.updateSkola(id, { licenca_do: e.target.value || null })
+    .then(function() { showToast(e.target.value ? 'Licenca vrijedi do ' + datum(e.target.value) + '.' : 'Licenca bez isteka.'); })
+    .then(loadSkole).then(function() { renderSkole(); renderSkolaBar(); }).catch(fail);
+});
 
 function zanimanjeNaziv(id) {
   var z = A.zanimanja.filter(function(x) { return x.id === id; })[0];
@@ -116,7 +264,7 @@ function renderRazredi() {
 byId('rDodaj').addEventListener('click', function() {
   var naziv = byId('rNaziv').value.trim();
   if (!naziv) { showToast('Upiši oznaku razreda.'); return; }
-  DB.addRazred({ naziv: naziv, zanimanje_id: byId('rZanimanje').value || null,
+  DB.addRazred({ naziv: naziv, skola_id: A.skola, zanimanje_id: byId('rZanimanje').value || null,
                  skolska_godina: byId('rGodina').value.trim() || '2026./2027.' })
     .then(function() { byId('rNaziv').value = ''; showToast('Razred dodan.'); return loadAll(); })
     .catch(fail);
@@ -392,13 +540,31 @@ function renderNastavnici() {
       '</div><div class="cell-sep"></div>' +
       '<div class="cell cell-col"><span class="cell-label">Razredi</span>' +
         '<div class="type-grid">' + (checks || '<span class="kur-status" style="padding:0">Prvo dodaj razrede.</span>') + '</div></div>' +
-      (p.id === A.me ? '' : '<div class="cell-sep"></div>' +
+      (p.id === A.me || p.is_superadmin ? '' : '<div class="cell-sep"></div>' +
       '<div class="cell"><span class="cell-label">Račun aktivan</span>' +
         '<div class="segmented"><button type="button" class="seg-btn' + (p.aktivan ? ' active' : '') + '" data-act="akt" data-v="1">Da</button>' +
-        '<button type="button" class="seg-btn' + (!p.aktivan ? ' active' : '') + '" data-act="akt" data-v="0">Ne</button></div></div>') +
+        '<button type="button" class="seg-btn' + (!p.aktivan ? ' active' : '') + '" data-act="akt" data-v="0">Ne</button></div></div>' +
+      '<div class="cell-sep"></div>' +
+      '<div class="cell"><span class="cell-label">Administrator škole</span>' +
+        '<div class="segmented"><button type="button" class="seg-btn' + (p.is_admin ? ' active' : '') + '" data-act="adm" data-v="1">Da</button>' +
+        '<button type="button" class="seg-btn' + (!p.is_admin ? ' active' : '') + '" data-act="adm" data-v="0">Ne</button></div></div>') +
       '</div>';
   }).join('');
+  /* korisnici koji nisu ni u jednoj školi (npr. dodani ručno u Supabaseu) – vidi samo glavni admin */
+  byId('nBez').innerHTML = A.bez.length ? '<div class="section-label">Bez škole <span class="label-opt">(' + A.bez.length + ')</span></div>' +
+    A.bez.map(function(p) {
+      return '<div class="card" data-id="' + p.id + '"><div class="cell">' +
+        '<span class="cell-label">' + esc(p.ime ? p.ime + ' · ' : '') + esc(p.email) + '</span>' +
+        '<button type="button" class="link-btn" data-act="uskolu">Dodaj u ovu školu</button></div></div>';
+    }).join('') : '';
 }
+
+byId('nBez').addEventListener('click', function(e) {
+  var b = e.target.closest('[data-act="uskolu"]');
+  if (!b) return;
+  DB.updateProfile(b.closest('.card').getAttribute('data-id'), { skola_id: A.skola })
+    .then(function() { showToast('Nastavnik dodan u školu.'); return loadAll(); }).catch(fail);
+});
 
 byId('nList').addEventListener('click', function(e) {
   var b = e.target.closest('[data-act]');
@@ -414,10 +580,11 @@ byId('nList').addEventListener('click', function(e) {
       else A.dodjele.push({ nastavnik_id: nid, razred_id: rid });
       renderRazredi();
     }).catch(fail);
-  } else if (act === 'akt') {
-    var v = b.getAttribute('data-v') === '1';
-    DB.updateProfile(nid, { aktivan: v }).then(function() {
-      A.profiles.forEach(function(p) { if (p.id === nid) p.aktivan = v; });
+  } else if (act === 'akt' || act === 'adm') {
+    var v = b.getAttribute('data-v') === '1', polje = act === 'akt' ? 'aktivan' : 'is_admin', patch = {};
+    patch[polje] = v;
+    DB.updateProfile(nid, patch).then(function() {
+      A.profiles.forEach(function(p) { if (p.id === nid) p[polje] = v; });
       renderNastavnici();
     }).catch(fail);
   }
