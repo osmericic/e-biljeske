@@ -115,7 +115,7 @@ byId('logoutBtn').addEventListener('click', function() {
 /* -- Razredi i učenici -- */
 function loadRazredi() {
   razredStatus('Učitavanje razreda…');
-  return DB.razredi().then(function(rows) {
+  return DB.razredi(typeof currentSkolaId !== 'undefined' ? currentSkolaId : null).then(function(rows) {
     razrediCache = rows;
     renderSideRazredi(rows);
     var items = rows.map(function(r) {
