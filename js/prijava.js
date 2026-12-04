@@ -54,13 +54,13 @@
     var email = byId('gateEmail').value.trim(), pass = byId('gatePass').value;
     if (!email || !pass) { gate(true, 'Upiši e-mail i lozinku.'); return; }
     var btn = byId('gateBtn');
-    btn.disabled = true; btn.textContent = 'Prijava…';
+    btn.disabled = true; btn.classList.add('ucitava'); btn.querySelector('.gb-tekst').textContent = 'Prijava…';
     authBusy = true;
     DB.signIn(email, pass)
       .then(function() { byId('gatePass').value = ''; return provjeri(); })
       .then(function() { if (workMode === 'razred') razredInit(); })
       .catch(function(e) { gate(true, e.message); })
-      .then(function() { btn.disabled = false; btn.textContent = 'Prijava'; authBusy = false; });
+      .then(function() { btn.disabled = false; btn.classList.remove('ucitava'); btn.querySelector('.gb-tekst').textContent = 'Prijavi se'; authBusy = false; });
   });
   /* Chrome ne smije sam upisati spremljene podatke: polja su zaključana dok ih korisnik
      ne klikne ili ne počne tipkati, a sve što preglednik ipak upiše briše se */
