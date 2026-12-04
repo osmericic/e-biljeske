@@ -124,6 +124,8 @@ function renderSkolaBar() {
   byId('admKod').textContent = sk.kod || '–';
   byId('nKod').textContent = sk.kod || '';
   byId('admSkolaMeta').textContent = sk.naziv || 'e-bilješke';
+  var ss = byId('sideSkola');
+  if (ss) ss.textContent = A.st.skola || 'za strukovne škole';
 }
 
 byId('admSkola').addEventListener('change', function() { otvoriSkolu(this.value); });
