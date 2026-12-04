@@ -113,6 +113,75 @@ async def main():
         provjeri(await pg.is_visible("#authGate"), "nakon odjave ponovno je potrebna prijava")
         provjeri(await pg.input_value("#gateEmail") == "" and await pg.get_attribute("#gateEmail", "readonly") is not None,
                  "polja za prijavu su prazna i preglednik ih ne popunjava sam")
+
+        # --- Više škola: glavni admin dodaje školu, nastavnik se registrira kodom
+        async def prijava_admin():
+            await pg.goto(BASE + "/admin.html")
+            if await pg.is_visible("#admEmail"):
+                await pg.fill("#admEmail", "admin@x"); await pg.fill("#admPass", "a"); await pg.click("#admLoginBtn")
+            await pg.wait_for_selector("#admMain", state="visible")
+
+        await prijava_admin()
+        provjeri(await pg.is_visible("#admTabSkole"), "glavni admin vidi karticu Škole")
+        provjeri("TSSB-TEST" in await pg.inner_text("#admKod"), "prikazan pozivni kod vlastite škole")
+        await pg.click("#admTabs [data-tab=skole]"); await pg.wait_for_timeout(300)
+        await pg.fill("#sNaziv", "Gimnazija Požega"); await pg.fill("#sMjesto", "Požega"); await pg.click("#sDodaj")
+        await pg.wait_for_timeout(400)
+        kartica = pg.locator("#sList .card", has_text="Gimnazija Požega")
+        provjeri(await kartica.count() == 1, "nova škola je na popisu s licencom")
+        kod = (await kartica.locator("code").inner_text()).strip()
+        provjeri(kod.startswith("GP-"), "pozivni kod nove škole: " + kod)
+
+        await pg.evaluate("localStorage.removeItem('MOCKSESS')")
+        await pg.goto(BASE + "/index.html"); await pg.wait_for_selector("#authGate", state="visible")
+        await pg.click("#gateSwitch")
+        await pg.fill("#gateKod", "XXXX-0000"); await pg.wait_for_timeout(600)
+        provjeri("nije ispravan" in await pg.inner_text("#gateKodInfo"), "kriv kod se odmah javlja")
+        await pg.fill("#gateKod", kod.lower()); await pg.wait_for_timeout(600)
+        provjeri("Gimnazija Požega" in await pg.inner_text("#gateKodInfo"), "ispravan kod prikazuje naziv škole")
+        await pg.fill("#gateIme", "Marko Marić")
+        await pg.click("#gateEmail"); await pg.fill("#gateEmail", "marko@x")
+        await pg.click("#gatePass"); await pg.fill("#gatePass", "tajna123")
+        await pg.click("#gateBtn"); await pg.wait_for_timeout(1200)
+        provjeri(not await pg.is_visible("#authGate") and "Gimnazija Požega" in await pg.inner_text("#sideSkola"),
+                 "registracija kodom: nastavnik je odmah u aplikaciji, u svojoj školi")
+        await pg.click("#workModeControl [data-value=razred]"); await pg.wait_for_timeout(600)
+        provjeri(await pg.locator("#sideRazredi .side-razred").count() == 0 and "Nemaš dodijeljen" in await pg.inner_text("#razredSection"),
+                 "novi nastavnik ne vidi razrede druge škole")
+        await pg.evaluate("localStorage.removeItem('MOCKSESS')")
+
+        # glavni admin otvara Gimnaziju, dodaje razred i dodjeljuje ga Marku
+        await prijava_admin()
+        await pg.click("#admTabs [data-tab=skole]"); await pg.wait_for_timeout(300)
+        await pg.locator("#sList .card", has_text="Gimnazija Požega").locator("[data-act=otvori]").click()
+        await pg.wait_for_timeout(500)
+        provjeri("Gimnazija Požega" in await pg.inner_text("#admSkolaMeta") and await pg.locator("#rList .ucenik").count() == 0,
+                 "otvorena škola prikazuje samo svoje razrede")
+        await pg.fill("#rNaziv", "3.A"); await pg.click("#rDodaj"); await pg.wait_for_timeout(400)
+        await pg.click("#admTabs [data-tab=nastavnici]"); await pg.wait_for_timeout(300)
+        provjeri(await pg.locator("#nList .card").count() == 1, "u Gimnaziji je samo njezin nastavnik")
+        await pg.locator("#nList .card", has_text="marko@x").locator("[data-act=raz]").first.click(); await pg.wait_for_timeout(300)
+        await pg.select_option("#admSkola", label="Tehnička škola Slavonski Brod (Slavonski Brod)"); await pg.wait_for_timeout(500)
+        provjeri(await pg.locator("#nList .card", has_text="marko@x").count() == 0, "povratak u svoju školu: nema tuđih nastavnika")
+        await pg.evaluate("localStorage.removeItem('MOCKSESS')")
+
+        await pg.goto(BASE + "/index.html"); await pg.wait_for_selector("#authGate", state="visible")
+        await pg.click("#gateEmail"); await pg.fill("#gateEmail", "marko@x"); await pg.click("#gatePass"); await pg.fill("#gatePass", "tajna123")
+        await pg.click("#gateBtn"); await pg.wait_for_timeout(1000)
+        await pg.click("#workModeControl [data-value=razred]"); await pg.wait_for_timeout(600)
+        nazivi = await pg.locator("#sideRazredi .side-razred span").all_inner_texts()
+        provjeri(nazivi == ["3.A"], "nastavnik vidi samo dodijeljeni razred svoje škole: " + ", ".join(nazivi))
+        await pg.evaluate("localStorage.removeItem('MOCKSESS')")
+
+        # istek licence: nastavnik se ne može prijaviti
+        await pg.evaluate("""() => { const d = JSON.parse(localStorage.getItem('MOCKDB'));
+            d.skole.forEach(s => { if (s.naziv.startsWith('Gimn')) s.licenca_do = '2020-01-01'; });
+            localStorage.setItem('MOCKDB', JSON.stringify(d)); }""")
+        await pg.goto(BASE + "/index.html"); await pg.wait_for_selector("#authGate", state="visible")
+        await pg.click("#gateEmail"); await pg.fill("#gateEmail", "marko@x"); await pg.click("#gatePass"); await pg.fill("#gatePass", "tajna123")
+        await pg.click("#gateBtn"); await pg.wait_for_timeout(1000)
+        provjeri(await pg.is_visible("#authGate") and "istekla" in await pg.inner_text("#gateError"),
+                 "istekla licenca: prijava odbijena uz objašnjenje")
         await b.close()
 
     print("\n" + ("SVI TESTOVI PROŠLI" if not greske else "NEUSPJELO: %d" % len(greske)))
