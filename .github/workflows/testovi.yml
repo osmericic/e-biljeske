@@ -6,10 +6,20 @@ on:
   pull_request:
   workflow_dispatch:
 
+# Promjene se postavljaju u nekoliko uzastopnih commitova (npr. prvo HTML, pa JS, pa testovi).
+# Novi commit prekida test prethodnog, a test čeka 2 minute da stignu svi dijelovi promjene,
+# pa se testira samo konačno stanje i ne stižu lažne poruke o neuspjehu.
+concurrency:
+  group: testovi-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   testovi:
     runs-on: ubuntu-latest
     steps:
+      - name: Čekanje da stignu svi dijelovi promjene
+        if: github.event_name == 'push'
+        run: sleep 120
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
